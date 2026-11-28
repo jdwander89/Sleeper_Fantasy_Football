@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-11-27T20:01:19.370227Z",
-    "source_snapshot_generated_at": "2026-11-27T20:01:17.359413Z",
+    "generated_at": "2026-11-28T18:59:04.274105Z",
+    "source_snapshot_generated_at": "2026-11-28T18:59:02.343351Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -800,7 +800,7 @@
           "name": "Tetairoa McMillan",
           "team": "CAR",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12518",
@@ -828,7 +828,7 @@
           "name": "Jaxon Smith-Njigba",
           "team": "SEA",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -925,7 +925,7 @@
           "name": "Isaiah Likely",
           "team": "NYG",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13346",
@@ -1133,7 +1133,7 @@
           "name": "Jakobi Meyers",
           "team": "JAX",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9484",
@@ -1147,14 +1147,14 @@
           "name": "Derrick Henry",
           "team": "BAL",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "team": "JAX",
+          "player_id": "13286",
+          "name": "Jadarian Price",
+          "team": "SEA",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5844",
@@ -1237,7 +1237,7 @@
           "name": "Tee Higgins",
           "team": "CIN",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7526",
@@ -1383,7 +1383,7 @@
           "name": "Darren Waller",
           "team": "CAR",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -2982,14 +2982,14 @@
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 23.04,
+                "points": 38.94,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 11,
               "team_label": "MOJO",
-              "points": 23.04
+              "points": 38.94
             }
           },
           {
@@ -2998,7 +2998,7 @@
               {
                 "roster_id": 4,
                 "team_label": "Puka Troopas",
-                "points": 7.5,
+                "points": 22.7,
                 "custom_points": null
               },
               {
@@ -3011,7 +3011,7 @@
             "winner": {
               "roster_id": 4,
               "team_label": "Puka Troopas",
-              "points": 7.5
+              "points": 22.7
             }
           },
           {
@@ -3042,7 +3042,7 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 28.7,
+                "points": 36.9,
                 "custom_points": null
               },
               {
@@ -3053,9 +3053,9 @@
               }
             ],
             "winner": {
-              "roster_id": 6,
-              "team_label": "andrewwelle",
-              "points": 33.3
+              "roster_id": 2,
+              "team_label": "Washington Monument",
+              "points": 36.9
             }
           },
           {
