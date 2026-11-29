@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-11-28T18:59:04.274105Z",
-    "source_snapshot_generated_at": "2026-11-28T18:59:02.343351Z",
+    "generated_at": "2026-11-29T19:24:02.868457Z",
+    "source_snapshot_generated_at": "2026-11-29T19:24:00.172376Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -55,10 +55,10 @@
     "required_player_ids": 372,
     "compact_player_lookup": 372,
     "missing_player_ids": 0,
-    "transactions": 192,
+    "transactions": 193,
     "trades": 19,
     "waivers": 43,
-    "free_agent_moves": 129,
+    "free_agent_moves": 130,
     "drafts": 1,
     "draft_picks": 60,
     "draft_traded_picks": 8,
@@ -281,7 +281,7 @@
           "name": "Raheim Sanders",
           "team": "CLE",
           "position": "RB",
-          "injury_status": "IR"
+          "injury_status": null
         },
         {
           "player_id": "6904",
@@ -310,14 +310,14 @@
         "raw_fpts_against_decimal": 54
       },
       "counts": {
-        "players": 25,
+        "players": 24,
         "starters": 9,
         "bench": 14,
-        "reserve": 2
+        "reserve": 1
       },
       "position_counts": {
         "QB": 3,
-        "RB": 8,
+        "RB": 7,
         "TE": 3,
         "WR": 11
       },
@@ -387,13 +387,6 @@
         }
       ],
       "reserve": [
-        {
-          "player_id": "6819",
-          "name": "Michael Pittman Jr.",
-          "team": "PIT",
-          "position": "WR",
-          "injury_status": null
-        },
         {
           "player_id": "8121",
           "name": "Romeo Doubs",
@@ -928,11 +921,11 @@
           "injury_status": null
         },
         {
-          "player_id": "13346",
-          "name": "Denzel Boston",
-          "team": "CLE",
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
+          "team": "TB",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13301",
@@ -1233,11 +1226,11 @@
           "injury_status": null
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
-          "team": "CIN",
+          "player_id": "4177",
+          "name": "Mack Hollins",
+          "team": "NE",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7526",
@@ -1247,11 +1240,11 @@
           "injury_status": null
         },
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
+          "player_id": "9482",
+          "name": "Michael Mayer",
           "team": "LV",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8228",
@@ -1288,7 +1281,7 @@
           "name": "A.J. Brown",
           "team": "NE",
           "position": "WR",
-          "injury_status": "Out"
+          "injury_status": "IR"
         }
       ]
     },
@@ -2976,20 +2969,20 @@
               {
                 "roster_id": 1,
                 "team_label": "It’s Herbie Hancock",
-                "points": 4.9,
+                "points": 42.3,
                 "custom_points": null
               },
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 38.94,
+                "points": 46.94,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 11,
               "team_label": "MOJO",
-              "points": 38.94
+              "points": 46.94
             }
           },
           {
@@ -2998,20 +2991,20 @@
               {
                 "roster_id": 4,
                 "team_label": "Puka Troopas",
-                "points": 22.7,
+                "points": 55.1,
                 "custom_points": null
               },
               {
                 "roster_id": 12,
                 "team_label": "gullickson",
-                "points": 6.1,
+                "points": 25.8,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 4,
               "team_label": "Puka Troopas",
-              "points": 22.7
+              "points": 55.1
             }
           },
           {
@@ -3020,20 +3013,20 @@
               {
                 "roster_id": 3,
                 "team_label": "Laporta Potty",
-                "points": 62.56,
+                "points": 106.96,
                 "custom_points": null
               },
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 72.8,
+                "points": 104.14,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 10,
-              "team_label": "Goin in Ra",
-              "points": 72.8
+              "roster_id": 3,
+              "team_label": "Laporta Potty",
+              "points": 106.96
             }
           },
           {
@@ -3042,20 +3035,20 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 36.9,
+                "points": 50.88,
                 "custom_points": null
               },
               {
                 "roster_id": 6,
                 "team_label": "andrewwelle",
-                "points": 33.3,
+                "points": 44.74,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 2,
               "team_label": "Washington Monument",
-              "points": 36.9
+              "points": 50.88
             }
           },
           {
@@ -3064,20 +3057,20 @@
               {
                 "roster_id": 8,
                 "team_label": "Back to the Future",
-                "points": 36.9,
+                "points": 46.6,
                 "custom_points": null
               },
               {
                 "roster_id": 9,
                 "team_label": "off",
-                "points": 15.6,
+                "points": 65.6,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 8,
-              "team_label": "Back to the Future",
-              "points": 36.9
+              "roster_id": 9,
+              "team_label": "off",
+              "points": 65.6
             }
           },
           {
@@ -3086,20 +3079,20 @@
               {
                 "roster_id": 5,
                 "team_label": "White Ice",
-                "points": 154.04,
+                "points": 162.24,
                 "custom_points": null
               },
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 16.5,
+                "points": 33.16,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 5,
               "team_label": "White Ice",
-              "points": 154.04
+              "points": 162.24
             }
           }
         ],
@@ -3118,18 +3111,18 @@
   "transactions": {
     "counts": {
       "weeks": 12,
-      "transactions": 192,
+      "transactions": 193,
       "trades": 19,
       "waivers": 43,
-      "free_agent_moves": 129,
+      "free_agent_moves": 130,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 129,
+        "free_agent": 130,
         "trade": 19,
         "waiver": 43
       },
       "by_status": {
-        "complete": 177,
+        "complete": 178,
         "failed": 15
       }
     },
@@ -3177,10 +3170,10 @@
         "free_agent_moves": 5
       },
       "3": {
-        "transactions": 25,
+        "transactions": 26,
         "trades": 1,
         "waivers": 7,
-        "free_agent_moves": 17
+        "free_agent_moves": 18
       },
       "6": {
         "transactions": 16,
@@ -3208,6 +3201,26 @@
       }
     },
     "recent_transactions": [
+      {
+        "week": 12,
+        "transaction_id": "1432550345925492736",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-11-28T23:38:47.269000Z",
+        "team_labels": [
+          "Laporta Potty"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "11579",
+            "player_name": "Audric Estime",
+            "roster_id": 3,
+            "team_label": "Laporta Potty"
+          }
+        ],
+        "draft_picks": []
+      },
       {
         "week": 12,
         "transaction_id": "1431552142656692224",
@@ -3823,33 +3836,6 @@
             "player_name": "Pierre Strong Jr.",
             "roster_id": 11,
             "team_label": "MOJO"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 10,
-        "transaction_id": "1426279862515023872",
-        "type": "free_agent",
-        "status": "complete",
-        "created_at": "2026-11-11T16:22:07.523000Z",
-        "team_labels": [
-          "It’s Herbie Hancock"
-        ],
-        "adds": [
-          {
-            "player_id": "13333",
-            "player_name": "Deion Burks",
-            "roster_id": 1,
-            "team_label": "It’s Herbie Hancock"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "12544",
-            "player_name": "LeQuint Allen Jr.",
-            "roster_id": 1,
-            "team_label": "It’s Herbie Hancock"
           }
         ],
         "draft_picks": []

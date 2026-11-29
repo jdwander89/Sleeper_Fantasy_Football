@@ -8536,13 +8536,49 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 12,
+          "transaction_id": "1432550345925492736",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1795909127269,
+          "created_at": "2026-11-28T23:38:47.269000Z",
+          "status_updated": 1795909127269,
+          "status_updated_at": "2026-11-28T23:38:47.269000Z",
+          "creator_user_id": "471415197991432192",
+          "roster_ids": [
+            3
+          ],
+          "team_labels": [
+            "Laporta Potty"
+          ],
+          "consenter_ids": [
+            3
+          ],
+          "consenter_team_labels": [
+            "Laporta Potty"
+          ],
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "11579",
+              "player_name": "Audric Estime",
+              "roster_id": 3,
+              "team_label": "Laporta Potty"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
         }
       ],
       "counts": {
-        "transactions": 4,
+        "transactions": 5,
         "trades": 0,
         "waivers": 0,
-        "free_agent_moves": 4
+        "free_agent_moves": 5
       }
     }
   },
@@ -16959,6 +16995,42 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 12,
+      "transaction_id": "1432550345925492736",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1795909127269,
+      "created_at": "2026-11-28T23:38:47.269000Z",
+      "status_updated": 1795909127269,
+      "status_updated_at": "2026-11-28T23:38:47.269000Z",
+      "creator_user_id": "471415197991432192",
+      "roster_ids": [
+        3
+      ],
+      "team_labels": [
+        "Laporta Potty"
+      ],
+      "consenter_ids": [
+        3
+      ],
+      "consenter_team_labels": [
+        "Laporta Potty"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "11579",
+          "player_name": "Audric Estime",
+          "roster_id": 3,
+          "team_label": "Laporta Potty"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -25346,22 +25418,58 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 12,
+      "transaction_id": "1432550345925492736",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1795909127269,
+      "created_at": "2026-11-28T23:38:47.269000Z",
+      "status_updated": 1795909127269,
+      "status_updated_at": "2026-11-28T23:38:47.269000Z",
+      "creator_user_id": "471415197991432192",
+      "roster_ids": [
+        3
+      ],
+      "team_labels": [
+        "Laporta Potty"
+      ],
+      "consenter_ids": [
+        3
+      ],
+      "consenter_team_labels": [
+        "Laporta Potty"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "11579",
+          "player_name": "Audric Estime",
+          "roster_id": 3,
+          "team_label": "Laporta Potty"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 12,
-    "transactions": 192,
+    "transactions": 193,
     "trades": 19,
     "waivers": 43,
-    "free_agent_moves": 129,
+    "free_agent_moves": 130,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 129,
+      "free_agent": 130,
       "trade": 19,
       "waiver": 43
     },
     "by_status": {
-      "complete": 177,
+      "complete": 178,
       "failed": 15
     }
   }
