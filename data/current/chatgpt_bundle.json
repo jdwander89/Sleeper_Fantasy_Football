@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-11-29T19:24:00.141746Z",
+    "generated_at": "2026-12-01T00:07:56.063867Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -2838,7 +2838,7 @@
         "injury_status": null,
         "years_exp": 3,
         "age": 25,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "search_rank": 184
       },
       "10218": {
@@ -2873,7 +2873,7 @@
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RB",
-        "search_rank": 125
+        "search_rank": 127
       },
       "10222": {
         "player_id": "10222",
@@ -3005,7 +3005,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RB",
@@ -3111,7 +3111,7 @@
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "QB",
-        "search_rank": 20
+        "search_rank": 22
       },
       "11575": {
         "player_id": "11575",
@@ -3260,7 +3260,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 2,
         "age": 23,
         "depth_chart_position": "TE",
@@ -3294,11 +3294,11 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "SWR",
-        "search_rank": 177
+        "search_rank": 176
       },
       "11618": {
         "player_id": "11618",
@@ -3332,7 +3332,7 @@
         "years_exp": 2,
         "age": 24,
         "depth_chart_position": "LWR",
-        "search_rank": 65
+        "search_rank": 63
       },
       "11624": {
         "player_id": "11624",
@@ -3549,7 +3549,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3753,7 +3753,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "RB",
@@ -3923,11 +3923,11 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "RB",
-        "search_rank": 384
+        "search_rank": 383
       },
       "12496": {
         "player_id": "12496",
@@ -3943,7 +3943,7 @@
         "injury_status": null,
         "years_exp": 1,
         "age": 23,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "search_rank": 693
       },
       "12497": {
@@ -4165,7 +4165,7 @@
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "TE",
-        "search_rank": 49
+        "search_rank": 48
       },
       "12519": {
         "player_id": "12519",
@@ -4417,11 +4417,11 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 27,
         "depth_chart_position": "QB",
-        "search_rank": 87
+        "search_rank": 88
       },
       "12547": {
         "player_id": "12547",
@@ -4523,7 +4523,7 @@
         "years_exp": 0,
         "age": 26,
         "depth_chart_position": "SWR",
-        "search_rank": 622
+        "search_rank": 624
       },
       "13269": {
         "player_id": "13269",
@@ -4692,7 +4692,7 @@
         "injury_status": null,
         "years_exp": 0,
         "age": 22,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "search_rank": 62
       },
       "13285": {
@@ -4710,7 +4710,7 @@
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "RWR",
-        "search_rank": 201
+        "search_rank": 199
       },
       "13286": {
         "player_id": "13286",
@@ -4876,7 +4876,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "LWR",
@@ -5046,7 +5046,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "LWR",
@@ -5114,7 +5114,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "RWR",
@@ -5220,7 +5220,7 @@
         "years_exp": 0,
         "age": 25,
         "depth_chart_position": "RB",
-        "search_rank": 161
+        "search_rank": 162
       },
       "13417": {
         "player_id": "13417",
@@ -5254,7 +5254,7 @@
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "TE",
-        "search_rank": 363
+        "search_rank": 365
       },
       "13424": {
         "player_id": "13424",
@@ -5369,7 +5369,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 12,
         "age": 33,
         "depth_chart_position": "LWR",
@@ -5390,7 +5390,7 @@
         "years_exp": 11,
         "age": 33,
         "depth_chart_position": "SWR",
-        "search_rank": 105
+        "search_rank": 104
       },
       "2505": {
         "player_id": "2505",
@@ -5556,7 +5556,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 9,
         "age": 31,
         "depth_chart_position": "QB",
@@ -5573,7 +5573,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 9,
         "age": 30,
         "depth_chart_position": "TE",
@@ -5726,7 +5726,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 9,
         "age": 33,
         "depth_chart_position": "RWR",
@@ -5764,7 +5764,7 @@
         "years_exp": 17,
         "age": 38,
         "depth_chart_position": "QB",
-        "search_rank": 66
+        "search_rank": 65
       },
       "4217": {
         "player_id": "4217",
@@ -5866,7 +5866,7 @@
         "years_exp": 8,
         "age": 31,
         "depth_chart_position": "QB",
-        "search_rank": 76
+        "search_rank": 77
       },
       "4943": {
         "player_id": "4943",
@@ -6087,7 +6087,7 @@
         "years_exp": 7,
         "age": 29,
         "depth_chart_position": "QB",
-        "search_rank": 89
+        "search_rank": 87
       },
       "5850": {
         "player_id": "5850",
@@ -6145,7 +6145,7 @@
         "name": "Daniel Jones",
         "first_name": "Daniel",
         "last_name": "Jones",
-        "team": null,
+        "team": "ATL",
         "position": "QB",
         "fantasy_positions": [
           "QB"
@@ -6168,7 +6168,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 7,
         "age": 30,
         "depth_chart_position": "SWR",
@@ -6324,7 +6324,7 @@
         "injury_status": null,
         "years_exp": 7,
         "age": 29,
-        "depth_chart_position": "RWR",
+        "depth_chart_position": "SWR",
         "search_rank": 697
       },
       "6770": {
@@ -6338,7 +6338,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 29,
         "depth_chart_position": "QB",
@@ -6529,7 +6529,7 @@
         "years_exp": 6,
         "age": 28,
         "depth_chart_position": "QB",
-        "search_rank": 27
+        "search_rank": 29
       },
       "7002": {
         "player_id": "7002",
@@ -6746,7 +6746,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 27,
         "depth_chart_position": "LWR",
@@ -6916,7 +6916,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 4,
         "age": 25,
         "depth_chart_position": "RB",
@@ -7035,7 +7035,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RWR",
@@ -7123,7 +7123,7 @@
         "injury_status": null,
         "years_exp": 4,
         "age": 26,
-        "depth_chart_position": "RWR",
+        "depth_chart_position": "LWR",
         "search_rank": 29
       },
       "8146": {
@@ -7276,7 +7276,7 @@
         "injury_status": null,
         "years_exp": 4,
         "age": 27,
-        "depth_chart_position": "RWR",
+        "depth_chart_position": "LWR",
         "search_rank": 171
       },
       "8183": {
@@ -7515,7 +7515,7 @@
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "QB",
-        "search_rank": 473
+        "search_rank": 471
       },
       "9479": {
         "player_id": "9479",
@@ -7545,7 +7545,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "TE",
@@ -7583,7 +7583,7 @@
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "TE",
-        "search_rank": 65
+        "search_rank": 63
       },
       "9486": {
         "player_id": "9486",
@@ -7800,7 +7800,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "RB",
@@ -7964,7 +7964,7 @@
         "name": "Jaleel McLaughlin",
         "first_name": "Jaleel",
         "last_name": "McLaughlin",
-        "team": null,
+        "team": "LAC",
         "position": "RB",
         "fantasy_positions": [
           "RB"
@@ -8191,7 +8191,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -8297,7 +8297,7 @@
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "RB",
-        "search_rank": 510
+        "search_rank": 512
       },
       "13268": {
         "player_id": "13268",
@@ -8381,7 +8381,7 @@
         "injury_status": null,
         "years_exp": 0,
         "age": 23,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "search_rank": 670
       },
       "13348": {
@@ -8432,7 +8432,7 @@
         "injury_status": null,
         "years_exp": 0,
         "age": 24,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "SWR",
         "search_rank": 486
       },
       "13423": {
@@ -8865,7 +8865,7 @@
         "name": "Cody White",
         "first_name": "Cody",
         "last_name": "White",
-        "team": null,
+        "team": "MIN",
         "position": "WR",
         "fantasy_positions": [
           "WR"
@@ -8925,7 +8925,7 @@
         "injury_status": null,
         "years_exp": 5,
         "age": 27,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "search_rank": 691
       },
       "7607": {
@@ -9001,13 +9001,13 @@
         "name": "Dameon Pierce",
         "first_name": "Dameon",
         "last_name": "Pierce",
-        "team": null,
+        "team": "CHI",
         "position": "RB",
         "fantasy_positions": [
           "RB"
         ],
-        "status": "Inactive",
-        "injury_status": "Questionable",
+        "status": "Active",
+        "injury_status": null,
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": null,
@@ -30372,20 +30372,20 @@
               {
                 "roster_id": 1,
                 "team_label": "It’s Herbie Hancock",
-                "points": 42.3,
+                "points": 92.6,
                 "custom_points": null
               },
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 46.94,
+                "points": 89.74,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 11,
-              "team_label": "MOJO",
-              "points": 46.94
+              "roster_id": 1,
+              "team_label": "It’s Herbie Hancock",
+              "points": 92.6
             }
           },
           {
@@ -30395,20 +30395,20 @@
               {
                 "roster_id": 4,
                 "team_label": "Puka Troopas",
-                "points": 55.1,
+                "points": 102.22,
                 "custom_points": null
               },
               {
                 "roster_id": 12,
                 "team_label": "gullickson",
-                "points": 25.8,
+                "points": 73.54,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 4,
               "team_label": "Puka Troopas",
-              "points": 55.1
+              "points": 102.22
             }
           },
           {
@@ -30418,20 +30418,20 @@
               {
                 "roster_id": 3,
                 "team_label": "Laporta Potty",
-                "points": 106.96,
+                "points": 158.06,
                 "custom_points": null
               },
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 104.14,
+                "points": 141.52,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 3,
               "team_label": "Laporta Potty",
-              "points": 106.96
+              "points": 158.06
             }
           },
           {
@@ -30441,20 +30441,20 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 50.88,
+                "points": 64.02,
                 "custom_points": null
               },
               {
                 "roster_id": 6,
                 "team_label": "andrewwelle",
-                "points": 44.74,
+                "points": 128.44,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 2,
-              "team_label": "Washington Monument",
-              "points": 50.88
+              "roster_id": 6,
+              "team_label": "andrewwelle",
+              "points": 128.44
             }
           },
           {
@@ -30464,20 +30464,20 @@
               {
                 "roster_id": 8,
                 "team_label": "Back to the Future",
-                "points": 46.6,
+                "points": 140.6,
                 "custom_points": null
               },
               {
                 "roster_id": 9,
                 "team_label": "off",
-                "points": 65.6,
+                "points": 136.52,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 9,
-              "team_label": "off",
-              "points": 65.6
+              "roster_id": 8,
+              "team_label": "Back to the Future",
+              "points": 140.6
             }
           },
           {
@@ -30487,20 +30487,20 @@
               {
                 "roster_id": 5,
                 "team_label": "White Ice",
-                "points": 162.24,
+                "points": 176.74,
                 "custom_points": null
               },
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 33.16,
+                "points": 104.32,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 5,
               "team_label": "White Ice",
-              "points": 162.24
+              "points": 176.74
             }
           }
         ],
@@ -30510,7 +30510,7 @@
             "matchup_id": 1,
             "roster_id": 1,
             "team_label": "It’s Herbie Hancock",
-            "points": 42.3,
+            "points": 92.6,
             "custom_points": null,
             "players": [
               "11566",
@@ -30569,31 +30569,31 @@
               "9758"
             ],
             "players_points": {
-              "11566": 0.0,
-              "11576": 0.2,
+              "11566": 7.1,
+              "11576": 8.4,
               "11624": 0.0,
               "11625": 15.5,
-              "11643": 0.0,
-              "12495": 8.8,
-              "12498": 3.4,
+              "11643": 1.1,
+              "12495": 18.3,
+              "12498": 8.0,
               "12501": 4.9,
               "12529": 0.0,
-              "12533": 0.0,
+              "12533": 15.7,
               "12542": 0.0,
               "13281": 6.8,
-              "13296": 2.7,
+              "13296": 7.9,
               "13302": 0.0,
-              "13305": 0.0,
+              "13305": 1.9,
               "13347": 0.0,
               "13349": 0.0,
-              "13394": 5.0,
+              "13394": 10.8,
               "13402": 0.0,
               "13411": 0.0,
-              "13421": 0.0,
-              "8136": 0.0,
-              "9229": 2.08,
+              "13421": 9.9,
+              "8136": 2.6,
+              "9229": 16.42,
               "9756": 0.0,
-              "9758": 3.94
+              "9758": 23.54
             },
             "starters_points": {},
             "display": {
@@ -30660,7 +30660,7 @@
             "matchup_id": 4,
             "roster_id": 2,
             "team_label": "Washington Monument",
-            "points": 50.88,
+            "points": 64.02,
             "custom_points": null,
             "players": [
               "10235",
@@ -30721,29 +30721,29 @@
             "players_points": {
               "10235": 0.0,
               "12048": 0.0,
-              "12472": 0.0,
-              "12491": 0.0,
+              "12472": -1.0,
+              "12491": 2.8,
               "12492": 8.2,
               "12496": 1.1,
               "12504": 4.2,
-              "12509": 0.0,
+              "12509": 11.7,
               "12517": -1.5,
               "12718": 10.9,
               "13276": 0.0,
               "13289": 0.0,
               "13294": 15.1,
               "13297": 0.0,
-              "13338": 0.5,
+              "13338": 1.1,
               "13413": 2.9,
               "13417": 0.0,
               "13424": 0.0,
               "6904": 0.0,
-              "7523": 12.88,
-              "8210": 0.0,
-              "8676": 0.0,
+              "7523": 16.42,
+              "8210": 6.8,
+              "8676": -1.0,
               "9487": 0.0,
               "9504": 0.0,
-              "9754": 0.0
+              "9754": 3.2
             },
             "starters_points": {},
             "display": {
@@ -30810,7 +30810,7 @@
             "matchup_id": 3,
             "roster_id": 3,
             "team_label": "Laporta Potty",
-            "points": 106.96,
+            "points": 158.06,
             "custom_points": null,
             "players": [
               "10218",
@@ -30867,30 +30867,30 @@
               "9506"
             ],
             "players_points": {
-              "10218": 0.0,
+              "10218": 2.1,
               "10859": 14.4,
               "11584": 0.0,
               "11655": 0.0,
               "13150": 2.4,
-              "13269": 0.0,
-              "2216": 0.0,
-              "2449": 0.0,
+              "13269": 11.96,
+              "2216": 5.9,
+              "2449": 13.6,
               "4046": 5.16,
-              "4147": 2.6,
-              "4993": 0.0,
-              "5995": 12.6,
+              "4147": 6.4,
+              "4993": 2.1,
+              "5995": 14.5,
               "6427": 0.0,
               "6804": 8.62,
-              "6813": 24.8,
+              "6813": 32.9,
               "6819": 1.7,
               "7525": 43.0,
               "8110": 0.0,
-              "8112": 3.5,
+              "8112": 16.8,
               "8121": 0.0,
-              "9501": 0.0,
-              "9502": 4.7,
+              "9501": 4.0,
+              "9502": 10.4,
               "9506": 0.0,
-              "9509": 16.1
+              "9509": 26.3
             },
             "starters_points": {},
             "display": {
@@ -30955,7 +30955,7 @@
             "matchup_id": 2,
             "roster_id": 4,
             "team_label": "Puka Troopas",
-            "points": 55.1,
+            "points": 102.22,
             "custom_points": null,
             "players": [
               "11603",
@@ -31014,30 +31014,30 @@
               "9493"
             ],
             "players_points": {
-              "11603": 0.0,
+              "11603": 5.6,
               "11610": 3.3,
-              "11631": 0.0,
+              "11631": 1.7,
               "12457": 0.0,
               "12519": 7.5,
-              "12530": 3.0,
-              "13279": 5.9,
+              "12530": 5.8,
+              "13279": 22.1,
               "13293": 0.0,
               "13345": 15.2,
-              "1373": 10.0,
+              "1373": 13.52,
               "4033": 0.0,
-              "4035": 0.0,
+              "4035": 2.3,
               "4037": 0.0,
-              "4039": 0.0,
+              "4039": 13.8,
               "5870": 0.0,
-              "5967": 6.4,
+              "5967": 14.2,
               "7571": 0.0,
               "7594": 0.0,
               "8111": 0.0,
-              "8132": 0.0,
-              "8155": 0.7,
+              "8132": 16.6,
+              "8155": 2.3,
               "8183": 0.0,
               "8698": 0.0,
-              "9480": 9.4,
+              "9480": 10.8,
               "9493": 0.0
             },
             "starters_points": {},
@@ -31105,7 +31105,7 @@
             "matchup_id": 6,
             "roster_id": 5,
             "team_label": "White Ice",
-            "points": 162.24,
+            "points": 176.74,
             "custom_points": null,
             "players": [
               "10213",
@@ -31164,7 +31164,7 @@
               "9757"
             ],
             "players_points": {
-              "10213": 0.0,
+              "10213": 3.4,
               "10236": 3.3,
               "11560": 24.3,
               "11577": 4.6,
@@ -31172,20 +31172,20 @@
               "11620": 26.7,
               "12467": 0.0,
               "12497": 0.0,
-              "12499": 0.0,
+              "12499": 10.8,
               "13288": 0.3,
               "13317": 0.0,
               "1466": 11.1,
               "3294": 25.54,
-              "5001": 0.0,
+              "5001": 11.6,
               "7002": 0.0,
-              "7049": 0.0,
+              "7049": 2.0,
               "7564": 2.5,
-              "7569": 4.7,
+              "7569": 16.2,
               "8134": 6.3,
               "8148": 14.0,
               "9221": 48.2,
-              "9224": 1.0,
+              "9224": 4.0,
               "9225": 0.0,
               "9486": 0.0,
               "9757": 0.0
@@ -31255,7 +31255,7 @@
             "matchup_id": 4,
             "roster_id": 6,
             "team_label": "andrewwelle",
-            "points": 44.74,
+            "points": 128.44,
             "custom_points": null,
             "players": [
               "11628",
@@ -31314,31 +31314,31 @@
               "8135"
             ],
             "players_points": {
-              "11628": 3.6,
+              "11628": 16.3,
               "11638": 0.0,
-              "1166": 7.24,
-              "11834": 2.9,
-              "12483": 0.0,
-              "12506": 0.0,
+              "1166": 9.24,
+              "11834": 11.7,
+              "12483": 1.3,
+              "12506": 10.9,
               "12508": 0.0,
-              "12527": 0.0,
+              "12527": 13.8,
               "12534": 15.9,
               "13075": 6.0,
               "13353": 0.0,
-              "1479": 0.0,
-              "4034": 0.0,
+              "1479": 3.3,
+              "4034": 19.1,
               "4137": 0.0,
-              "4199": 4.5,
-              "4217": 0.0,
+              "4199": 14.0,
+              "4217": 13.5,
               "5854": 0.0,
-              "5872": 0.0,
+              "5872": 16.9,
               "6803": 0.0,
               "6806": 0.0,
               "7588": 33.3,
               "8119": 0.0,
-              "8122": 0.0,
-              "8135": 0.0,
-              "8146": 4.2
+              "8122": 5.4,
+              "8135": 2.8,
+              "8146": 10.4
             },
             "starters_points": {},
             "display": {
@@ -31405,7 +31405,7 @@
             "matchup_id": 6,
             "roster_id": 7,
             "team_label": "Commish is a bitch",
-            "points": 33.16,
+            "points": 104.32,
             "custom_points": null,
             "players": [
               "10222",
@@ -31465,30 +31465,30 @@
             ],
             "players_points": {
               "10222": 0.0,
-              "11559": 2.9,
-              "11632": 8.4,
+              "11559": 5.7,
+              "11632": 10.7,
               "11637": 0.0,
-              "12474": 4.0,
-              "12518": 4.0,
+              "12474": 8.8,
+              "12518": 12.3,
               "12526": 0.0,
               "12535": 0.0,
-              "12545": 2.46,
+              "12545": 13.22,
               "12547": 0.0,
-              "13264": 0.0,
+              "13264": 2.3,
               "13275": 0.0,
               "13277": 0.0,
-              "13298": 0.0,
-              "13311": 3.7,
-              "13414": 0.0,
+              "13298": 11.3,
+              "13311": 5.4,
+              "13414": 0.6,
               "13533": 0.2,
-              "4663": 0.0,
+              "4663": 5.9,
               "4892": 0.0,
               "7567": 0.0,
               "8167": 16.5,
               "8205": 0.0,
-              "8408": 1.8,
+              "8408": 13.5,
               "9479": 0.0,
-              "9488": 0.0
+              "9488": 26.8
             },
             "starters_points": {},
             "display": {
@@ -31555,7 +31555,7 @@
             "matchup_id": 5,
             "roster_id": 8,
             "team_label": "Back to the Future",
-            "points": 46.6,
+            "points": 140.6,
             "custom_points": null,
             "players": [
               "11435",
@@ -31624,21 +31624,21 @@
               "12521": 0.0,
               "12531": 0.0,
               "13270": 0.0,
-              "13301": 0.0,
+              "13301": 7.2,
               "13346": 0.0,
-              "4017": 0.0,
+              "4017": 17.4,
               "6786": 20.4,
-              "6794": 9.7,
+              "6794": 15.4,
               "6797": 0.0,
-              "7611": 0.0,
+              "7611": 41.0,
               "8125": 0.0,
-              "8130": 0.0,
-              "8131": 0.0,
+              "8130": 18.7,
+              "8131": 4.0,
               "8142": 0.0,
               "8150": 16.5,
               "8151": 0.0,
               "9500": 2.3,
-              "9753": 0.0
+              "9753": 10.0
             },
             "starters_points": {},
             "display": {
@@ -31705,7 +31705,7 @@
             "matchup_id": 5,
             "roster_id": 9,
             "team_label": "off",
-            "points": 65.6,
+            "points": 136.52,
             "custom_points": null,
             "players": [
               "10219",
@@ -31764,29 +31764,29 @@
               "9226"
             ],
             "players_points": {
-              "10219": 20.6,
+              "10219": 21.8,
               "10229": 3.9,
-              "11565": 7.7,
+              "11565": 12.62,
               "11583": 0.0,
               "12489": 0.0,
               "12493": 0.0,
-              "12507": 0.0,
+              "12507": 19.9,
               "12634": 0.0,
               "13272": 0.0,
-              "13285": 15.3,
+              "13285": 24.0,
               "13330": 2.9,
               "13380": 0.0,
               "13405": 0.0,
-              "3257": 4.62,
+              "3257": 14.44,
               "3321": 0.0,
               "3634": 5.0,
               "5849": 0.0,
-              "6130": 0.9,
-              "7553": 1.2,
+              "6130": 2.9,
+              "7553": 4.9,
               "8137": 11.7,
-              "8144": 1.9,
+              "8144": 19.9,
               "8154": 0.0,
-              "8172": 3.3,
+              "8172": 17.8,
               "8188": 0.0,
               "9226": 0.0
             },
@@ -31855,7 +31855,7 @@
             "matchup_id": 3,
             "roster_id": 10,
             "team_label": "Goin in Ra",
-            "points": 104.14,
+            "points": 141.52,
             "custom_points": null,
             "players": [
               "11626",
@@ -31916,20 +31916,20 @@
               "11729": 3.5,
               "11783": 0.0,
               "12490": 0.0,
-              "12522": 10.84,
+              "12522": 24.42,
               "12536": 0.0,
-              "13286": 0.0,
+              "13286": 4.4,
               "13337": 19.6,
-              "3198": 2.8,
+              "3198": 9.6,
               "3271": 2.4,
               "4881": 0.0,
-              "4943": 0.0,
+              "4943": 15.04,
               "4950": 0.0,
-              "5844": 11.1,
+              "5844": 18.3,
               "5846": 12.6,
               "5848": 0.0,
               "5927": 0.0,
-              "5947": 6.6,
+              "5947": 12.0,
               "6790": 29.2,
               "7547": 21.6,
               "7600": 1.1,
@@ -32000,7 +32000,7 @@
             "matchup_id": 1,
             "roster_id": 11,
             "team_label": "MOJO",
-            "points": 46.94,
+            "points": 89.74,
             "custom_points": null,
             "players": [
               "11563",
@@ -32062,20 +32062,20 @@
               "11563": 0.46,
               "11575": 0.6,
               "11604": 0.0,
-              "12469": 0.0,
-              "12481": 3.9,
+              "12469": 6.1,
+              "12481": 7.3,
               "12482": 3.1,
-              "12540": 3.5,
+              "12540": 8.9,
               "13320": 0.0,
               "2133": 0.0,
-              "3214": 0.0,
+              "3214": 8.8,
               "4066": 0.0,
-              "4177": 0.0,
+              "4177": 12.2,
               "4984": 3.54,
               "5045": 1.4,
               "5850": 0.0,
               "5859": 0.0,
-              "5892": 4.1,
+              "5892": 6.9,
               "6039": 3.2,
               "6801": 0.0,
               "7021": 5.4,
@@ -32083,7 +32083,7 @@
               "8138": 19.5,
               "8228": 5.6,
               "9228": 0.0,
-              "9482": 0.0
+              "9482": 18.3
             },
             "starters_points": {},
             "display": {
@@ -32150,7 +32150,7 @@
             "matchup_id": 2,
             "roster_id": 12,
             "team_label": "gullickson",
-            "points": 25.8,
+            "points": 73.54,
             "custom_points": null,
             "players": [
               "10232",
@@ -32211,12 +32211,12 @@
             "players_points": {
               "10232": 0.0,
               "11237": 0.0,
-              "11608": -0.3,
+              "11608": 1.2,
               "11618": 0.0,
-              "11635": 0.0,
-              "11647": 0.0,
+              "11635": 5.8,
+              "11647": 6.9,
               "12487": 0.0,
-              "12512": 0.0,
+              "12512": 8.6,
               "13274": 6.8,
               "13278": 0.0,
               "13287": 0.0,
@@ -32226,14 +32226,14 @@
               "4454": 0.0,
               "4866": 0.7,
               "4983": 3.5,
-              "5012": 0.0,
+              "5012": 4.0,
               "5022": 1.9,
               "5906": 0.0,
-              "6770": 12.4,
-              "7543": 6.3,
+              "6770": 19.14,
+              "7543": 11.9,
               "8180": 0.0,
               "9508": 0.0,
-              "9997": 1.0
+              "9997": 22.0
             },
             "starters_points": {},
             "display": {

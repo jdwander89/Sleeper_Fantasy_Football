@@ -13,7 +13,7 @@
     "injury_status": null,
     "years_exp": 3,
     "age": 25,
-    "depth_chart_position": "LWR",
+    "depth_chart_position": "RWR",
     "search_rank": 184
   },
   "10218": {
@@ -48,7 +48,7 @@
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RB",
-    "search_rank": 125
+    "search_rank": 127
   },
   "10222": {
     "player_id": "10222",
@@ -180,7 +180,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RB",
@@ -286,7 +286,7 @@
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "QB",
-    "search_rank": 20
+    "search_rank": 22
   },
   "11575": {
     "player_id": "11575",
@@ -435,7 +435,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 23,
     "depth_chart_position": "TE",
@@ -469,11 +469,11 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "SWR",
-    "search_rank": 177
+    "search_rank": 176
   },
   "11618": {
     "player_id": "11618",
@@ -507,7 +507,7 @@
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "LWR",
-    "search_rank": 65
+    "search_rank": 63
   },
   "11624": {
     "player_id": "11624",
@@ -724,7 +724,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -928,7 +928,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "RB",
@@ -1098,11 +1098,11 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "RB",
-    "search_rank": 384
+    "search_rank": 383
   },
   "12496": {
     "player_id": "12496",
@@ -1118,7 +1118,7 @@
     "injury_status": null,
     "years_exp": 1,
     "age": 23,
-    "depth_chart_position": "LWR",
+    "depth_chart_position": "RWR",
     "search_rank": 693
   },
   "12497": {
@@ -1340,7 +1340,7 @@
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "TE",
-    "search_rank": 49
+    "search_rank": 48
   },
   "12519": {
     "player_id": "12519",
@@ -1592,11 +1592,11 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 27,
     "depth_chart_position": "QB",
-    "search_rank": 87
+    "search_rank": 88
   },
   "12547": {
     "player_id": "12547",
@@ -1698,7 +1698,7 @@
     "years_exp": 0,
     "age": 26,
     "depth_chart_position": "SWR",
-    "search_rank": 622
+    "search_rank": 624
   },
   "13269": {
     "player_id": "13269",
@@ -1867,7 +1867,7 @@
     "injury_status": null,
     "years_exp": 0,
     "age": 22,
-    "depth_chart_position": "LWR",
+    "depth_chart_position": "RWR",
     "search_rank": 62
   },
   "13285": {
@@ -1885,7 +1885,7 @@
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "RWR",
-    "search_rank": 201
+    "search_rank": 199
   },
   "13286": {
     "player_id": "13286",
@@ -2051,7 +2051,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "LWR",
@@ -2221,7 +2221,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "LWR",
@@ -2289,7 +2289,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "RWR",
@@ -2395,7 +2395,7 @@
     "years_exp": 0,
     "age": 25,
     "depth_chart_position": "RB",
-    "search_rank": 161
+    "search_rank": 162
   },
   "13417": {
     "player_id": "13417",
@@ -2429,7 +2429,7 @@
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "TE",
-    "search_rank": 363
+    "search_rank": 365
   },
   "13424": {
     "player_id": "13424",
@@ -2544,7 +2544,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 12,
     "age": 33,
     "depth_chart_position": "LWR",
@@ -2565,7 +2565,7 @@
     "years_exp": 11,
     "age": 33,
     "depth_chart_position": "SWR",
-    "search_rank": 105
+    "search_rank": 104
   },
   "2505": {
     "player_id": "2505",
@@ -2731,7 +2731,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 9,
     "age": 31,
     "depth_chart_position": "QB",
@@ -2748,7 +2748,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "TE",
@@ -2901,7 +2901,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 9,
     "age": 33,
     "depth_chart_position": "RWR",
@@ -2939,7 +2939,7 @@
     "years_exp": 17,
     "age": 38,
     "depth_chart_position": "QB",
-    "search_rank": 66
+    "search_rank": 65
   },
   "4217": {
     "player_id": "4217",
@@ -3041,7 +3041,7 @@
     "years_exp": 8,
     "age": 31,
     "depth_chart_position": "QB",
-    "search_rank": 76
+    "search_rank": 77
   },
   "4943": {
     "player_id": "4943",
@@ -3262,7 +3262,7 @@
     "years_exp": 7,
     "age": 29,
     "depth_chart_position": "QB",
-    "search_rank": 89
+    "search_rank": 87
   },
   "5850": {
     "player_id": "5850",
@@ -3320,7 +3320,7 @@
     "name": "Daniel Jones",
     "first_name": "Daniel",
     "last_name": "Jones",
-    "team": null,
+    "team": "ATL",
     "position": "QB",
     "fantasy_positions": [
       "QB"
@@ -3343,7 +3343,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 7,
     "age": 30,
     "depth_chart_position": "SWR",
@@ -3499,7 +3499,7 @@
     "injury_status": null,
     "years_exp": 7,
     "age": 29,
-    "depth_chart_position": "RWR",
+    "depth_chart_position": "SWR",
     "search_rank": 697
   },
   "6770": {
@@ -3513,7 +3513,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 6,
     "age": 29,
     "depth_chart_position": "QB",
@@ -3704,7 +3704,7 @@
     "years_exp": 6,
     "age": 28,
     "depth_chart_position": "QB",
-    "search_rank": 27
+    "search_rank": 29
   },
   "7002": {
     "player_id": "7002",
@@ -3921,7 +3921,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 5,
     "age": 27,
     "depth_chart_position": "LWR",
@@ -4091,7 +4091,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 4,
     "age": 25,
     "depth_chart_position": "RB",
@@ -4210,7 +4210,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "RWR",
@@ -4298,7 +4298,7 @@
     "injury_status": null,
     "years_exp": 4,
     "age": 26,
-    "depth_chart_position": "RWR",
+    "depth_chart_position": "LWR",
     "search_rank": 29
   },
   "8146": {
@@ -4451,7 +4451,7 @@
     "injury_status": null,
     "years_exp": 4,
     "age": 27,
-    "depth_chart_position": "RWR",
+    "depth_chart_position": "LWR",
     "search_rank": 171
   },
   "8183": {
@@ -4690,7 +4690,7 @@
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "QB",
-    "search_rank": 473
+    "search_rank": 471
   },
   "9479": {
     "player_id": "9479",
@@ -4720,7 +4720,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 3,
     "age": 25,
     "depth_chart_position": "TE",
@@ -4758,7 +4758,7 @@
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "TE",
-    "search_rank": 65
+    "search_rank": 63
   },
   "9486": {
     "player_id": "9486",
@@ -4975,7 +4975,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 25,
     "depth_chart_position": "RB",
@@ -5139,7 +5139,7 @@
     "name": "Jaleel McLaughlin",
     "first_name": "Jaleel",
     "last_name": "McLaughlin",
-    "team": null,
+    "team": "LAC",
     "position": "RB",
     "fantasy_positions": [
       "RB"
@@ -5366,7 +5366,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "SWR",
@@ -5472,7 +5472,7 @@
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "RB",
-    "search_rank": 510
+    "search_rank": 512
   },
   "13268": {
     "player_id": "13268",
@@ -5556,7 +5556,7 @@
     "injury_status": null,
     "years_exp": 0,
     "age": 23,
-    "depth_chart_position": "LWR",
+    "depth_chart_position": "RWR",
     "search_rank": 670
   },
   "13348": {
@@ -5607,7 +5607,7 @@
     "injury_status": null,
     "years_exp": 0,
     "age": 24,
-    "depth_chart_position": "LWR",
+    "depth_chart_position": "SWR",
     "search_rank": 486
   },
   "13423": {
@@ -6040,7 +6040,7 @@
     "name": "Cody White",
     "first_name": "Cody",
     "last_name": "White",
-    "team": null,
+    "team": "MIN",
     "position": "WR",
     "fantasy_positions": [
       "WR"
@@ -6100,7 +6100,7 @@
     "injury_status": null,
     "years_exp": 5,
     "age": 27,
-    "depth_chart_position": "LWR",
+    "depth_chart_position": "RWR",
     "search_rank": 691
   },
   "7607": {
@@ -6176,13 +6176,13 @@
     "name": "Dameon Pierce",
     "first_name": "Dameon",
     "last_name": "Pierce",
-    "team": null,
+    "team": "CHI",
     "position": "RB",
     "fantasy_positions": [
       "RB"
     ],
-    "status": "Inactive",
-    "injury_status": "Questionable",
+    "status": "Active",
+    "injury_status": null,
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": null,

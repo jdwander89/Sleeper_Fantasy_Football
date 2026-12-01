@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T19:24:02.868457Z",
-    "source_snapshot_generated_at": "2026-11-29T19:24:00.172376Z",
+    "generated_at": "2026-12-01T00:07:59.791121Z",
+    "source_snapshot_generated_at": "2026-12-01T00:07:56.109621Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -112,7 +112,7 @@
           "name": "Ollie Gordon II",
           "team": "MIA",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11576",
@@ -376,7 +376,7 @@
           "name": "Mike Evans",
           "team": "SF",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4993",
@@ -467,7 +467,7 @@
           "name": "Brenton Strange",
           "team": "JAX",
           "position": "TE",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "8155",
@@ -682,7 +682,7 @@
           "name": "Deebo Samuel Sr.",
           "team": "SF",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4217",
@@ -765,7 +765,7 @@
           "name": "Tyler Shough",
           "team": "NO",
           "position": "QB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8408",
@@ -876,7 +876,7 @@
           "name": "Deshaun Watson",
           "team": "CLE",
           "position": "QB",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "7611",
@@ -932,7 +932,7 @@
           "name": "Antonio Williams",
           "team": "WAS",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "reserve": [
@@ -1216,7 +1216,7 @@
           "name": "Cam Skattebo",
           "team": "NYG",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8138",
@@ -1230,7 +1230,7 @@
           "name": "Mack Hollins",
           "team": "NE",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7526",
@@ -1320,7 +1320,7 @@
           "name": "Joe Burrow",
           "team": "CIN",
           "position": "QB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12512",
@@ -2969,20 +2969,20 @@
               {
                 "roster_id": 1,
                 "team_label": "It’s Herbie Hancock",
-                "points": 42.3,
+                "points": 92.6,
                 "custom_points": null
               },
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 46.94,
+                "points": 89.74,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 11,
-              "team_label": "MOJO",
-              "points": 46.94
+              "roster_id": 1,
+              "team_label": "It’s Herbie Hancock",
+              "points": 92.6
             }
           },
           {
@@ -2991,20 +2991,20 @@
               {
                 "roster_id": 4,
                 "team_label": "Puka Troopas",
-                "points": 55.1,
+                "points": 102.22,
                 "custom_points": null
               },
               {
                 "roster_id": 12,
                 "team_label": "gullickson",
-                "points": 25.8,
+                "points": 73.54,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 4,
               "team_label": "Puka Troopas",
-              "points": 55.1
+              "points": 102.22
             }
           },
           {
@@ -3013,20 +3013,20 @@
               {
                 "roster_id": 3,
                 "team_label": "Laporta Potty",
-                "points": 106.96,
+                "points": 158.06,
                 "custom_points": null
               },
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 104.14,
+                "points": 141.52,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 3,
               "team_label": "Laporta Potty",
-              "points": 106.96
+              "points": 158.06
             }
           },
           {
@@ -3035,20 +3035,20 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 50.88,
+                "points": 64.02,
                 "custom_points": null
               },
               {
                 "roster_id": 6,
                 "team_label": "andrewwelle",
-                "points": 44.74,
+                "points": 128.44,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 2,
-              "team_label": "Washington Monument",
-              "points": 50.88
+              "roster_id": 6,
+              "team_label": "andrewwelle",
+              "points": 128.44
             }
           },
           {
@@ -3057,20 +3057,20 @@
               {
                 "roster_id": 8,
                 "team_label": "Back to the Future",
-                "points": 46.6,
+                "points": 140.6,
                 "custom_points": null
               },
               {
                 "roster_id": 9,
                 "team_label": "off",
-                "points": 65.6,
+                "points": 136.52,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 9,
-              "team_label": "off",
-              "points": 65.6
+              "roster_id": 8,
+              "team_label": "Back to the Future",
+              "points": 140.6
             }
           },
           {
@@ -3079,20 +3079,20 @@
               {
                 "roster_id": 5,
                 "team_label": "White Ice",
-                "points": 162.24,
+                "points": 176.74,
                 "custom_points": null
               },
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 33.16,
+                "points": 104.32,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 5,
               "team_label": "White Ice",
-              "points": 162.24
+              "points": 176.74
             }
           }
         ],
