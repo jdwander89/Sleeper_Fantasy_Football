@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-01T00:07:56.063867Z",
+    "generated_at": "2026-12-02T09:06:39.022657Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -43,7 +43,7 @@
     ],
     "settings": {
       "best_ball": 0,
-      "last_report": 11,
+      "last_report": 12,
       "waiver_budget": 100,
       "disable_adds": 0,
       "capacity_override": 0,
@@ -60,7 +60,7 @@
       "playoff_type": 1,
       "taxi_slots": 0,
       "sub_start_time_eligibility": 0,
-      "last_scored_leg": 11,
+      "last_scored_leg": 12,
       "daily_waivers_days": 1093,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -89,7 +89,7 @@
       "trade_review_days": 0,
       "bench_lock": 1,
       "offseason_adds": 0,
-      "leg": 12,
+      "leg": 13,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
       "daily_waivers_last_ran": 9
@@ -213,15 +213,15 @@
       "st_ff": 1.0
     },
     "nfl_state": {
-      "week": 12,
-      "season_type": "regular",
+      "week": 13,
+      "leg": 13,
       "season": "2026",
-      "leg": 12,
+      "season_type": "regular",
       "league_season": "2026",
       "previous_season": "2025",
       "season_start_date": "2026-09-09",
-      "display_week": 12,
-      "league_create_season": "2026",
+      "display_week": 13,
+      "league_create_season": "2027",
       "season_has_scores": true
     }
   },
@@ -275,46 +275,46 @@
         }
       },
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0
       },
       "points": {
-        "points_for": 1006.0,
-        "points_against": 1159.44,
-        "raw_fpts": 1006,
-        "raw_fpts_decimal": 0,
-        "raw_fpts_against": 1159,
-        "raw_fpts_against_decimal": 44
+        "points_for": 1098.6,
+        "points_against": 1249.18,
+        "raw_fpts": 1098,
+        "raw_fpts_decimal": 60,
+        "raw_fpts_against": 1249,
+        "raw_fpts_against_decimal": 18
       },
       "waivers": {
-        "waiver_position": 9,
+        "waiver_position": 8,
         "waiver_budget_used": 1
       },
       "activity": {
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1006,
-        "fpts_against": 1159,
-        "fpts_against_decimal": 44,
-        "fpts_decimal": 0,
+        "fpts": 1098,
+        "fpts_against": 1249,
+        "fpts_against_decimal": 18,
+        "fpts_decimal": 60,
         "losses": 7,
-        "ppts": 1242,
-        "ppts_decimal": 30,
+        "ppts": 1360,
+        "ppts_decimal": 34,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 1,
-        "waiver_position": 9,
-        "wins": 4
+        "waiver_position": 8,
+        "wins": 5
       },
       "metadata": {
         "allow_pn_inactive_starters": "off",
         "allow_pn_player_injury_status": "off",
         "allow_pn_scoring": "off",
-        "record": "LWWLWLLWLLL",
+        "record": "LWWLWLLWLLLW",
         "restrict_pn_scoring_starters_only": "off",
-        "streak": "3L"
+        "streak": "1W"
       }
     },
     {
@@ -358,41 +358,41 @@
       },
       "record": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "points": {
-        "points_for": 1099.48,
-        "points_against": 1432.7,
-        "raw_fpts": 1099,
-        "raw_fpts_decimal": 48,
-        "raw_fpts_against": 1432,
-        "raw_fpts_against_decimal": 70
+        "points_for": 1163.5,
+        "points_against": 1561.14,
+        "raw_fpts": 1163,
+        "raw_fpts_decimal": 50,
+        "raw_fpts_against": 1561,
+        "raw_fpts_against_decimal": 14
       },
       "waivers": {
-        "waiver_position": 11,
-        "waiver_budget_used": 45
+        "waiver_position": 12,
+        "waiver_budget_used": 80
       },
       "activity": {
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1099,
-        "fpts_against": 1432,
-        "fpts_against_decimal": 70,
-        "fpts_decimal": 48,
-        "losses": 9,
-        "ppts": 1338,
-        "ppts_decimal": 74,
+        "fpts": 1163,
+        "fpts_against": 1561,
+        "fpts_against_decimal": 14,
+        "fpts_decimal": 50,
+        "losses": 10,
+        "ppts": 1418,
+        "ppts_decimal": 6,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 45,
-        "waiver_position": 11,
+        "waiver_budget_used": 80,
+        "waiver_position": 12,
         "wins": 2
       },
       "metadata": {
-        "record": "WLLLLWLLLLL",
-        "streak": "5L"
+        "record": "WLLLLWLLLLLL",
+        "streak": "6L"
       }
     },
     {
@@ -414,42 +414,42 @@
         }
       },
       "record": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "points": {
-        "points_for": 1399.46,
-        "points_against": 1344.54,
-        "raw_fpts": 1399,
-        "raw_fpts_decimal": 46,
-        "raw_fpts_against": 1344,
-        "raw_fpts_against_decimal": 54
+        "points_for": 1586.22,
+        "points_against": 1486.06,
+        "raw_fpts": 1586,
+        "raw_fpts_decimal": 22,
+        "raw_fpts_against": 1486,
+        "raw_fpts_against_decimal": 6
       },
       "waivers": {
-        "waiver_position": 7,
+        "waiver_position": 6,
         "waiver_budget_used": 32
       },
       "activity": {
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1399,
-        "fpts_against": 1344,
-        "fpts_against_decimal": 54,
-        "fpts_decimal": 46,
+        "fpts": 1586,
+        "fpts_against": 1486,
+        "fpts_against_decimal": 6,
+        "fpts_decimal": 22,
         "losses": 6,
-        "ppts": 1626,
-        "ppts_decimal": 6,
+        "ppts": 1828,
+        "ppts_decimal": 22,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 32,
-        "waiver_position": 7,
-        "wins": 5
+        "waiver_position": 6,
+        "wins": 6
       },
       "metadata": {
-        "record": "LWLWWWLWLLL",
-        "streak": "3L"
+        "record": "LWLWWWLWLLLW",
+        "streak": "1W"
       }
     },
     {
@@ -470,17 +470,17 @@
         }
       },
       "record": {
-        "wins": 5,
+        "wins": 6,
         "losses": 5,
         "ties": 1
       },
       "points": {
-        "points_for": 1377.62,
-        "points_against": 1407.8,
-        "raw_fpts": 1377,
-        "raw_fpts_decimal": 62,
-        "raw_fpts_against": 1407,
-        "raw_fpts_against_decimal": 80
+        "points_for": 1523.84,
+        "points_against": 1483.74,
+        "raw_fpts": 1523,
+        "raw_fpts_decimal": 84,
+        "raw_fpts_against": 1483,
+        "raw_fpts_against_decimal": 74
       },
       "waivers": {
         "waiver_position": 1,
@@ -490,24 +490,24 @@
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1377,
-        "fpts_against": 1407,
-        "fpts_against_decimal": 80,
-        "fpts_decimal": 62,
+        "fpts": 1523,
+        "fpts_against": 1483,
+        "fpts_against_decimal": 74,
+        "fpts_decimal": 84,
         "losses": 5,
-        "ppts": 1608,
-        "ppts_decimal": 22,
+        "ppts": 1768,
+        "ppts_decimal": 44,
         "ties": 1,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 1,
-        "wins": 5
+        "wins": 6
       },
       "metadata": {
         "allow_pn_news": "off",
         "allow_pn_scoring": "off",
-        "record": "LLLLWWTWWLW",
-        "streak": "1W"
+        "record": "LLLLWWTWWLWW",
+        "streak": "2W"
       }
     },
     {
@@ -528,42 +528,42 @@
         }
       },
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "points": {
-        "points_for": 1467.06,
-        "points_against": 1244.04,
-        "raw_fpts": 1467,
-        "raw_fpts_decimal": 6,
-        "raw_fpts_against": 1244,
-        "raw_fpts_against_decimal": 4
+        "points_for": 1643.8,
+        "points_against": 1367.36,
+        "raw_fpts": 1643,
+        "raw_fpts_decimal": 80,
+        "raw_fpts_against": 1367,
+        "raw_fpts_against_decimal": 36
       },
       "waivers": {
-        "waiver_position": 5,
+        "waiver_position": 4,
         "waiver_budget_used": 15
       },
       "activity": {
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1467,
-        "fpts_against": 1244,
-        "fpts_against_decimal": 4,
-        "fpts_decimal": 6,
+        "fpts": 1643,
+        "fpts_against": 1367,
+        "fpts_against_decimal": 36,
+        "fpts_decimal": 80,
         "losses": 4,
-        "ppts": 1749,
-        "ppts_decimal": 20,
+        "ppts": 1941,
+        "ppts_decimal": 84,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 15,
-        "waiver_position": 5,
-        "wins": 7
+        "waiver_position": 4,
+        "wins": 8
       },
       "metadata": {
-        "record": "WLWLWLLWWWW",
-        "streak": "4W"
+        "record": "WLWLWLLWWWWW",
+        "streak": "5W"
       }
     },
     {
@@ -583,42 +583,42 @@
         }
       },
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "points": {
-        "points_for": 1365.36,
-        "points_against": 1196.8,
-        "raw_fpts": 1365,
-        "raw_fpts_decimal": 36,
-        "raw_fpts_against": 1196,
-        "raw_fpts_against_decimal": 80
+        "points_for": 1493.8,
+        "points_against": 1260.82,
+        "raw_fpts": 1493,
+        "raw_fpts_decimal": 80,
+        "raw_fpts_against": 1260,
+        "raw_fpts_against_decimal": 82
       },
       "waivers": {
-        "waiver_position": 8,
+        "waiver_position": 7,
         "waiver_budget_used": 15
       },
       "activity": {
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1365,
-        "fpts_against": 1196,
-        "fpts_against_decimal": 80,
-        "fpts_decimal": 36,
+        "fpts": 1493,
+        "fpts_against": 1260,
+        "fpts_against_decimal": 82,
+        "fpts_decimal": 80,
         "losses": 4,
-        "ppts": 1564,
-        "ppts_decimal": 62,
+        "ppts": 1716,
+        "ppts_decimal": 66,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 15,
-        "waiver_position": 8,
-        "wins": 7
+        "waiver_position": 7,
+        "wins": 8
       },
       "metadata": {
-        "record": "LLWWLWWLWWW",
-        "streak": "3W"
+        "record": "LLWWLWWLWWWW",
+        "streak": "4W"
       }
     },
     {
@@ -659,42 +659,42 @@
       },
       "record": {
         "wins": 7,
-        "losses": 3,
+        "losses": 4,
         "ties": 1
       },
       "points": {
-        "points_for": 1269.1,
-        "points_against": 1113.14,
-        "raw_fpts": 1269,
-        "raw_fpts_decimal": 10,
-        "raw_fpts_against": 1113,
-        "raw_fpts_against_decimal": 14
+        "points_for": 1392.42,
+        "points_against": 1289.88,
+        "raw_fpts": 1392,
+        "raw_fpts_decimal": 42,
+        "raw_fpts_against": 1289,
+        "raw_fpts_against_decimal": 88
       },
       "waivers": {
-        "waiver_position": 6,
+        "waiver_position": 5,
         "waiver_budget_used": 42
       },
       "activity": {
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1269,
-        "fpts_against": 1113,
-        "fpts_against_decimal": 14,
-        "fpts_decimal": 10,
-        "losses": 3,
-        "ppts": 1446,
-        "ppts_decimal": 78,
+        "fpts": 1392,
+        "fpts_against": 1289,
+        "fpts_against_decimal": 88,
+        "fpts_decimal": 42,
+        "losses": 4,
+        "ppts": 1574,
+        "ppts_decimal": 30,
         "ties": 1,
         "total_moves": 0,
         "waiver_budget_used": 42,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 7
       },
       "metadata": {
         "p_nick_3164": "ZEEK",
-        "record": "LWWWWWTLWWL",
-        "streak": "1L"
+        "record": "LWWWWWTLWWLL",
+        "streak": "2L"
       }
     },
     {
@@ -735,44 +735,44 @@
         }
       },
       "record": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "points": {
-        "points_for": 1470.04,
-        "points_against": 1243.04,
-        "raw_fpts": 1470,
+        "points_for": 1631.04,
+        "points_against": 1379.56,
+        "raw_fpts": 1631,
         "raw_fpts_decimal": 4,
-        "raw_fpts_against": 1243,
-        "raw_fpts_against_decimal": 4
+        "raw_fpts_against": 1379,
+        "raw_fpts_against_decimal": 56
       },
       "waivers": {
-        "waiver_position": 10,
-        "waiver_budget_used": 32
+        "waiver_position": 11,
+        "waiver_budget_used": 74
       },
       "activity": {
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1470,
-        "fpts_against": 1243,
-        "fpts_against_decimal": 4,
+        "fpts": 1631,
+        "fpts_against": 1379,
+        "fpts_against_decimal": 56,
         "fpts_decimal": 4,
         "losses": 3,
-        "ppts": 1751,
+        "ppts": 1939,
         "ppts_decimal": 80,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 32,
-        "waiver_position": 10,
-        "wins": 8
+        "waiver_budget_used": 74,
+        "waiver_position": 11,
+        "wins": 9
       },
       "metadata": {
         "allow_pn_news": "on",
         "allow_pn_scoring": "on",
-        "record": "WWLWWWWLWLW",
-        "streak": "1W"
+        "record": "WWLWWWWLWLWW",
+        "streak": "2W"
       }
     },
     {
@@ -805,45 +805,45 @@
       },
       "record": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "points": {
-        "points_for": 1002.52,
-        "points_against": 1262.3,
-        "raw_fpts": 1002,
-        "raw_fpts_decimal": 52,
-        "raw_fpts_against": 1262,
+        "points_for": 1139.04,
+        "points_against": 1423.3,
+        "raw_fpts": 1139,
+        "raw_fpts_decimal": 4,
+        "raw_fpts_against": 1423,
         "raw_fpts_against_decimal": 30
       },
       "waivers": {
-        "waiver_position": 4,
-        "waiver_budget_used": 0
+        "waiver_position": 10,
+        "waiver_budget_used": 100
       },
       "activity": {
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1002,
-        "fpts_against": 1262,
+        "fpts": 1139,
+        "fpts_against": 1423,
         "fpts_against_decimal": 30,
-        "fpts_decimal": 52,
-        "losses": 9,
-        "ppts": 1260,
-        "ppts_decimal": 96,
+        "fpts_decimal": 4,
+        "losses": 10,
+        "ppts": 1400,
+        "ppts_decimal": 40,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 0,
-        "waiver_position": 4,
+        "waiver_budget_used": 100,
+        "waiver_position": 10,
         "wins": 2
       },
       "metadata": {
         "allow_pn_inactive_starters": "off",
         "allow_pn_player_injury_status": "off",
         "allow_pn_scoring": "off",
-        "record": "LLLLLLWLLWL",
+        "record": "LLLLLLWLLWLL",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "1L"
+        "streak": "2L"
       }
     },
     {
@@ -877,16 +877,16 @@
       },
       "record": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "points": {
-        "points_for": 1287.38,
-        "points_against": 1364.78,
-        "raw_fpts": 1287,
-        "raw_fpts_decimal": 38,
-        "raw_fpts_against": 1364,
-        "raw_fpts_against_decimal": 78
+        "points_for": 1428.9,
+        "points_against": 1551.54,
+        "raw_fpts": 1428,
+        "raw_fpts_decimal": 90,
+        "raw_fpts_against": 1551,
+        "raw_fpts_against_decimal": 54
       },
       "waivers": {
         "waiver_position": 3,
@@ -896,13 +896,13 @@
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1287,
-        "fpts_against": 1364,
-        "fpts_against_decimal": 78,
-        "fpts_decimal": 38,
-        "losses": 7,
-        "ppts": 1562,
-        "ppts_decimal": 42,
+        "fpts": 1428,
+        "fpts_against": 1551,
+        "fpts_against_decimal": 54,
+        "fpts_decimal": 90,
+        "losses": 8,
+        "ppts": 1714,
+        "ppts_decimal": 14,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 11,
@@ -910,8 +910,8 @@
         "wins": 4
       },
       "metadata": {
-        "record": "WWWLLLLLLWL",
-        "streak": "1L"
+        "record": "WWWLLLLLLWLL",
+        "streak": "2L"
       }
     },
     {
@@ -937,41 +937,41 @@
       },
       "record": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 0
       },
       "points": {
-        "points_for": 1408.66,
-        "points_against": 1287.72,
-        "raw_fpts": 1408,
-        "raw_fpts_decimal": 66,
-        "raw_fpts_against": 1287,
-        "raw_fpts_against_decimal": 72
+        "points_for": 1498.4,
+        "points_against": 1380.32,
+        "raw_fpts": 1498,
+        "raw_fpts_decimal": 40,
+        "raw_fpts_against": 1380,
+        "raw_fpts_against_decimal": 32
       },
       "waivers": {
-        "waiver_position": 12,
+        "waiver_position": 9,
         "waiver_budget_used": 48
       },
       "activity": {
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1408,
-        "fpts_against": 1287,
-        "fpts_against_decimal": 72,
-        "fpts_decimal": 66,
-        "losses": 3,
-        "ppts": 1600,
-        "ppts_decimal": 90,
+        "fpts": 1498,
+        "fpts_against": 1380,
+        "fpts_against_decimal": 32,
+        "fpts_decimal": 40,
+        "losses": 4,
+        "ppts": 1713,
+        "ppts_decimal": 26,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 48,
-        "waiver_position": 12,
+        "waiver_position": 9,
         "wins": 8
       },
       "metadata": {
-        "record": "WWWWLLWWWLW",
-        "streak": "1W"
+        "record": "WWWWLLWWWLWL",
+        "streak": "1L"
       }
     },
     {
@@ -1013,16 +1013,16 @@
       },
       "record": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "points": {
-        "points_for": 1128.16,
-        "points_against": 1224.54,
-        "raw_fpts": 1128,
-        "raw_fpts_decimal": 16,
-        "raw_fpts_against": 1224,
-        "raw_fpts_against_decimal": 54
+        "points_for": 1204.1,
+        "points_against": 1370.76,
+        "raw_fpts": 1204,
+        "raw_fpts_decimal": 10,
+        "raw_fpts_against": 1370,
+        "raw_fpts_against_decimal": 76
       },
       "waivers": {
         "waiver_position": 2,
@@ -1032,13 +1032,13 @@
         "total_moves": 0
       },
       "settings": {
-        "fpts": 1128,
-        "fpts_against": 1224,
-        "fpts_against_decimal": 54,
-        "fpts_decimal": 16,
-        "losses": 5,
-        "ppts": 1391,
-        "ppts_decimal": 64,
+        "fpts": 1204,
+        "fpts_against": 1370,
+        "fpts_against_decimal": 76,
+        "fpts_decimal": 10,
+        "losses": 6,
+        "ppts": 1480,
+        "ppts_decimal": 28,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
@@ -1046,8 +1046,8 @@
         "wins": 6
       },
       "metadata": {
-        "record": "WLLWLLWWLWW",
-        "streak": "2W"
+        "record": "WLLWLLWWLWWL",
+        "streak": "1L"
       }
     }
   ],
@@ -1085,28 +1085,28 @@
       "starters": [
         "11566",
         "12495",
-        "11576",
+        "12533",
         "12501",
         "13281",
-        "12498",
-        "11625",
+        "13421",
+        "9756",
         "13296",
-        "12533"
+        "13394"
       ],
       "bench": [
+        "11576",
         "11624",
+        "11625",
         "11643",
+        "12498",
         "12542",
         "13302",
         "13305",
         "13349",
-        "13394",
         "13402",
         "13411",
-        "13421",
         "8136",
         "9229",
-        "9756",
         "9758"
       ],
       "reserve": [
@@ -1150,28 +1150,28 @@
         "starters": [
           "Jayden Daniels",
           "Ollie Gordon II",
-          "Braelon Allen",
+          "Jacory Croskey-Merritt",
           "Matthew Golden",
           "Jordyn Tyson",
-          "Mason Taylor",
-          "Adonai Mitchell",
+          "Eli Raridon",
+          "Jordan Addison",
           "Caleb Douglas",
-          "Jacory Croskey-Merritt"
+          "Josh Cameron"
         ],
         "bench": [
+          "Braelon Allen",
           "Xavier Worthy",
+          "Adonai Mitchell",
           "Jaylen Wright",
+          "Mason Taylor",
           "Efton Chism III",
           "Adam Randall",
           "Mike Washington Jr.",
           "Eli Stowers",
-          "Josh Cameron",
           "Skyler Bell",
           "Zavion Thomas",
-          "Eli Raridon",
           "Rachaad White",
           "Anthony Richardson Sr.",
-          "Jordan Addison",
           "C.J. Stroud"
         ],
         "reserve": [
@@ -1181,26 +1181,26 @@
         "taxi": []
       },
       "settings": {
-        "fpts": 1006,
-        "fpts_against": 1159,
-        "fpts_against_decimal": 44,
-        "fpts_decimal": 0,
+        "fpts": 1098,
+        "fpts_against": 1249,
+        "fpts_against_decimal": 18,
+        "fpts_decimal": 60,
         "losses": 7,
-        "ppts": 1242,
-        "ppts_decimal": 30,
+        "ppts": 1360,
+        "ppts_decimal": 34,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 1,
-        "waiver_position": 9,
-        "wins": 4
+        "waiver_position": 8,
+        "wins": 5
       },
       "metadata": {
         "allow_pn_inactive_starters": "off",
         "allow_pn_player_injury_status": "off",
         "allow_pn_scoring": "off",
-        "record": "LWWLWLLWLLL",
+        "record": "LWWLWLLWLLLW",
         "restrict_pn_scoring_starters_only": "off",
-        "streak": "3L"
+        "streak": "1W"
       }
     },
     {
@@ -1208,7 +1208,6 @@
       "owner_user_id": "471403228244733952",
       "players": [
         "10235",
-        "12048",
         "12472",
         "12491",
         "12492",
@@ -1221,6 +1220,7 @@
         "13289",
         "13294",
         "13297",
+        "13322",
         "13338",
         "13413",
         "13417",
@@ -1239,29 +1239,29 @@
         "12504",
         "13294",
         "12492",
-        "12517",
-        "12718",
         "8210",
-        "12496"
+        "12718",
+        "9487",
+        "8676"
       ],
       "bench": [
         "10235",
-        "12048",
+        "12472",
+        "12496",
         "12509",
+        "12517",
         "13276",
         "13289",
         "13297",
+        "13322",
         "13338",
         "13413",
-        "13417",
         "13424",
-        "8676",
-        "9487",
         "9504",
         "9754"
       ],
       "reserve": [
-        "12472",
+        "13417",
         "6904"
       ],
       "taxi": [],
@@ -1273,7 +1273,6 @@
       "display": {
         "players": [
           "Roschon Johnson",
-          "George Holani",
           "Raheim Sanders",
           "Corey Kiner",
           "Pat Bryant",
@@ -1286,6 +1285,7 @@
           "Drew Allar",
           "Makai Lemon",
           "Reggie Virgil",
+          "Sam Roush",
           "Kevin Coleman Jr.",
           "Cyrus Allen",
           "De'Zhaun Stribling",
@@ -1304,50 +1304,50 @@
           "Kaleb Johnson",
           "Makai Lemon",
           "Pat Bryant",
-          "Colston Loveland",
-          "Konata Mumpfield",
           "Chig Okonkwo",
-          "Tai Felton"
+          "Konata Mumpfield",
+          "Parker Washington",
+          "Rashid Shaheed"
         ],
         "bench": [
           "Roschon Johnson",
-          "George Holani",
+          "Raheim Sanders",
+          "Tai Felton",
           "Tre' Harris",
+          "Colston Loveland",
           "Omar Cooper Jr.",
           "Drew Allar",
           "Reggie Virgil",
+          "Sam Roush",
           "Kevin Coleman Jr.",
           "Cyrus Allen",
-          "De'Zhaun Stribling",
           "Seth McGowan",
-          "Rashid Shaheed",
-          "Parker Washington",
           "Kayshon Boutte",
           "Quentin Johnston"
         ],
         "reserve": [
-          "Raheim Sanders",
+          "De'Zhaun Stribling",
           "Jalen Hurts"
         ],
         "taxi": []
       },
       "settings": {
-        "fpts": 1099,
-        "fpts_against": 1432,
-        "fpts_against_decimal": 70,
-        "fpts_decimal": 48,
-        "losses": 9,
-        "ppts": 1338,
-        "ppts_decimal": 74,
+        "fpts": 1163,
+        "fpts_against": 1561,
+        "fpts_against_decimal": 14,
+        "fpts_decimal": 50,
+        "losses": 10,
+        "ppts": 1418,
+        "ppts_decimal": 6,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 45,
-        "waiver_position": 11,
+        "waiver_budget_used": 80,
+        "waiver_position": 12,
         "wins": 2
       },
       "metadata": {
-        "record": "WLLLLWLLLLL",
-        "streak": "5L"
+        "record": "WLLLLWLLLLLL",
+        "streak": "6L"
       }
     },
     {
@@ -1380,31 +1380,31 @@
         "9509"
       ],
       "starters": [
-        "4046",
+        "6804",
         "11584",
-        "6813",
+        "9509",
         "7525",
         "2449",
         "10859",
-        "10218",
         "2216",
-        "4993"
+        "4147",
+        "8112"
       ],
       "bench": [
+        "10218",
         "11655",
         "13150",
         "13269",
-        "4147",
+        "4046",
+        "4993",
         "5995",
         "6427",
-        "6804",
+        "6813",
         "6819",
         "8110",
-        "8112",
         "9501",
         "9502",
-        "9506",
-        "9509"
+        "9506"
       ],
       "reserve": [
         "8121"
@@ -1443,31 +1443,31 @@
           "Bijan Robinson"
         ],
         "starters": [
-          "Patrick Mahomes",
+          "Jordan Love",
           "Bucky Irving",
-          "Jonathan Taylor",
+          "Bijan Robinson",
           "DeVonta Smith",
           "Stefon Diggs",
           "Sam LaPorta",
-          "Xavier Hutchinson",
           "Mike Evans",
-          "Mike Gesicki"
+          "Samaje Perine",
+          "Drake London"
         ],
         "bench": [
+          "Xavier Hutchinson",
           "Tyrone Tracy Jr.",
           "Darius Cooper",
           "Fernando Mendoza",
-          "Samaje Perine",
+          "Patrick Mahomes",
+          "Mike Gesicki",
           "Justice Hill",
           "Ashton Dulin",
-          "Jordan Love",
+          "Jonathan Taylor",
           "Michael Pittman Jr.",
           "Jake Ferguson",
-          "Drake London",
           "DeMario Douglas",
           "Tank Dell",
-          "Sean Tucker",
-          "Bijan Robinson"
+          "Sean Tucker"
         ],
         "reserve": [
           "Romeo Doubs"
@@ -1475,22 +1475,22 @@
         "taxi": []
       },
       "settings": {
-        "fpts": 1399,
-        "fpts_against": 1344,
-        "fpts_against_decimal": 54,
-        "fpts_decimal": 46,
+        "fpts": 1586,
+        "fpts_against": 1486,
+        "fpts_against_decimal": 6,
+        "fpts_decimal": 22,
         "losses": 6,
-        "ppts": 1626,
-        "ppts_decimal": 6,
+        "ppts": 1828,
+        "ppts_decimal": 22,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 32,
-        "waiver_position": 7,
-        "wins": 5
+        "waiver_position": 6,
+        "wins": 6
       },
       "metadata": {
-        "record": "LWLWWWLWLLL",
-        "streak": "3L"
+        "record": "LWLWWWLWLLLW",
+        "streak": "1W"
       }
     },
     {
@@ -1622,24 +1622,24 @@
         "taxi": []
       },
       "settings": {
-        "fpts": 1377,
-        "fpts_against": 1407,
-        "fpts_against_decimal": 80,
-        "fpts_decimal": 62,
+        "fpts": 1523,
+        "fpts_against": 1483,
+        "fpts_against_decimal": 74,
+        "fpts_decimal": 84,
         "losses": 5,
-        "ppts": 1608,
-        "ppts_decimal": 22,
+        "ppts": 1768,
+        "ppts_decimal": 44,
         "ties": 1,
         "total_moves": 0,
         "waiver_budget_used": 0,
         "waiver_position": 1,
-        "wins": 5
+        "wins": 6
       },
       "metadata": {
         "allow_pn_news": "off",
         "allow_pn_scoring": "off",
-        "record": "LLLLWWTWWLW",
-        "streak": "1W"
+        "record": "LLLLWWTWWLWW",
+        "streak": "2W"
       }
     },
     {
@@ -1771,22 +1771,22 @@
         "taxi": []
       },
       "settings": {
-        "fpts": 1467,
-        "fpts_against": 1244,
-        "fpts_against_decimal": 4,
-        "fpts_decimal": 6,
+        "fpts": 1643,
+        "fpts_against": 1367,
+        "fpts_against_decimal": 36,
+        "fpts_decimal": 80,
         "losses": 4,
-        "ppts": 1749,
-        "ppts_decimal": 20,
+        "ppts": 1941,
+        "ppts_decimal": 84,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 15,
-        "waiver_position": 5,
-        "wins": 7
+        "waiver_position": 4,
+        "wins": 8
       },
       "metadata": {
-        "record": "WLWLWLLWWWW",
-        "streak": "4W"
+        "record": "WLWLWLLWWWWW",
+        "streak": "5W"
       }
     },
     {
@@ -1823,28 +1823,28 @@
         "1166",
         "7588",
         "4034",
-        "8146",
+        "11628",
         "5872",
         "4217",
         "12506",
-        "12527",
-        "12483"
+        "4199",
+        "12534"
       ],
       "bench": [
-        "11628",
         "11834",
+        "12483",
         "12508",
-        "12534",
+        "12527",
         "13075",
         "1479",
         "4137",
-        "4199",
         "5854",
         "6803",
         "6806",
         "8119",
         "8122",
-        "8135"
+        "8135",
+        "8146"
       ],
       "reserve": [
         "11638",
@@ -1888,28 +1888,28 @@
           "Kirk Cousins",
           "Javonte Williams",
           "Christian McCaffrey",
-          "Garrett Wilson",
+          "Marvin Harrison Jr.",
           "Deebo Samuel Sr.",
           "George Kittle",
           "Harold Fannin Jr.",
-          "Ashton Jeanty",
-          "Jack Bech"
+          "Aaron Jones Sr.",
+          "Kyle Monangai"
         ],
         "bench": [
-          "Marvin Harrison Jr.",
           "Devaughn Vele",
+          "Jack Bech",
           "Jaxson Dart",
-          "Kyle Monangai",
+          "Ashton Jeanty",
           "Myles Price",
           "Keenan Allen",
           "James Conner",
-          "Aaron Jones Sr.",
           "Drew Lock",
           "Brandon Aiyuk",
           "J.K. Dobbins",
           "Jahan Dotson",
           "Zonovan Knight",
-          "Treylon Burks"
+          "Treylon Burks",
+          "Garrett Wilson"
         ],
         "reserve": [
           "Ricky Pearsall",
@@ -1918,22 +1918,22 @@
         "taxi": []
       },
       "settings": {
-        "fpts": 1365,
-        "fpts_against": 1196,
-        "fpts_against_decimal": 80,
-        "fpts_decimal": 36,
+        "fpts": 1493,
+        "fpts_against": 1260,
+        "fpts_against_decimal": 82,
+        "fpts_decimal": 80,
         "losses": 4,
-        "ppts": 1564,
-        "ppts_decimal": 62,
+        "ppts": 1716,
+        "ppts_decimal": 66,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 15,
-        "waiver_position": 8,
-        "wins": 7
+        "waiver_position": 7,
+        "wins": 8
       },
       "metadata": {
-        "record": "LLWWLWWLWWW",
-        "streak": "3W"
+        "record": "LLWWLWWLWWWW",
+        "streak": "4W"
       }
     },
     {
@@ -1967,12 +1967,12 @@
         "9488"
       ],
       "starters": [
-        "12545",
+        "4892",
         "8408",
         "7567",
         "8167",
         "12526",
-        "12518",
+        "9479",
         "13298",
         "11632",
         "9488"
@@ -1981,7 +1981,9 @@
         "11559",
         "11637",
         "12474",
+        "12518",
         "12535",
+        "12545",
         "12547",
         "13264",
         "13275",
@@ -1989,9 +1991,7 @@
         "13311",
         "13414",
         "13533",
-        "4663",
-        "4892",
-        "9479"
+        "4663"
       ],
       "reserve": [
         "10222",
@@ -2032,12 +2032,12 @@
           "Jaxon Smith-Njigba"
         ],
         "starters": [
-          "Tyler Shough",
+          "Baker Mayfield",
           "Jordan Mason",
           "Kenny Gainwell",
           "Christian Watson",
           "Tetairoa McMillan",
-          "Tyler Warren",
+          "Darnell Washington",
           "KC Concepcion Jr.",
           "Malik Nabers",
           "Jaxon Smith-Njigba"
@@ -2046,7 +2046,9 @@
           "Michael Penix Jr.",
           "Keon Coleman",
           "Woody Marks",
+          "Tyler Warren",
           "Isaac TeSlaa",
+          "Tyler Shough",
           "Kyle Williams",
           "Dohnte Meyers",
           "Ty Simpson",
@@ -2054,9 +2056,7 @@
           "Chris Bell",
           "Kaelon Black",
           "Barion Brown",
-          "Austin Ekeler",
-          "Baker Mayfield",
-          "Darnell Washington"
+          "Austin Ekeler"
         ],
         "reserve": [
           "Jayden Reed",
@@ -2065,23 +2065,23 @@
         "taxi": []
       },
       "settings": {
-        "fpts": 1269,
-        "fpts_against": 1113,
-        "fpts_against_decimal": 14,
-        "fpts_decimal": 10,
-        "losses": 3,
-        "ppts": 1446,
-        "ppts_decimal": 78,
+        "fpts": 1392,
+        "fpts_against": 1289,
+        "fpts_against_decimal": 88,
+        "fpts_decimal": 42,
+        "losses": 4,
+        "ppts": 1574,
+        "ppts_decimal": 30,
         "ties": 1,
         "total_moves": 0,
         "waiver_budget_used": 42,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 7
       },
       "metadata": {
         "p_nick_3164": "ZEEK",
-        "record": "LWWWWWTLWWL",
-        "streak": "1L"
+        "record": "LWWWWWTLWWLL",
+        "streak": "2L"
       }
     },
     {
@@ -2096,11 +2096,11 @@
         "12484",
         "12514",
         "12521",
+        "12524",
         "12531",
         "13270",
         "13301",
         "13346",
-        "4017",
         "6786",
         "6794",
         "6797",
@@ -2115,7 +2115,6 @@
         "9753"
       ],
       "starters": [
-        "4017",
         "7611",
         "8150",
         "6786",
@@ -2132,6 +2131,7 @@
         "11630",
         "11646",
         "12521",
+        "12524",
         "12531",
         "13270",
         "13346",
@@ -2148,7 +2148,7 @@
       "taxi": [],
       "player_count": 25,
       "starter_count": 9,
-      "bench_count": 14,
+      "bench_count": 15,
       "reserve_count": 2,
       "taxi_count": 0,
       "display": {
@@ -2161,11 +2161,11 @@
           "Jayden Higgins",
           "Emeka Egbuka",
           "Elijah Arroyo",
+          "Shedeur Sanders",
           "Trevor Etienne",
           "CJ Daniels",
           "Antonio Williams",
           "Denzel Boston",
-          "Deshaun Watson",
           "CeeDee Lamb",
           "Justin Jefferson",
           "Justin Herbert",
@@ -2180,7 +2180,6 @@
           "Zach Charbonnet"
         ],
         "starters": [
-          "Deshaun Watson",
           "Rhamondre Stevenson",
           "Kyren Williams",
           "CeeDee Lamb",
@@ -2197,6 +2196,7 @@
           "Roman Wilson",
           "Jalen Coker",
           "Elijah Arroyo",
+          "Shedeur Sanders",
           "Trevor Etienne",
           "CJ Daniels",
           "Denzel Boston",
@@ -2213,24 +2213,24 @@
         "taxi": []
       },
       "settings": {
-        "fpts": 1470,
-        "fpts_against": 1243,
-        "fpts_against_decimal": 4,
+        "fpts": 1631,
+        "fpts_against": 1379,
+        "fpts_against_decimal": 56,
         "fpts_decimal": 4,
         "losses": 3,
-        "ppts": 1751,
+        "ppts": 1939,
         "ppts_decimal": 80,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 32,
-        "waiver_position": 10,
-        "wins": 8
+        "waiver_budget_used": 74,
+        "waiver_position": 11,
+        "wins": 9
       },
       "metadata": {
         "allow_pn_news": "on",
         "allow_pn_scoring": "on",
-        "record": "WWLWWWWLWLW",
-        "streak": "1W"
+        "record": "WWLWWWWLWLWW",
+        "streak": "2W"
       }
     },
     {
@@ -2239,6 +2239,7 @@
       "players": [
         "10219",
         "10229",
+        "11557",
         "11565",
         "11583",
         "12489",
@@ -2248,12 +2249,10 @@
         "13272",
         "13285",
         "13330",
-        "13380",
         "13405",
         "3257",
         "3321",
         "3634",
-        "5849",
         "6130",
         "7553",
         "8137",
@@ -2275,35 +2274,35 @@
         "8172"
       ],
       "bench": [
+        "11557",
+        "11583",
         "12489",
         "12493",
         "12634",
         "13272",
         "13330",
-        "13380",
         "13405",
         "3257",
         "3321",
         "3634",
-        "5849",
         "6130",
-        "8154",
-        "8188"
+        "8154"
       ],
       "reserve": [
-        "11583",
+        "8188",
         "9226"
       ],
       "taxi": [],
-      "player_count": 25,
+      "player_count": 24,
       "starter_count": 9,
-      "bench_count": 14,
+      "bench_count": 13,
       "reserve_count": 2,
       "taxi_count": 0,
       "display": {
         "players": [
           "Chris Rodriguez Jr.",
           "Rashee Rice",
+          "Joe Milton",
           "J.J. McCarthy",
           "Jonathon Brooks",
           "RJ Harvey",
@@ -2313,12 +2312,10 @@
           "Carson Beck",
           "Malachi Fields",
           "Kenyon Sadiq",
-          "Brenen Thompson",
           "Kaytron Allen",
           "Jacoby Brissett",
           "Tyreek Hill",
           "Kalif Raymond",
-          "Kyler Murray",
           "Devin Singletary",
           "Kyle Pitts Sr.",
           "George Pickens",
@@ -2340,48 +2337,47 @@
           "Greg Dulcich"
         ],
         "bench": [
+          "Joe Milton",
+          "Jonathon Brooks",
           "RJ Harvey",
           "Oronde Gadsden",
           "Jordan Watkins",
           "Carson Beck",
           "Kenyon Sadiq",
-          "Brenen Thompson",
           "Kaytron Allen",
           "Jacoby Brissett",
           "Tyreek Hill",
           "Kalif Raymond",
-          "Kyler Murray",
           "Devin Singletary",
-          "Brian Robinson Jr.",
-          "Tyquan Thornton"
+          "Brian Robinson Jr."
         ],
         "reserve": [
-          "Jonathon Brooks",
+          "Tyquan Thornton",
           "De'Von Achane"
         ],
         "taxi": []
       },
       "settings": {
-        "fpts": 1002,
-        "fpts_against": 1262,
+        "fpts": 1139,
+        "fpts_against": 1423,
         "fpts_against_decimal": 30,
-        "fpts_decimal": 52,
-        "losses": 9,
-        "ppts": 1260,
-        "ppts_decimal": 96,
+        "fpts_decimal": 4,
+        "losses": 10,
+        "ppts": 1400,
+        "ppts_decimal": 40,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 0,
-        "waiver_position": 4,
+        "waiver_budget_used": 100,
+        "waiver_position": 10,
         "wins": 2
       },
       "metadata": {
         "allow_pn_inactive_starters": "off",
         "allow_pn_player_injury_status": "off",
         "allow_pn_scoring": "off",
-        "record": "LLLLLLWLLWL",
+        "record": "LLLLLLWLLWLL",
         "restrict_pn_scoring_starters_only": "on",
-        "streak": "1L"
+        "streak": "2L"
       }
     },
     {
@@ -2509,13 +2505,13 @@
         "taxi": []
       },
       "settings": {
-        "fpts": 1287,
-        "fpts_against": 1364,
-        "fpts_against_decimal": 78,
-        "fpts_decimal": 38,
-        "losses": 7,
-        "ppts": 1562,
-        "ppts_decimal": 42,
+        "fpts": 1428,
+        "fpts_against": 1551,
+        "fpts_against_decimal": 54,
+        "fpts_decimal": 90,
+        "losses": 8,
+        "ppts": 1714,
+        "ppts_decimal": 14,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 11,
@@ -2523,8 +2519,8 @@
         "wins": 4
       },
       "metadata": {
-        "record": "WWWLLLLLLWL",
-        "streak": "1L"
+        "record": "WWWLLLLLLWLL",
+        "streak": "2L"
       }
     },
     {
@@ -2559,30 +2555,30 @@
       ],
       "starters": [
         "4984",
-        "12481",
+        "5850",
         "8138",
-        "4177",
+        "6801",
         "7526",
-        "9482",
+        "3214",
         "8228",
-        "12469",
+        "12481",
         "5892"
       ],
       "bench": [
         "11563",
         "11575",
         "11604",
+        "12469",
         "12482",
         "12540",
         "13320",
-        "3214",
         "4066",
+        "4177",
         "5045",
-        "5850",
         "6039",
-        "6801",
         "7021",
-        "9228"
+        "9228",
+        "9482"
       ],
       "reserve": [
         "2133",
@@ -2624,30 +2620,30 @@
         ],
         "starters": [
           "Josh Allen",
-          "Cam Skattebo",
+          "Josh Jacobs",
           "James Cook III",
-          "Mack Hollins",
+          "Tee Higgins",
           "Jaylen Waddle",
-          "Michael Mayer",
+          "Hunter Henry",
           "Jaylen Warren",
-          "Dylan Sampson",
+          "Cam Skattebo",
           "David Montgomery"
         ],
         "bench": [
           "Bo Nix",
           "Ray Davis",
           "Brock Bowers",
+          "Dylan Sampson",
           "Savion Williams",
           "Chimere Dike",
           "Zachariah Branch",
-          "Hunter Henry",
           "Evan Engram",
+          "Mack Hollins",
           "Courtland Sutton",
-          "Josh Jacobs",
           "Ty Johnson",
-          "Tee Higgins",
           "Rico Dowdle",
-          "Bryce Young"
+          "Bryce Young",
+          "Michael Mayer"
         ],
         "reserve": [
           "Davante Adams",
@@ -2656,22 +2652,22 @@
         "taxi": []
       },
       "settings": {
-        "fpts": 1408,
-        "fpts_against": 1287,
-        "fpts_against_decimal": 72,
-        "fpts_decimal": 66,
-        "losses": 3,
-        "ppts": 1600,
-        "ppts_decimal": 90,
+        "fpts": 1498,
+        "fpts_against": 1380,
+        "fpts_against_decimal": 32,
+        "fpts_decimal": 40,
+        "losses": 4,
+        "ppts": 1713,
+        "ppts_decimal": 26,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 48,
-        "waiver_position": 12,
+        "waiver_position": 9,
         "wins": 8
       },
       "metadata": {
-        "record": "WWWWLLWWWLW",
-        "streak": "1W"
+        "record": "WWWWLLWWWLWL",
+        "streak": "1L"
       }
     },
     {
@@ -2803,13 +2799,13 @@
         "taxi": []
       },
       "settings": {
-        "fpts": 1128,
-        "fpts_against": 1224,
-        "fpts_against_decimal": 54,
-        "fpts_decimal": 16,
-        "losses": 5,
-        "ppts": 1391,
-        "ppts_decimal": 64,
+        "fpts": 1204,
+        "fpts_against": 1370,
+        "fpts_against_decimal": 76,
+        "fpts_decimal": 10,
+        "losses": 6,
+        "ppts": 1480,
+        "ppts_decimal": 28,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
@@ -2817,8 +2813,8 @@
         "wins": 6
       },
       "metadata": {
-        "record": "WLLWLLWWLWW",
-        "streak": "2W"
+        "record": "WLLWLLWWLWWL",
+        "streak": "1L"
       }
     }
   ],
@@ -2873,7 +2869,7 @@
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RB",
-        "search_rank": 127
+        "search_rank": 125
       },
       "10222": {
         "player_id": "10222",
@@ -2937,7 +2933,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3005,11 +3001,28 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RB",
         "search_rank": 161
+      },
+      "11557": {
+        "player_id": "11557",
+        "name": "Joe Milton",
+        "first_name": "Joe",
+        "last_name": "Milton",
+        "team": "PHI",
+        "position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 2,
+        "age": 26,
+        "depth_chart_position": "QB",
+        "search_rank": 503
       },
       "11559": {
         "player_id": "11559",
@@ -3111,7 +3124,7 @@
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "QB",
-        "search_rank": 22
+        "search_rank": 20
       },
       "11575": {
         "player_id": "11575",
@@ -3293,12 +3306,12 @@
         "fantasy_positions": [
           "WR"
         ],
-        "status": "Active",
-        "injury_status": "Out",
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 2,
         "age": 25,
-        "depth_chart_position": "SWR",
-        "search_rank": 176
+        "depth_chart_position": null,
+        "search_rank": 177
       },
       "11618": {
         "player_id": "11618",
@@ -3332,7 +3345,7 @@
         "years_exp": 2,
         "age": 24,
         "depth_chart_position": "LWR",
-        "search_rank": 63
+        "search_rank": 65
       },
       "11624": {
         "player_id": "11624",
@@ -3549,7 +3562,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Doubtful",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3640,23 +3653,6 @@
         "depth_chart_position": "SWR",
         "search_rank": 209
       },
-      "12048": {
-        "player_id": "12048",
-        "name": "George Holani",
-        "first_name": "George",
-        "last_name": "Holani",
-        "team": "SEA",
-        "position": "RB",
-        "fantasy_positions": [
-          "RB"
-        ],
-        "status": "Inactive",
-        "injury_status": "IR",
-        "years_exp": 2,
-        "age": 26,
-        "depth_chart_position": "RB",
-        "search_rank": 454
-      },
       "12457": {
         "player_id": "12457",
         "name": "Jaydon Blue",
@@ -3671,7 +3667,7 @@
         "injury_status": null,
         "years_exp": 1,
         "age": 22,
-        "depth_chart_position": "RB",
+        "depth_chart_position": null,
         "search_rank": 189
       },
       "12467": {
@@ -3855,7 +3851,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RB",
@@ -3923,11 +3919,11 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "RB",
-        "search_rank": 383
+        "search_rank": 385
       },
       "12496": {
         "player_id": "12496",
@@ -4165,7 +4161,7 @@
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "TE",
-        "search_rank": 48
+        "search_rank": 49
       },
       "12519": {
         "player_id": "12519",
@@ -4218,6 +4214,23 @@
         "depth_chart_position": "QB",
         "search_rank": 116
       },
+      "12524": {
+        "player_id": "12524",
+        "name": "Shedeur Sanders",
+        "first_name": "Shedeur",
+        "last_name": "Sanders",
+        "team": "CLE",
+        "position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 1,
+        "age": 24,
+        "depth_chart_position": "QB",
+        "search_rank": 227
+      },
       "12526": {
         "player_id": "12526",
         "name": "Tetairoa McMillan",
@@ -4248,7 +4261,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 1,
-        "age": 22,
+        "age": 23,
         "depth_chart_position": "RB",
         "search_rank": 12
       },
@@ -4416,8 +4429,8 @@
         "fantasy_positions": [
           "QB"
         ],
-        "status": "Active",
-        "injury_status": "Questionable",
+        "status": "Inactive",
+        "injury_status": "Out",
         "years_exp": 1,
         "age": 27,
         "depth_chart_position": "QB",
@@ -4451,7 +4464,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -4523,7 +4536,7 @@
         "years_exp": 0,
         "age": 26,
         "depth_chart_position": "SWR",
-        "search_rank": 624
+        "search_rank": 622
       },
       "13269": {
         "player_id": "13269",
@@ -4570,7 +4583,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 24,
         "depth_chart_position": "QB",
@@ -4589,7 +4602,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 0,
-        "age": 22,
+        "age": 23,
         "depth_chart_position": "RWR",
         "search_rank": 194
       },
@@ -4604,7 +4617,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "QB",
@@ -4638,7 +4651,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "RB",
@@ -4710,7 +4723,7 @@
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "RWR",
-        "search_rank": 199
+        "search_rank": 201
       },
       "13286": {
         "player_id": "13286",
@@ -4774,7 +4787,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "QB",
@@ -4876,7 +4889,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Doubtful",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "LWR",
@@ -4961,11 +4974,28 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
         "search_rank": 185
+      },
+      "13322": {
+        "player_id": "13322",
+        "name": "Sam Roush",
+        "first_name": "Sam",
+        "last_name": "Roush",
+        "team": "CHI",
+        "position": "TE",
+        "fantasy_positions": [
+          "TE"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 0,
+        "age": 23,
+        "depth_chart_position": "TE",
+        "search_rank": 630
       },
       "13330": {
         "player_id": "13330",
@@ -5046,7 +5076,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "LWR",
@@ -5103,23 +5133,6 @@
         "depth_chart_position": null,
         "search_rank": 400
       },
-      "13380": {
-        "player_id": "13380",
-        "name": "Brenen Thompson",
-        "first_name": "Brenen",
-        "last_name": "Thompson",
-        "team": "LAC",
-        "position": "WR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "status": "Active",
-        "injury_status": "Out",
-        "years_exp": 0,
-        "age": 23,
-        "depth_chart_position": "RWR",
-        "search_rank": 508
-      },
       "13394": {
         "player_id": "13394",
         "name": "Josh Cameron",
@@ -5148,7 +5161,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -5220,7 +5233,7 @@
         "years_exp": 0,
         "age": 25,
         "depth_chart_position": "RB",
-        "search_rank": 162
+        "search_rank": 161
       },
       "13417": {
         "player_id": "13417",
@@ -5254,7 +5267,7 @@
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "TE",
-        "search_rank": 365
+        "search_rank": 363
       },
       "13424": {
         "player_id": "13424",
@@ -5390,7 +5403,7 @@
         "years_exp": 11,
         "age": 33,
         "depth_chart_position": "SWR",
-        "search_rank": 104
+        "search_rank": 105
       },
       "2505": {
         "player_id": "2505",
@@ -5488,7 +5501,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 10,
         "age": 33,
         "depth_chart_position": "TE",
@@ -5544,23 +5557,6 @@
         "age": 32,
         "depth_chart_position": "SWR",
         "search_rank": 645
-      },
-      "4017": {
-        "player_id": "4017",
-        "name": "Deshaun Watson",
-        "first_name": "Deshaun",
-        "last_name": "Watson",
-        "team": "CLE",
-        "position": "QB",
-        "fantasy_positions": [
-          "QB"
-        ],
-        "status": "Active",
-        "injury_status": "Out",
-        "years_exp": 9,
-        "age": 31,
-        "depth_chart_position": "QB",
-        "search_rank": 291
       },
       "4033": {
         "player_id": "4033",
@@ -5745,7 +5741,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 9,
-        "age": 31,
+        "age": 32,
         "depth_chart_position": "RB",
         "search_rank": 85
       },
@@ -5998,7 +5994,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 8,
         "age": 31,
         "depth_chart_position": "TE",
@@ -6072,23 +6068,6 @@
         "depth_chart_position": null,
         "search_rank": 685
       },
-      "5849": {
-        "player_id": "5849",
-        "name": "Kyler Murray",
-        "first_name": "Kyler",
-        "last_name": "Murray",
-        "team": "MIN",
-        "position": "QB",
-        "fantasy_positions": [
-          "QB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 7,
-        "age": 29,
-        "depth_chart_position": "QB",
-        "search_rank": 87
-      },
       "5850": {
         "player_id": "5850",
         "name": "Josh Jacobs",
@@ -6100,7 +6079,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 7,
         "age": 28,
         "depth_chart_position": "RB",
@@ -6116,8 +6095,8 @@
         "fantasy_positions": [
           "QB"
         ],
-        "status": "Active",
-        "injury_status": null,
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 7,
         "age": 30,
         "depth_chart_position": "QB",
@@ -6406,7 +6385,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 28,
         "depth_chart_position": "QB",
@@ -6423,7 +6402,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -6474,7 +6453,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Sus",
+        "injury_status": null,
         "years_exp": 6,
         "age": 27,
         "depth_chart_position": "RB",
@@ -6529,7 +6508,7 @@
         "years_exp": 6,
         "age": 28,
         "depth_chart_position": "QB",
-        "search_rank": 29
+        "search_rank": 27
       },
       "7002": {
         "player_id": "7002",
@@ -6542,7 +6521,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 30,
         "depth_chart_position": "TE",
@@ -6570,7 +6549,7 @@
         "name": "Jauan Jennings",
         "first_name": "Jauan",
         "last_name": "Jennings",
-        "team": "MIN",
+        "team": null,
         "position": "WR",
         "fantasy_positions": [
           "WR"
@@ -6579,7 +6558,7 @@
         "injury_status": null,
         "years_exp": 6,
         "age": 29,
-        "depth_chart_position": "SWR",
+        "depth_chart_position": null,
         "search_rank": 123
       },
       "7523": {
@@ -6712,7 +6691,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 27,
         "depth_chart_position": "RB",
@@ -6831,7 +6810,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "TE",
@@ -6882,7 +6861,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RWR",
@@ -6916,7 +6895,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Doubtful",
         "years_exp": 4,
         "age": 25,
         "depth_chart_position": "RB",
@@ -7171,7 +7150,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RB",
@@ -7188,7 +7167,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RB",
@@ -7239,7 +7218,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "LWR",
@@ -7290,7 +7269,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "QB",
@@ -7515,7 +7494,7 @@
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "QB",
-        "search_rank": 471
+        "search_rank": 473
       },
       "9479": {
         "player_id": "9479",
@@ -7545,7 +7524,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "TE",
@@ -7583,7 +7562,7 @@
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "TE",
-        "search_rank": 63
+        "search_rank": 65
       },
       "9486": {
         "player_id": "9486",
@@ -7613,7 +7592,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -7715,7 +7694,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -7783,7 +7762,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RB",
@@ -7800,7 +7779,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "RB",
@@ -7834,7 +7813,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -7973,25 +7952,8 @@
         "injury_status": null,
         "years_exp": 3,
         "age": 26,
-        "depth_chart_position": null,
+        "depth_chart_position": "RB",
         "search_rank": 698
-      },
-      "11557": {
-        "player_id": "11557",
-        "name": "Joe Milton",
-        "first_name": "Joe",
-        "last_name": "Milton",
-        "team": "PHI",
-        "position": "QB",
-        "fantasy_positions": [
-          "QB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 2,
-        "age": 26,
-        "depth_chart_position": "QB",
-        "search_rank": 503
       },
       "11569": {
         "player_id": "11569",
@@ -8089,7 +8051,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "TE",
@@ -8128,6 +8090,23 @@
         "age": 23,
         "depth_chart_position": "SWR",
         "search_rank": 171
+      },
+      "12048": {
+        "player_id": "12048",
+        "name": "George Holani",
+        "first_name": "George",
+        "last_name": "Holani",
+        "team": "SEA",
+        "position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "status": "Inactive",
+        "injury_status": "IR",
+        "years_exp": 2,
+        "age": 26,
+        "depth_chart_position": "RB",
+        "search_rank": 454
       },
       "12455": {
         "player_id": "12455",
@@ -8242,28 +8221,11 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "SWR",
         "search_rank": 686
-      },
-      "12524": {
-        "player_id": "12524",
-        "name": "Shedeur Sanders",
-        "first_name": "Shedeur",
-        "last_name": "Sanders",
-        "team": "CLE",
-        "position": "QB",
-        "fantasy_positions": [
-          "QB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 1,
-        "age": 24,
-        "depth_chart_position": "QB",
-        "search_rank": 227
       },
       "12543": {
         "player_id": "12543",
@@ -8297,7 +8259,7 @@
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "RB",
-        "search_rank": 512
+        "search_rank": 510
       },
       "13268": {
         "player_id": "13268",
@@ -8401,6 +8363,23 @@
         "depth_chart_position": null,
         "search_rank": 498
       },
+      "13380": {
+        "player_id": "13380",
+        "name": "Brenen Thompson",
+        "first_name": "Brenen",
+        "last_name": "Thompson",
+        "team": "LAC",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": "Questionable",
+        "years_exp": 0,
+        "age": 23,
+        "depth_chart_position": "RWR",
+        "search_rank": 508
+      },
       "13404": {
         "player_id": "13404",
         "name": "Garrett Nussmeier",
@@ -8412,7 +8391,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 24,
         "depth_chart_position": "QB",
@@ -8446,7 +8425,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "RB",
@@ -8548,7 +8527,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 10,
         "age": 33,
         "depth_chart_position": "QB",
@@ -8587,6 +8566,23 @@
         "age": 32,
         "depth_chart_position": "LWR",
         "search_rank": 679
+      },
+      "4017": {
+        "player_id": "4017",
+        "name": "Deshaun Watson",
+        "first_name": "Deshaun",
+        "last_name": "Watson",
+        "team": "CLE",
+        "position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "status": "Inactive",
+        "injury_status": "IR",
+        "years_exp": 9,
+        "age": 31,
+        "depth_chart_position": "QB",
+        "search_rank": 291
       },
       "4018": {
         "player_id": "4018",
@@ -8724,6 +8720,23 @@
         "depth_chart_position": null,
         "search_rank": 244
       },
+      "5849": {
+        "player_id": "5849",
+        "name": "Kyler Murray",
+        "first_name": "Kyler",
+        "last_name": "Murray",
+        "team": "MIN",
+        "position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 7,
+        "age": 29,
+        "depth_chart_position": "QB",
+        "search_rank": 89
+      },
       "5970": {
         "player_id": "5970",
         "name": "Greg Dortch",
@@ -8814,7 +8827,7 @@
         "name": "AJ Dillon",
         "first_name": "AJ",
         "last_name": "Dillon",
-        "team": "CAR",
+        "team": null,
         "position": "RB",
         "fantasy_positions": [
           "RB"
@@ -8823,7 +8836,7 @@
         "injury_status": null,
         "years_exp": 6,
         "age": 28,
-        "depth_chart_position": "RB",
+        "depth_chart_position": null,
         "search_rank": 688
       },
       "6865": {
@@ -8874,7 +8887,7 @@
         "injury_status": null,
         "years_exp": 6,
         "age": 28,
-        "depth_chart_position": null,
+        "depth_chart_position": "SWR",
         "search_rank": 529
       },
       "7090": {
@@ -9164,7 +9177,8 @@
       9,
       10,
       11,
-      12
+      12,
+      13
     ],
     "by_week": {
       "1": {
@@ -30395,20 +30409,20 @@
               {
                 "roster_id": 4,
                 "team_label": "Puka Troopas",
-                "points": 102.22,
+                "points": 146.22,
                 "custom_points": null
               },
               {
                 "roster_id": 12,
                 "team_label": "gullickson",
-                "points": 73.54,
+                "points": 75.94,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 4,
               "team_label": "Puka Troopas",
-              "points": 102.22
+              "points": 146.22
             }
           },
           {
@@ -30418,7 +30432,7 @@
               {
                 "roster_id": 3,
                 "team_label": "Laporta Potty",
-                "points": 158.06,
+                "points": 186.76,
                 "custom_points": null
               },
               {
@@ -30431,7 +30445,7 @@
             "winner": {
               "roster_id": 3,
               "team_label": "Laporta Potty",
-              "points": 158.06
+              "points": 186.76
             }
           },
           {
@@ -30464,7 +30478,7 @@
               {
                 "roster_id": 8,
                 "team_label": "Back to the Future",
-                "points": 140.6,
+                "points": 161.0,
                 "custom_points": null
               },
               {
@@ -30477,7 +30491,7 @@
             "winner": {
               "roster_id": 8,
               "team_label": "Back to the Future",
-              "points": 140.6
+              "points": 161.0
             }
           },
           {
@@ -30493,7 +30507,7 @@
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 104.32,
+                "points": 123.32,
                 "custom_points": null
               }
             ],
@@ -30810,7 +30824,7 @@
             "matchup_id": 3,
             "roster_id": 3,
             "team_label": "Laporta Potty",
-            "points": 158.06,
+            "points": 186.76,
             "custom_points": null,
             "players": [
               "10218",
@@ -30869,7 +30883,7 @@
             "players_points": {
               "10218": 2.1,
               "10859": 14.4,
-              "11584": 0.0,
+              "11584": 28.7,
               "11655": 0.0,
               "13150": 2.4,
               "13269": 11.96,
@@ -30889,7 +30903,7 @@
               "8121": 0.0,
               "9501": 4.0,
               "9502": 10.4,
-              "9506": 0.0,
+              "9506": 1.9,
               "9509": 26.3
             },
             "starters_points": {},
@@ -30955,7 +30969,7 @@
             "matchup_id": 2,
             "roster_id": 4,
             "team_label": "Puka Troopas",
-            "points": 102.22,
+            "points": 146.22,
             "custom_points": null,
             "players": [
               "11603",
@@ -31026,13 +31040,13 @@
               "1373": 13.52,
               "4033": 0.0,
               "4035": 2.3,
-              "4037": 0.0,
+              "4037": 8.9,
               "4039": 13.8,
               "5870": 0.0,
               "5967": 14.2,
               "7571": 0.0,
-              "7594": 0.0,
-              "8111": 0.0,
+              "7594": 44.0,
+              "8111": 10.0,
               "8132": 16.6,
               "8155": 2.3,
               "8183": 0.0,
@@ -31174,7 +31188,7 @@
               "12497": 0.0,
               "12499": 10.8,
               "13288": 0.3,
-              "13317": 0.0,
+              "13317": 7.6,
               "1466": 11.1,
               "3294": 25.54,
               "5001": 11.6,
@@ -31405,7 +31419,7 @@
             "matchup_id": 6,
             "roster_id": 7,
             "team_label": "Commish is a bitch",
-            "points": 104.32,
+            "points": 123.32,
             "custom_points": null,
             "players": [
               "10222",
@@ -31470,7 +31484,7 @@
               "11637": 0.0,
               "12474": 8.8,
               "12518": 12.3,
-              "12526": 0.0,
+              "12526": 12.7,
               "12535": 0.0,
               "12545": 13.22,
               "12547": 0.0,
@@ -31482,8 +31496,8 @@
               "13414": 0.6,
               "13533": 0.2,
               "4663": 5.9,
-              "4892": 0.0,
-              "7567": 0.0,
+              "4892": 14.92,
+              "7567": 6.3,
               "8167": 16.5,
               "8205": 0.0,
               "8408": 13.5,
@@ -31555,7 +31569,7 @@
             "matchup_id": 5,
             "roster_id": 8,
             "team_label": "Back to the Future",
-            "points": 140.6,
+            "points": 161.0,
             "custom_points": null,
             "players": [
               "11435",
@@ -31618,11 +31632,11 @@
               "11564": 0.0,
               "11581": 2.6,
               "11630": 4.7,
-              "11646": 0.0,
+              "11646": 28.2,
               "12484": 0.0,
-              "12514": 0.0,
+              "12514": 20.4,
               "12521": 0.0,
-              "12531": 0.0,
+              "12531": -3.3,
               "13270": 0.0,
               "13301": 7.2,
               "13346": 0.0,
@@ -32082,7 +32096,7 @@
               "7526": 10.3,
               "8138": 19.5,
               "8228": 5.6,
-              "9228": 0.0,
+              "9228": 20.16,
               "9482": 18.3
             },
             "starters_points": {},
@@ -32150,7 +32164,7 @@
             "matchup_id": 2,
             "roster_id": 12,
             "team_label": "gullickson",
-            "points": 73.54,
+            "points": 75.94,
             "custom_points": null,
             "players": [
               "10232",
@@ -32220,7 +32234,7 @@
               "13274": 6.8,
               "13278": 0.0,
               "13287": 0.0,
-              "2505": 0.0,
+              "2505": 2.4,
               "3163": 14.82,
               "421": 2.6,
               "4454": 0.0,
@@ -32300,12 +32314,1922 @@
           "matchups": 6,
           "roster_results": 12
         }
+      },
+      "13": {
+        "week": 13,
+        "matchups": [
+          {
+            "week": 13,
+            "matchup_id": "1",
+            "teams": [
+              {
+                "roster_id": 1,
+                "team_label": "It’s Herbie Hancock",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 12,
+                "team_label": "gullickson",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "week": 13,
+            "matchup_id": "2",
+            "teams": [
+              {
+                "roster_id": 4,
+                "team_label": "Puka Troopas",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 11,
+                "team_label": "MOJO",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "week": 13,
+            "matchup_id": "3",
+            "teams": [
+              {
+                "roster_id": 2,
+                "team_label": "Washington Monument",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 3,
+                "team_label": "Laporta Potty",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "week": 13,
+            "matchup_id": "4",
+            "teams": [
+              {
+                "roster_id": 6,
+                "team_label": "andrewwelle",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 10,
+                "team_label": "Goin in Ra",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "week": 13,
+            "matchup_id": "5",
+            "teams": [
+              {
+                "roster_id": 7,
+                "team_label": "Commish is a bitch",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 9,
+                "team_label": "off",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "week": 13,
+            "matchup_id": "6",
+            "teams": [
+              {
+                "roster_id": 5,
+                "team_label": "White Ice",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 8,
+                "team_label": "Back to the Future",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          }
+        ],
+        "roster_results": [
+          {
+            "week": 13,
+            "matchup_id": 1,
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "11566",
+              "11576",
+              "11624",
+              "11625",
+              "11643",
+              "12495",
+              "12498",
+              "12501",
+              "12529",
+              "12533",
+              "12542",
+              "13281",
+              "13296",
+              "13302",
+              "13305",
+              "13347",
+              "13349",
+              "13394",
+              "13402",
+              "13411",
+              "13421",
+              "8136",
+              "9229",
+              "9756",
+              "9758"
+            ],
+            "starters": [
+              "11566",
+              "12495",
+              "12533",
+              "12501",
+              "13281",
+              "13421",
+              "9756",
+              "13296",
+              "13394"
+            ],
+            "bench": [
+              "11576",
+              "11624",
+              "11625",
+              "11643",
+              "12498",
+              "12529",
+              "12542",
+              "13302",
+              "13305",
+              "13347",
+              "13349",
+              "13402",
+              "13411",
+              "8136",
+              "9229",
+              "9758"
+            ],
+            "players_points": {
+              "11566": 0.0,
+              "11576": 0.0,
+              "11624": 0.0,
+              "11625": 0.0,
+              "11643": 0.0,
+              "12495": 0.0,
+              "12498": 0.0,
+              "12501": 0.0,
+              "12529": 0.0,
+              "12533": 0.0,
+              "12542": 0.0,
+              "13281": 0.0,
+              "13296": 0.0,
+              "13302": 0.0,
+              "13305": 0.0,
+              "13347": 0.0,
+              "13349": 0.0,
+              "13394": 0.0,
+              "13402": 0.0,
+              "13411": 0.0,
+              "13421": 0.0,
+              "8136": 0.0,
+              "9229": 0.0,
+              "9756": 0.0,
+              "9758": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Jayden Daniels",
+                "Braelon Allen",
+                "Xavier Worthy",
+                "Adonai Mitchell",
+                "Jaylen Wright",
+                "Ollie Gordon II",
+                "Mason Taylor",
+                "Matthew Golden",
+                "TreVeyon Henderson",
+                "Jacory Croskey-Merritt",
+                "Efton Chism III",
+                "Jordyn Tyson",
+                "Caleb Douglas",
+                "Adam Randall",
+                "Mike Washington Jr.",
+                "Demond Claiborne",
+                "Eli Stowers",
+                "Josh Cameron",
+                "Skyler Bell",
+                "Zavion Thomas",
+                "Eli Raridon",
+                "Rachaad White",
+                "Anthony Richardson Sr.",
+                "Jordan Addison",
+                "C.J. Stroud"
+              ],
+              "starters": [
+                "Jayden Daniels",
+                "Ollie Gordon II",
+                "Jacory Croskey-Merritt",
+                "Matthew Golden",
+                "Jordyn Tyson",
+                "Eli Raridon",
+                "Jordan Addison",
+                "Caleb Douglas",
+                "Josh Cameron"
+              ],
+              "bench": [
+                "Braelon Allen",
+                "Xavier Worthy",
+                "Adonai Mitchell",
+                "Jaylen Wright",
+                "Mason Taylor",
+                "TreVeyon Henderson",
+                "Efton Chism III",
+                "Adam Randall",
+                "Mike Washington Jr.",
+                "Demond Claiborne",
+                "Eli Stowers",
+                "Skyler Bell",
+                "Zavion Thomas",
+                "Rachaad White",
+                "Anthony Richardson Sr.",
+                "C.J. Stroud"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 3,
+            "roster_id": 2,
+            "team_label": "Washington Monument",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "10235",
+              "12472",
+              "12491",
+              "12492",
+              "12496",
+              "12504",
+              "12509",
+              "12517",
+              "12718",
+              "13276",
+              "13289",
+              "13294",
+              "13297",
+              "13322",
+              "13338",
+              "13413",
+              "13417",
+              "13424",
+              "6904",
+              "7523",
+              "8210",
+              "8676",
+              "9487",
+              "9504",
+              "9754"
+            ],
+            "starters": [
+              "7523",
+              "12491",
+              "12504",
+              "13294",
+              "12492",
+              "8210",
+              "12718",
+              "9487",
+              "8676"
+            ],
+            "bench": [
+              "10235",
+              "12472",
+              "12496",
+              "12509",
+              "12517",
+              "13276",
+              "13289",
+              "13297",
+              "13322",
+              "13338",
+              "13413",
+              "13417",
+              "13424",
+              "6904",
+              "9504",
+              "9754"
+            ],
+            "players_points": {
+              "10235": 0.0,
+              "12472": 0.0,
+              "12491": 0.0,
+              "12492": 0.0,
+              "12496": 0.0,
+              "12504": 0.0,
+              "12509": 0.0,
+              "12517": 0.0,
+              "12718": 0.0,
+              "13276": 0.0,
+              "13289": 0.0,
+              "13294": 0.0,
+              "13297": 0.0,
+              "13322": 0.0,
+              "13338": 0.0,
+              "13413": 0.0,
+              "13417": 0.0,
+              "13424": 0.0,
+              "6904": 0.0,
+              "7523": 0.0,
+              "8210": 0.0,
+              "8676": 0.0,
+              "9487": 0.0,
+              "9504": 0.0,
+              "9754": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Roschon Johnson",
+                "Raheim Sanders",
+                "Corey Kiner",
+                "Pat Bryant",
+                "Tai Felton",
+                "Kaleb Johnson",
+                "Tre' Harris",
+                "Colston Loveland",
+                "Konata Mumpfield",
+                "Omar Cooper Jr.",
+                "Drew Allar",
+                "Makai Lemon",
+                "Reggie Virgil",
+                "Sam Roush",
+                "Kevin Coleman Jr.",
+                "Cyrus Allen",
+                "De'Zhaun Stribling",
+                "Seth McGowan",
+                "Jalen Hurts",
+                "Trevor Lawrence",
+                "Chig Okonkwo",
+                "Rashid Shaheed",
+                "Parker Washington",
+                "Kayshon Boutte",
+                "Quentin Johnston"
+              ],
+              "starters": [
+                "Trevor Lawrence",
+                "Corey Kiner",
+                "Kaleb Johnson",
+                "Makai Lemon",
+                "Pat Bryant",
+                "Chig Okonkwo",
+                "Konata Mumpfield",
+                "Parker Washington",
+                "Rashid Shaheed"
+              ],
+              "bench": [
+                "Roschon Johnson",
+                "Raheim Sanders",
+                "Tai Felton",
+                "Tre' Harris",
+                "Colston Loveland",
+                "Omar Cooper Jr.",
+                "Drew Allar",
+                "Reggie Virgil",
+                "Sam Roush",
+                "Kevin Coleman Jr.",
+                "Cyrus Allen",
+                "De'Zhaun Stribling",
+                "Seth McGowan",
+                "Jalen Hurts",
+                "Kayshon Boutte",
+                "Quentin Johnston"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 3,
+            "roster_id": 3,
+            "team_label": "Laporta Potty",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "10218",
+              "10859",
+              "11584",
+              "11655",
+              "13150",
+              "13269",
+              "2216",
+              "2449",
+              "4046",
+              "4147",
+              "4993",
+              "5995",
+              "6427",
+              "6804",
+              "6813",
+              "6819",
+              "7525",
+              "8110",
+              "8112",
+              "8121",
+              "9501",
+              "9502",
+              "9506",
+              "9509"
+            ],
+            "starters": [
+              "6804",
+              "11584",
+              "9509",
+              "7525",
+              "2449",
+              "10859",
+              "2216",
+              "4147",
+              "8112"
+            ],
+            "bench": [
+              "10218",
+              "11655",
+              "13150",
+              "13269",
+              "4046",
+              "4993",
+              "5995",
+              "6427",
+              "6813",
+              "6819",
+              "8110",
+              "8121",
+              "9501",
+              "9502",
+              "9506"
+            ],
+            "players_points": {
+              "10218": 0.0,
+              "10859": 0.0,
+              "11584": 0.0,
+              "11655": 0.0,
+              "13150": 0.0,
+              "13269": 0.0,
+              "2216": 0.0,
+              "2449": 0.0,
+              "4046": 0.0,
+              "4147": 0.0,
+              "4993": 0.0,
+              "5995": 0.0,
+              "6427": 0.0,
+              "6804": 0.0,
+              "6813": 0.0,
+              "6819": 0.0,
+              "7525": 0.0,
+              "8110": 0.0,
+              "8112": 0.0,
+              "8121": 0.0,
+              "9501": 0.0,
+              "9502": 0.0,
+              "9506": 0.0,
+              "9509": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Xavier Hutchinson",
+                "Sam LaPorta",
+                "Bucky Irving",
+                "Tyrone Tracy Jr.",
+                "Darius Cooper",
+                "Fernando Mendoza",
+                "Mike Evans",
+                "Stefon Diggs",
+                "Patrick Mahomes",
+                "Samaje Perine",
+                "Mike Gesicki",
+                "Justice Hill",
+                "Ashton Dulin",
+                "Jordan Love",
+                "Jonathan Taylor",
+                "Michael Pittman Jr.",
+                "DeVonta Smith",
+                "Jake Ferguson",
+                "Drake London",
+                "Romeo Doubs",
+                "DeMario Douglas",
+                "Tank Dell",
+                "Sean Tucker",
+                "Bijan Robinson"
+              ],
+              "starters": [
+                "Jordan Love",
+                "Bucky Irving",
+                "Bijan Robinson",
+                "DeVonta Smith",
+                "Stefon Diggs",
+                "Sam LaPorta",
+                "Mike Evans",
+                "Samaje Perine",
+                "Drake London"
+              ],
+              "bench": [
+                "Xavier Hutchinson",
+                "Tyrone Tracy Jr.",
+                "Darius Cooper",
+                "Fernando Mendoza",
+                "Patrick Mahomes",
+                "Mike Gesicki",
+                "Justice Hill",
+                "Ashton Dulin",
+                "Jonathan Taylor",
+                "Michael Pittman Jr.",
+                "Jake Ferguson",
+                "Romeo Doubs",
+                "DeMario Douglas",
+                "Tank Dell",
+                "Sean Tucker"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 2,
+            "roster_id": 4,
+            "team_label": "Puka Troopas",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "11603",
+              "11610",
+              "11631",
+              "12457",
+              "12519",
+              "12530",
+              "13279",
+              "13293",
+              "13345",
+              "1373",
+              "4033",
+              "4035",
+              "4037",
+              "4039",
+              "5870",
+              "5967",
+              "7571",
+              "7594",
+              "8111",
+              "8132",
+              "8155",
+              "8183",
+              "8698",
+              "9480",
+              "9493"
+            ],
+            "starters": [
+              "1373",
+              "5967",
+              "7594",
+              "13279",
+              "12519",
+              "9480",
+              "8155",
+              "13345",
+              "8132"
+            ],
+            "bench": [
+              "11603",
+              "11610",
+              "11631",
+              "12457",
+              "12530",
+              "13293",
+              "4033",
+              "4035",
+              "4037",
+              "4039",
+              "5870",
+              "7571",
+              "8111",
+              "8183",
+              "8698",
+              "9493"
+            ],
+            "players_points": {
+              "11603": 0.0,
+              "11610": 0.0,
+              "11631": 0.0,
+              "12457": 0.0,
+              "12519": 0.0,
+              "12530": 0.0,
+              "13279": 0.0,
+              "13293": 0.0,
+              "13345": 0.0,
+              "1373": 0.0,
+              "4033": 0.0,
+              "4035": 0.0,
+              "4037": 0.0,
+              "4039": 0.0,
+              "5870": 0.0,
+              "5967": 0.0,
+              "7571": 0.0,
+              "7594": 0.0,
+              "8111": 0.0,
+              "8132": 0.0,
+              "8155": 0.0,
+              "8183": 0.0,
+              "8698": 0.0,
+              "9480": 0.0,
+              "9493": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "AJ Barner",
+                "Malik Washington",
+                "Brian Thomas Jr.",
+                "Jaydon Blue",
+                "Luther Burden III",
+                "Travis Hunter",
+                "Carnell Tate",
+                "Ja'Kobi Lane",
+                "Jonah Coleman",
+                "Geno Smith",
+                "David Njoku",
+                "Alvin Kamara",
+                "Chris Godwin Jr.",
+                "Cooper Kupp",
+                "Daniel Jones",
+                "Tony Pollard",
+                "Rashod Bateman",
+                "Chuba Hubbard",
+                "Cade Otton",
+                "Tyler Allgeier",
+                "Breece Hall",
+                "Brock Purdy",
+                "Jake Tonges",
+                "Brenton Strange",
+                "Puka Nacua"
+              ],
+              "starters": [
+                "Geno Smith",
+                "Tony Pollard",
+                "Chuba Hubbard",
+                "Carnell Tate",
+                "Luther Burden III",
+                "Brenton Strange",
+                "Breece Hall",
+                "Jonah Coleman",
+                "Tyler Allgeier"
+              ],
+              "bench": [
+                "AJ Barner",
+                "Malik Washington",
+                "Brian Thomas Jr.",
+                "Jaydon Blue",
+                "Travis Hunter",
+                "Ja'Kobi Lane",
+                "David Njoku",
+                "Alvin Kamara",
+                "Chris Godwin Jr.",
+                "Cooper Kupp",
+                "Daniel Jones",
+                "Rashod Bateman",
+                "Cade Otton",
+                "Brock Purdy",
+                "Jake Tonges",
+                "Puka Nacua"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 6,
+            "roster_id": 5,
+            "team_label": "White Ice",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "10213",
+              "10236",
+              "11560",
+              "11577",
+              "11586",
+              "11620",
+              "12467",
+              "12497",
+              "12499",
+              "13288",
+              "13317",
+              "1466",
+              "3294",
+              "5001",
+              "7002",
+              "7049",
+              "7564",
+              "7569",
+              "8134",
+              "8148",
+              "9221",
+              "9224",
+              "9225",
+              "9486",
+              "9757"
+            ],
+            "starters": [
+              "3294",
+              "9221",
+              "9224",
+              "7564",
+              "7569",
+              "1466",
+              "8148",
+              "11586",
+              "11620"
+            ],
+            "bench": [
+              "10213",
+              "10236",
+              "11560",
+              "11577",
+              "12467",
+              "12497",
+              "12499",
+              "13288",
+              "13317",
+              "5001",
+              "7002",
+              "7049",
+              "8134",
+              "9225",
+              "9486",
+              "9757"
+            ],
+            "players_points": {
+              "10213": 0.0,
+              "10236": 0.0,
+              "11560": 0.0,
+              "11577": 0.0,
+              "11586": 0.0,
+              "11620": 0.0,
+              "12467": 0.0,
+              "12497": 0.0,
+              "12499": 0.0,
+              "13288": 0.0,
+              "13317": 0.0,
+              "1466": 0.0,
+              "3294": 0.0,
+              "5001": 0.0,
+              "7002": 0.0,
+              "7049": 0.0,
+              "7564": 0.0,
+              "7569": 0.0,
+              "8134": 0.0,
+              "8148": 0.0,
+              "9221": 0.0,
+              "9224": 0.0,
+              "9225": 0.0,
+              "9486": 0.0,
+              "9757": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Tre Tucker",
+                "Dalton Kincaid",
+                "Caleb Williams",
+                "Will Shipley",
+                "Blake Corum",
+                "Rome Odunze",
+                "Jordan James",
+                "Tory Horton",
+                "Elic Ayomanor",
+                "Nicholas Singleton",
+                "Ted Hurst III",
+                "Travis Kelce",
+                "Dak Prescott",
+                "Dalton Schultz",
+                "Juwan Johnson",
+                "Jauan Jennings",
+                "Ja'Marr Chase",
+                "Nico Collins",
+                "Khalil Shakir",
+                "Jameson Williams",
+                "Jahmyr Gibbs",
+                "Chase Brown",
+                "Tank Bigsby",
+                "Dontayvion Wicks",
+                "Kendre Miller"
+              ],
+              "starters": [
+                "Dak Prescott",
+                "Jahmyr Gibbs",
+                "Chase Brown",
+                "Ja'Marr Chase",
+                "Nico Collins",
+                "Travis Kelce",
+                "Jameson Williams",
+                "Blake Corum",
+                "Rome Odunze"
+              ],
+              "bench": [
+                "Tre Tucker",
+                "Dalton Kincaid",
+                "Caleb Williams",
+                "Will Shipley",
+                "Jordan James",
+                "Tory Horton",
+                "Elic Ayomanor",
+                "Nicholas Singleton",
+                "Ted Hurst III",
+                "Dalton Schultz",
+                "Juwan Johnson",
+                "Jauan Jennings",
+                "Khalil Shakir",
+                "Tank Bigsby",
+                "Dontayvion Wicks",
+                "Kendre Miller"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 4,
+            "roster_id": 6,
+            "team_label": "andrewwelle",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "11628",
+              "11638",
+              "1166",
+              "11834",
+              "12483",
+              "12506",
+              "12508",
+              "12527",
+              "12534",
+              "13075",
+              "13353",
+              "1479",
+              "4034",
+              "4137",
+              "4199",
+              "4217",
+              "5854",
+              "5872",
+              "6803",
+              "6806",
+              "7588",
+              "8119",
+              "8122",
+              "8135",
+              "8146"
+            ],
+            "starters": [
+              "1166",
+              "7588",
+              "4034",
+              "11628",
+              "5872",
+              "4217",
+              "12506",
+              "4199",
+              "12534"
+            ],
+            "bench": [
+              "11638",
+              "11834",
+              "12483",
+              "12508",
+              "12527",
+              "13075",
+              "13353",
+              "1479",
+              "4137",
+              "5854",
+              "6803",
+              "6806",
+              "8119",
+              "8122",
+              "8135",
+              "8146"
+            ],
+            "players_points": {
+              "11628": 0.0,
+              "11638": 0.0,
+              "1166": 0.0,
+              "11834": 0.0,
+              "12483": 0.0,
+              "12506": 0.0,
+              "12508": 0.0,
+              "12527": 0.0,
+              "12534": 0.0,
+              "13075": 0.0,
+              "13353": 0.0,
+              "1479": 0.0,
+              "4034": 0.0,
+              "4137": 0.0,
+              "4199": 0.0,
+              "4217": 0.0,
+              "5854": 0.0,
+              "5872": 0.0,
+              "6803": 0.0,
+              "6806": 0.0,
+              "7588": 0.0,
+              "8119": 0.0,
+              "8122": 0.0,
+              "8135": 0.0,
+              "8146": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Marvin Harrison Jr.",
+                "Ricky Pearsall",
+                "Kirk Cousins",
+                "Devaughn Vele",
+                "Jack Bech",
+                "Harold Fannin Jr.",
+                "Jaxson Dart",
+                "Ashton Jeanty",
+                "Kyle Monangai",
+                "Myles Price",
+                "Chris Brazzell II",
+                "Keenan Allen",
+                "Christian McCaffrey",
+                "James Conner",
+                "Aaron Jones Sr.",
+                "George Kittle",
+                "Drew Lock",
+                "Deebo Samuel Sr.",
+                "Brandon Aiyuk",
+                "J.K. Dobbins",
+                "Javonte Williams",
+                "Jahan Dotson",
+                "Zonovan Knight",
+                "Treylon Burks",
+                "Garrett Wilson"
+              ],
+              "starters": [
+                "Kirk Cousins",
+                "Javonte Williams",
+                "Christian McCaffrey",
+                "Marvin Harrison Jr.",
+                "Deebo Samuel Sr.",
+                "George Kittle",
+                "Harold Fannin Jr.",
+                "Aaron Jones Sr.",
+                "Kyle Monangai"
+              ],
+              "bench": [
+                "Ricky Pearsall",
+                "Devaughn Vele",
+                "Jack Bech",
+                "Jaxson Dart",
+                "Ashton Jeanty",
+                "Myles Price",
+                "Chris Brazzell II",
+                "Keenan Allen",
+                "James Conner",
+                "Drew Lock",
+                "Brandon Aiyuk",
+                "J.K. Dobbins",
+                "Jahan Dotson",
+                "Zonovan Knight",
+                "Treylon Burks",
+                "Garrett Wilson"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 5,
+            "roster_id": 7,
+            "team_label": "Commish is a bitch",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "10222",
+              "11559",
+              "11632",
+              "11637",
+              "12474",
+              "12518",
+              "12526",
+              "12535",
+              "12545",
+              "12547",
+              "13264",
+              "13275",
+              "13277",
+              "13298",
+              "13311",
+              "13414",
+              "13533",
+              "4663",
+              "4892",
+              "7567",
+              "8167",
+              "8205",
+              "8408",
+              "9479",
+              "9488"
+            ],
+            "starters": [
+              "4892",
+              "8408",
+              "7567",
+              "8167",
+              "12526",
+              "9479",
+              "13298",
+              "11632",
+              "9488"
+            ],
+            "bench": [
+              "10222",
+              "11559",
+              "11637",
+              "12474",
+              "12518",
+              "12535",
+              "12545",
+              "12547",
+              "13264",
+              "13275",
+              "13277",
+              "13311",
+              "13414",
+              "13533",
+              "4663",
+              "8205"
+            ],
+            "players_points": {
+              "10222": 0.0,
+              "11559": 0.0,
+              "11632": 0.0,
+              "11637": 0.0,
+              "12474": 0.0,
+              "12518": 0.0,
+              "12526": 0.0,
+              "12535": 0.0,
+              "12545": 0.0,
+              "12547": 0.0,
+              "13264": 0.0,
+              "13275": 0.0,
+              "13277": 0.0,
+              "13298": 0.0,
+              "13311": 0.0,
+              "13414": 0.0,
+              "13533": 0.0,
+              "4663": 0.0,
+              "4892": 0.0,
+              "7567": 0.0,
+              "8167": 0.0,
+              "8205": 0.0,
+              "8408": 0.0,
+              "9479": 0.0,
+              "9488": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Jayden Reed",
+                "Michael Penix Jr.",
+                "Malik Nabers",
+                "Keon Coleman",
+                "Woody Marks",
+                "Tyler Warren",
+                "Tetairoa McMillan",
+                "Isaac TeSlaa",
+                "Tyler Shough",
+                "Kyle Williams",
+                "Dohnte Meyers",
+                "Ty Simpson",
+                "CJ Donaldson",
+                "KC Concepcion Jr.",
+                "Chris Bell",
+                "Kaelon Black",
+                "Barion Brown",
+                "Austin Ekeler",
+                "Baker Mayfield",
+                "Kenny Gainwell",
+                "Christian Watson",
+                "Isiah Pacheco",
+                "Jordan Mason",
+                "Darnell Washington",
+                "Jaxon Smith-Njigba"
+              ],
+              "starters": [
+                "Baker Mayfield",
+                "Jordan Mason",
+                "Kenny Gainwell",
+                "Christian Watson",
+                "Tetairoa McMillan",
+                "Darnell Washington",
+                "KC Concepcion Jr.",
+                "Malik Nabers",
+                "Jaxon Smith-Njigba"
+              ],
+              "bench": [
+                "Jayden Reed",
+                "Michael Penix Jr.",
+                "Keon Coleman",
+                "Woody Marks",
+                "Tyler Warren",
+                "Isaac TeSlaa",
+                "Tyler Shough",
+                "Kyle Williams",
+                "Dohnte Meyers",
+                "Ty Simpson",
+                "CJ Donaldson",
+                "Chris Bell",
+                "Kaelon Black",
+                "Barion Brown",
+                "Austin Ekeler",
+                "Isiah Pacheco"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 6,
+            "roster_id": 8,
+            "team_label": "Back to the Future",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "11435",
+              "11564",
+              "11581",
+              "11630",
+              "11646",
+              "12484",
+              "12514",
+              "12521",
+              "12524",
+              "12531",
+              "13270",
+              "13301",
+              "13346",
+              "6786",
+              "6794",
+              "6797",
+              "7611",
+              "8125",
+              "8130",
+              "8131",
+              "8142",
+              "8150",
+              "8151",
+              "9500",
+              "9753"
+            ],
+            "starters": [
+              "6797",
+              "8151",
+              "8150",
+              "6786",
+              "6794",
+              "8130",
+              "8131",
+              "12514",
+              "7611"
+            ],
+            "bench": [
+              "11435",
+              "11564",
+              "11581",
+              "11630",
+              "11646",
+              "12484",
+              "12521",
+              "12524",
+              "12531",
+              "13270",
+              "13301",
+              "13346",
+              "8125",
+              "8142",
+              "9500",
+              "9753"
+            ],
+            "players_points": {
+              "11435": 0.0,
+              "11564": 0.0,
+              "11581": 0.0,
+              "11630": 0.0,
+              "11646": 0.0,
+              "12484": 0.0,
+              "12514": 0.0,
+              "12521": 0.0,
+              "12524": 0.0,
+              "12531": 0.0,
+              "13270": 0.0,
+              "13301": 0.0,
+              "13346": 0.0,
+              "6786": 0.0,
+              "6794": 0.0,
+              "6797": 0.0,
+              "7611": 0.0,
+              "8125": 0.0,
+              "8130": 0.0,
+              "8131": 0.0,
+              "8142": 0.0,
+              "8150": 0.0,
+              "8151": 0.0,
+              "9500": 0.0,
+              "9753": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Emanuel Wilson",
+                "Drake Maye",
+                "MarShawn Lloyd",
+                "Roman Wilson",
+                "Jalen Coker",
+                "Jayden Higgins",
+                "Emeka Egbuka",
+                "Elijah Arroyo",
+                "Shedeur Sanders",
+                "Trevor Etienne",
+                "CJ Daniels",
+                "Antonio Williams",
+                "Denzel Boston",
+                "CeeDee Lamb",
+                "Justin Jefferson",
+                "Justin Herbert",
+                "Rhamondre Stevenson",
+                "Calvin Austin III",
+                "Trey McBride",
+                "Isaiah Likely",
+                "Alec Pierce",
+                "Kyren Williams",
+                "Kenneth Walker III",
+                "Josh Downs",
+                "Zach Charbonnet"
+              ],
+              "starters": [
+                "Justin Herbert",
+                "Kenneth Walker III",
+                "Kyren Williams",
+                "CeeDee Lamb",
+                "Justin Jefferson",
+                "Trey McBride",
+                "Isaiah Likely",
+                "Emeka Egbuka",
+                "Rhamondre Stevenson"
+              ],
+              "bench": [
+                "Emanuel Wilson",
+                "Drake Maye",
+                "MarShawn Lloyd",
+                "Roman Wilson",
+                "Jalen Coker",
+                "Jayden Higgins",
+                "Elijah Arroyo",
+                "Shedeur Sanders",
+                "Trevor Etienne",
+                "CJ Daniels",
+                "Antonio Williams",
+                "Denzel Boston",
+                "Calvin Austin III",
+                "Alec Pierce",
+                "Josh Downs",
+                "Zach Charbonnet"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 5,
+            "roster_id": 9,
+            "team_label": "off",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "10219",
+              "10229",
+              "11557",
+              "11565",
+              "11583",
+              "12489",
+              "12493",
+              "12507",
+              "12634",
+              "13272",
+              "13285",
+              "13330",
+              "13405",
+              "3257",
+              "3321",
+              "3634",
+              "6130",
+              "7553",
+              "8137",
+              "8144",
+              "8154",
+              "8172",
+              "8188",
+              "9226"
+            ],
+            "starters": [
+              "11565",
+              "10219",
+              "12507",
+              "8137",
+              "10229",
+              "7553",
+              "8144",
+              "13285",
+              "8172"
+            ],
+            "bench": [
+              "11557",
+              "11583",
+              "12489",
+              "12493",
+              "12634",
+              "13272",
+              "13330",
+              "13405",
+              "3257",
+              "3321",
+              "3634",
+              "6130",
+              "8154",
+              "8188",
+              "9226"
+            ],
+            "players_points": {
+              "10219": 0.0,
+              "10229": 0.0,
+              "11557": 0.0,
+              "11565": 0.0,
+              "11583": 0.0,
+              "12489": 0.0,
+              "12493": 0.0,
+              "12507": 0.0,
+              "12634": 0.0,
+              "13272": 0.0,
+              "13285": 0.0,
+              "13330": 0.0,
+              "13405": 0.0,
+              "3257": 0.0,
+              "3321": 0.0,
+              "3634": 0.0,
+              "6130": 0.0,
+              "7553": 0.0,
+              "8137": 0.0,
+              "8144": 0.0,
+              "8154": 0.0,
+              "8172": 0.0,
+              "8188": 0.0,
+              "9226": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Chris Rodriguez Jr.",
+                "Rashee Rice",
+                "Joe Milton",
+                "J.J. McCarthy",
+                "Jonathon Brooks",
+                "RJ Harvey",
+                "Oronde Gadsden",
+                "Omarion Hampton",
+                "Jordan Watkins",
+                "Carson Beck",
+                "Malachi Fields",
+                "Kenyon Sadiq",
+                "Kaytron Allen",
+                "Jacoby Brissett",
+                "Tyreek Hill",
+                "Kalif Raymond",
+                "Devin Singletary",
+                "Kyle Pitts Sr.",
+                "George Pickens",
+                "Chris Olave",
+                "Brian Robinson Jr.",
+                "Greg Dulcich",
+                "Tyquan Thornton",
+                "De'Von Achane"
+              ],
+              "starters": [
+                "J.J. McCarthy",
+                "Chris Rodriguez Jr.",
+                "Omarion Hampton",
+                "George Pickens",
+                "Rashee Rice",
+                "Kyle Pitts Sr.",
+                "Chris Olave",
+                "Malachi Fields",
+                "Greg Dulcich"
+              ],
+              "bench": [
+                "Joe Milton",
+                "Jonathon Brooks",
+                "RJ Harvey",
+                "Oronde Gadsden",
+                "Jordan Watkins",
+                "Carson Beck",
+                "Kenyon Sadiq",
+                "Kaytron Allen",
+                "Jacoby Brissett",
+                "Tyreek Hill",
+                "Kalif Raymond",
+                "Devin Singletary",
+                "Brian Robinson Jr.",
+                "Tyquan Thornton",
+                "De'Von Achane"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 4,
+            "roster_id": 10,
+            "team_label": "Goin in Ra",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "11626",
+              "11729",
+              "11783",
+              "12490",
+              "12522",
+              "12536",
+              "13286",
+              "13337",
+              "3198",
+              "3271",
+              "4881",
+              "4943",
+              "4950",
+              "5844",
+              "5846",
+              "5848",
+              "5927",
+              "5947",
+              "6790",
+              "7547",
+              "7600",
+              "8126",
+              "9484",
+              "9511"
+            ],
+            "starters": [
+              "12522",
+              "6790",
+              "13337",
+              "7547",
+              "5947",
+              "9484",
+              "3198",
+              "13286",
+              "5844"
+            ],
+            "bench": [
+              "11626",
+              "11729",
+              "11783",
+              "12490",
+              "12536",
+              "3271",
+              "4881",
+              "4943",
+              "4950",
+              "5846",
+              "5848",
+              "5927",
+              "7600",
+              "8126",
+              "9511"
+            ],
+            "players_points": {
+              "11626": 0.0,
+              "11729": 0.0,
+              "11783": 0.0,
+              "12490": 0.0,
+              "12522": 0.0,
+              "12536": 0.0,
+              "13286": 0.0,
+              "13337": 0.0,
+              "3198": 0.0,
+              "3271": 0.0,
+              "4881": 0.0,
+              "4943": 0.0,
+              "4950": 0.0,
+              "5844": 0.0,
+              "5846": 0.0,
+              "5848": 0.0,
+              "5927": 0.0,
+              "5947": 0.0,
+              "6790": 0.0,
+              "7547": 0.0,
+              "7600": 0.0,
+              "8126": 0.0,
+              "9484": 0.0,
+              "9511": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Xavier Legette",
+                "Sione Vaki",
+                "Ryan Flournoy",
+                "Bhayshul Tuten",
+                "Cam Ward",
+                "Jaylin Noel",
+                "Jadarian Price",
+                "Emmett Johnson",
+                "Derrick Henry",
+                "Tyler Higbee",
+                "Lamar Jackson",
+                "Sam Darnold",
+                "Christian Kirk",
+                "T.J. Hockenson",
+                "DK Metcalf",
+                "Marquise Brown",
+                "Terry McLaurin",
+                "Jakobi Meyers",
+                "D'Andre Swift",
+                "Amon-Ra St. Brown",
+                "Pat Freiermuth",
+                "Wan'Dale Robinson",
+                "Tucker Kraft",
+                "Keaton Mitchell"
+              ],
+              "starters": [
+                "Cam Ward",
+                "D'Andre Swift",
+                "Emmett Johnson",
+                "Amon-Ra St. Brown",
+                "Jakobi Meyers",
+                "Tucker Kraft",
+                "Derrick Henry",
+                "Jadarian Price",
+                "T.J. Hockenson"
+              ],
+              "bench": [
+                "Xavier Legette",
+                "Sione Vaki",
+                "Ryan Flournoy",
+                "Bhayshul Tuten",
+                "Jaylin Noel",
+                "Tyler Higbee",
+                "Lamar Jackson",
+                "Sam Darnold",
+                "Christian Kirk",
+                "DK Metcalf",
+                "Marquise Brown",
+                "Terry McLaurin",
+                "Pat Freiermuth",
+                "Wan'Dale Robinson",
+                "Keaton Mitchell"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 2,
+            "roster_id": 11,
+            "team_label": "MOJO",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "11563",
+              "11575",
+              "11604",
+              "12469",
+              "12481",
+              "12482",
+              "12540",
+              "13320",
+              "2133",
+              "3214",
+              "4066",
+              "4177",
+              "4984",
+              "5045",
+              "5850",
+              "5859",
+              "5892",
+              "6039",
+              "6801",
+              "7021",
+              "7526",
+              "8138",
+              "8228",
+              "9228",
+              "9482"
+            ],
+            "starters": [
+              "4984",
+              "5850",
+              "8138",
+              "6801",
+              "7526",
+              "3214",
+              "8228",
+              "12481",
+              "5892"
+            ],
+            "bench": [
+              "11563",
+              "11575",
+              "11604",
+              "12469",
+              "12482",
+              "12540",
+              "13320",
+              "2133",
+              "4066",
+              "4177",
+              "5045",
+              "5859",
+              "6039",
+              "7021",
+              "9228",
+              "9482"
+            ],
+            "players_points": {
+              "11563": 0.0,
+              "11575": 0.0,
+              "11604": 0.0,
+              "12469": 0.0,
+              "12481": 0.0,
+              "12482": 0.0,
+              "12540": 0.0,
+              "13320": 0.0,
+              "2133": 0.0,
+              "3214": 0.0,
+              "4066": 0.0,
+              "4177": 0.0,
+              "4984": 0.0,
+              "5045": 0.0,
+              "5850": 0.0,
+              "5859": 0.0,
+              "5892": 0.0,
+              "6039": 0.0,
+              "6801": 0.0,
+              "7021": 0.0,
+              "7526": 0.0,
+              "8138": 0.0,
+              "8228": 0.0,
+              "9228": 0.0,
+              "9482": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Bo Nix",
+                "Ray Davis",
+                "Brock Bowers",
+                "Dylan Sampson",
+                "Cam Skattebo",
+                "Savion Williams",
+                "Chimere Dike",
+                "Zachariah Branch",
+                "Davante Adams",
+                "Hunter Henry",
+                "Evan Engram",
+                "Mack Hollins",
+                "Josh Allen",
+                "Courtland Sutton",
+                "Josh Jacobs",
+                "A.J. Brown",
+                "David Montgomery",
+                "Ty Johnson",
+                "Tee Higgins",
+                "Rico Dowdle",
+                "Jaylen Waddle",
+                "James Cook III",
+                "Jaylen Warren",
+                "Bryce Young",
+                "Michael Mayer"
+              ],
+              "starters": [
+                "Josh Allen",
+                "Josh Jacobs",
+                "James Cook III",
+                "Tee Higgins",
+                "Jaylen Waddle",
+                "Hunter Henry",
+                "Jaylen Warren",
+                "Cam Skattebo",
+                "David Montgomery"
+              ],
+              "bench": [
+                "Bo Nix",
+                "Ray Davis",
+                "Brock Bowers",
+                "Dylan Sampson",
+                "Savion Williams",
+                "Chimere Dike",
+                "Zachariah Branch",
+                "Davante Adams",
+                "Evan Engram",
+                "Mack Hollins",
+                "Courtland Sutton",
+                "A.J. Brown",
+                "Ty Johnson",
+                "Rico Dowdle",
+                "Bryce Young",
+                "Michael Mayer"
+              ]
+            }
+          },
+          {
+            "week": 13,
+            "matchup_id": 1,
+            "roster_id": 12,
+            "team_label": "gullickson",
+            "points": 0.0,
+            "custom_points": null,
+            "players": [
+              "10232",
+              "11237",
+              "11608",
+              "11618",
+              "11635",
+              "11647",
+              "12487",
+              "12512",
+              "13274",
+              "13278",
+              "13287",
+              "2505",
+              "3163",
+              "421",
+              "4454",
+              "4866",
+              "4983",
+              "5012",
+              "5022",
+              "5906",
+              "6770",
+              "7543",
+              "8180",
+              "9508",
+              "9997"
+            ],
+            "starters": [
+              "6770",
+              "12512",
+              "4866",
+              "4983",
+              "9997",
+              "5022",
+              "7543",
+              "11635",
+              "2505"
+            ],
+            "bench": [
+              "10232",
+              "11237",
+              "11608",
+              "11618",
+              "11647",
+              "12487",
+              "13274",
+              "13278",
+              "13287",
+              "3163",
+              "421",
+              "4454",
+              "5012",
+              "5906",
+              "8180",
+              "9508"
+            ],
+            "players_points": {
+              "10232": 0.0,
+              "11237": 0.0,
+              "11608": 0.0,
+              "11618": 0.0,
+              "11635": 0.0,
+              "11647": 0.0,
+              "12487": 0.0,
+              "12512": 0.0,
+              "13274": 0.0,
+              "13278": 0.0,
+              "13287": 0.0,
+              "2505": 0.0,
+              "3163": 0.0,
+              "421": 0.0,
+              "4454": 0.0,
+              "4866": 0.0,
+              "4983": 0.0,
+              "5012": 0.0,
+              "5022": 0.0,
+              "5906": 0.0,
+              "6770": 0.0,
+              "7543": 0.0,
+              "8180": 0.0,
+              "9508": 0.0,
+              "9997": 0.0
+            },
+            "starters_points": {},
+            "display": {
+              "players": [
+                "Michael Wilson",
+                "Jacob Saylors",
+                "Isaiah Williams",
+                "Jalen McMillan",
+                "Ladd McConkey",
+                "Kimani Vidal",
+                "Terrance Ferguson",
+                "Quinshon Judkins",
+                "Germie Bernard",
+                "Max Klare",
+                "Jeremiyah Love",
+                "Darren Waller",
+                "Jared Goff",
+                "Matthew Stafford",
+                "Kendrick Bourne",
+                "Saquon Barkley",
+                "DJ Moore",
+                "Mark Andrews",
+                "Dallas Goedert",
+                "Dawson Knox",
+                "Joe Burrow",
+                "Travis Etienne Jr.",
+                "Jalen Nailor",
+                "Tyjae Spears",
+                "Zay Flowers"
+              ],
+              "starters": [
+                "Joe Burrow",
+                "Quinshon Judkins",
+                "Saquon Barkley",
+                "DJ Moore",
+                "Zay Flowers",
+                "Dallas Goedert",
+                "Travis Etienne Jr.",
+                "Ladd McConkey",
+                "Darren Waller"
+              ],
+              "bench": [
+                "Michael Wilson",
+                "Jacob Saylors",
+                "Isaiah Williams",
+                "Jalen McMillan",
+                "Kimani Vidal",
+                "Terrance Ferguson",
+                "Germie Bernard",
+                "Max Klare",
+                "Jeremiyah Love",
+                "Jared Goff",
+                "Matthew Stafford",
+                "Kendrick Bourne",
+                "Mark Andrews",
+                "Dawson Knox",
+                "Jalen Nailor",
+                "Tyjae Spears"
+              ]
+            }
+          }
+        ],
+        "counts": {
+          "matchups": 6,
+          "roster_results": 12
+        }
       }
     },
     "counts": {
-      "weeks": 12,
-      "matchups": 72,
-      "roster_results": 144
+      "weeks": 13,
+      "matchups": 78,
+      "roster_results": 156
     }
   },
   "transactions": {
@@ -40882,13 +42806,314 @@
             "waiver_budget": [],
             "settings": {},
             "metadata": {}
+          },
+          {
+            "week": 12,
+            "transaction_id": "1433441295996559360",
+            "type": "waiver",
+            "status": "complete",
+            "created": 1796121546318,
+            "created_at": "2026-12-01T10:39:06.318000Z",
+            "status_updated": 1796199384199,
+            "status_updated_at": "2026-12-02T08:16:24.199000Z",
+            "creator_user_id": "471501409838166016",
+            "roster_ids": [
+              9
+            ],
+            "team_labels": [
+              "off"
+            ],
+            "consenter_ids": [
+              9
+            ],
+            "consenter_team_labels": [
+              "off"
+            ],
+            "adds": [
+              {
+                "player_id": "11557",
+                "player_name": "Joe Milton",
+                "roster_id": 9,
+                "team_label": "off"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "5849",
+                "player_name": "Kyler Murray",
+                "roster_id": 9,
+                "team_label": "off"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {
+              "seq": 0,
+              "waiver_bid": 100
+            },
+            "metadata": {
+              "notes": "Your waiver claim was processed successfully!"
+            }
+          },
+          {
+            "week": 12,
+            "transaction_id": "1433531428569628672",
+            "type": "waiver",
+            "status": "complete",
+            "created": 1796143035598,
+            "created_at": "2026-12-01T16:37:15.598000Z",
+            "status_updated": 1796199384199,
+            "status_updated_at": "2026-12-02T08:16:24.199000Z",
+            "creator_user_id": "471457570825957376",
+            "roster_ids": [
+              8
+            ],
+            "team_labels": [
+              "Back to the Future"
+            ],
+            "consenter_ids": [
+              8
+            ],
+            "consenter_team_labels": [
+              "Back to the Future"
+            ],
+            "adds": [
+              {
+                "player_id": "12524",
+                "player_name": "Shedeur Sanders",
+                "roster_id": 8,
+                "team_label": "Back to the Future"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "4017",
+                "player_name": "Deshaun Watson",
+                "roster_id": 8,
+                "team_label": "Back to the Future"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {
+              "seq": 2,
+              "waiver_bid": 42
+            },
+            "metadata": {
+              "notes": "Your waiver claim was processed successfully!"
+            }
+          },
+          {
+            "week": 12,
+            "transaction_id": "1433538105993859072",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1796144627620,
+            "created_at": "2026-12-01T17:03:47.620000Z",
+            "status_updated": 1796144627620,
+            "status_updated_at": "2026-12-01T17:03:47.620000Z",
+            "creator_user_id": "471403228244733952",
+            "roster_ids": [
+              2
+            ],
+            "team_labels": [
+              "Washington Monument"
+            ],
+            "consenter_ids": [
+              2
+            ],
+            "consenter_team_labels": [
+              "Washington Monument"
+            ],
+            "adds": [],
+            "drops": [
+              {
+                "player_id": "12048",
+                "player_name": "George Holani",
+                "roster_id": 2,
+                "team_label": "Washington Monument"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          },
+          {
+            "week": 12,
+            "transaction_id": "1433538206392938496",
+            "type": "waiver",
+            "status": "complete",
+            "created": 1796144651558,
+            "created_at": "2026-12-01T17:04:11.558000Z",
+            "status_updated": 1796199384199,
+            "status_updated_at": "2026-12-02T08:16:24.199000Z",
+            "creator_user_id": "471403228244733952",
+            "roster_ids": [
+              2
+            ],
+            "team_labels": [
+              "Washington Monument"
+            ],
+            "consenter_ids": [
+              2
+            ],
+            "consenter_team_labels": [
+              "Washington Monument"
+            ],
+            "adds": [
+              {
+                "player_id": "13322",
+                "player_name": "Sam Roush",
+                "roster_id": 2,
+                "team_label": "Washington Monument"
+              }
+            ],
+            "drops": [],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {
+              "seq": 3,
+              "waiver_bid": 35
+            },
+            "metadata": {
+              "notes": "Your waiver claim was processed successfully!"
+            }
+          },
+          {
+            "week": 12,
+            "transaction_id": "1433584041637990400",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1796155579531,
+            "created_at": "2026-12-01T20:06:19.531000Z",
+            "status_updated": 1796155579531,
+            "status_updated_at": "2026-12-01T20:06:19.531000Z",
+            "creator_user_id": "471501409838166016",
+            "roster_ids": [
+              9
+            ],
+            "team_labels": [
+              "off"
+            ],
+            "consenter_ids": [
+              9
+            ],
+            "consenter_team_labels": [
+              "off"
+            ],
+            "adds": [],
+            "drops": [
+              {
+                "player_id": "13380",
+                "player_name": "Brenen Thompson",
+                "roster_id": 9,
+                "team_label": "off"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          },
+          {
+            "week": 12,
+            "transaction_id": "1433642127249674240",
+            "type": "waiver",
+            "status": "failed",
+            "created": 1796169428221,
+            "created_at": "2026-12-01T23:57:08.221000Z",
+            "status_updated": 1796199384199,
+            "status_updated_at": "2026-12-02T08:16:24.199000Z",
+            "creator_user_id": "459751268567478272",
+            "roster_ids": [
+              7
+            ],
+            "team_labels": [
+              "Commish is a bitch"
+            ],
+            "consenter_ids": [
+              7
+            ],
+            "consenter_team_labels": [
+              "Commish is a bitch"
+            ],
+            "adds": [
+              {
+                "player_id": "11557",
+                "player_name": "Joe Milton",
+                "roster_id": 7,
+                "team_label": "Commish is a bitch"
+              }
+            ],
+            "drops": [],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {
+              "seq": 1,
+              "waiver_bid": 58
+            },
+            "metadata": {
+              "notes": "This player was claimed by another owner."
+            }
+          },
+          {
+            "week": 12,
+            "transaction_id": "1433665554626912256",
+            "type": "waiver",
+            "status": "failed",
+            "created": 1796175013742,
+            "created_at": "2026-12-02T01:30:13.742000Z",
+            "status_updated": 1796199384199,
+            "status_updated_at": "2026-12-02T08:16:24.199000Z",
+            "creator_user_id": "471724614532198400",
+            "roster_ids": [
+              11
+            ],
+            "team_labels": [
+              "MOJO"
+            ],
+            "consenter_ids": [
+              11
+            ],
+            "consenter_team_labels": [
+              "MOJO"
+            ],
+            "adds": [
+              {
+                "player_id": "13322",
+                "player_name": "Sam Roush",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "drops": [],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {
+              "seq": 4,
+              "waiver_bid": 11
+            },
+            "metadata": {
+              "notes": "This player was claimed by another owner."
+            }
           }
         ],
         "counts": {
-          "transactions": 5,
+          "transactions": 12,
+          "trades": 0,
+          "waivers": 5,
+          "free_agent_moves": 7
+        }
+      },
+      "13": {
+        "week": 13,
+        "transactions": [],
+        "counts": {
+          "transactions": 0,
           "trades": 0,
           "waivers": 0,
-          "free_agent_moves": 5
+          "free_agent_moves": 0
         }
       }
     },
@@ -49341,6 +51566,297 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433441295996559360",
+        "type": "waiver",
+        "status": "complete",
+        "created": 1796121546318,
+        "created_at": "2026-12-01T10:39:06.318000Z",
+        "status_updated": 1796199384199,
+        "status_updated_at": "2026-12-02T08:16:24.199000Z",
+        "creator_user_id": "471501409838166016",
+        "roster_ids": [
+          9
+        ],
+        "team_labels": [
+          "off"
+        ],
+        "consenter_ids": [
+          9
+        ],
+        "consenter_team_labels": [
+          "off"
+        ],
+        "adds": [
+          {
+            "player_id": "11557",
+            "player_name": "Joe Milton",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "5849",
+            "player_name": "Kyler Murray",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 0,
+          "waiver_bid": 100
+        },
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        }
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433531428569628672",
+        "type": "waiver",
+        "status": "complete",
+        "created": 1796143035598,
+        "created_at": "2026-12-01T16:37:15.598000Z",
+        "status_updated": 1796199384199,
+        "status_updated_at": "2026-12-02T08:16:24.199000Z",
+        "creator_user_id": "471457570825957376",
+        "roster_ids": [
+          8
+        ],
+        "team_labels": [
+          "Back to the Future"
+        ],
+        "consenter_ids": [
+          8
+        ],
+        "consenter_team_labels": [
+          "Back to the Future"
+        ],
+        "adds": [
+          {
+            "player_id": "12524",
+            "player_name": "Shedeur Sanders",
+            "roster_id": 8,
+            "team_label": "Back to the Future"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "4017",
+            "player_name": "Deshaun Watson",
+            "roster_id": 8,
+            "team_label": "Back to the Future"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 2,
+          "waiver_bid": 42
+        },
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        }
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433538105993859072",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796144627620,
+        "created_at": "2026-12-01T17:03:47.620000Z",
+        "status_updated": 1796144627620,
+        "status_updated_at": "2026-12-01T17:03:47.620000Z",
+        "creator_user_id": "471403228244733952",
+        "roster_ids": [
+          2
+        ],
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "consenter_ids": [
+          2
+        ],
+        "consenter_team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "12048",
+            "player_name": "George Holani",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433538206392938496",
+        "type": "waiver",
+        "status": "complete",
+        "created": 1796144651558,
+        "created_at": "2026-12-01T17:04:11.558000Z",
+        "status_updated": 1796199384199,
+        "status_updated_at": "2026-12-02T08:16:24.199000Z",
+        "creator_user_id": "471403228244733952",
+        "roster_ids": [
+          2
+        ],
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "consenter_ids": [
+          2
+        ],
+        "consenter_team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "13322",
+            "player_name": "Sam Roush",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 3,
+          "waiver_bid": 35
+        },
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        }
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433584041637990400",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796155579531,
+        "created_at": "2026-12-01T20:06:19.531000Z",
+        "status_updated": 1796155579531,
+        "status_updated_at": "2026-12-01T20:06:19.531000Z",
+        "creator_user_id": "471501409838166016",
+        "roster_ids": [
+          9
+        ],
+        "team_labels": [
+          "off"
+        ],
+        "consenter_ids": [
+          9
+        ],
+        "consenter_team_labels": [
+          "off"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "13380",
+            "player_name": "Brenen Thompson",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433642127249674240",
+        "type": "waiver",
+        "status": "failed",
+        "created": 1796169428221,
+        "created_at": "2026-12-01T23:57:08.221000Z",
+        "status_updated": 1796199384199,
+        "status_updated_at": "2026-12-02T08:16:24.199000Z",
+        "creator_user_id": "459751268567478272",
+        "roster_ids": [
+          7
+        ],
+        "team_labels": [
+          "Commish is a bitch"
+        ],
+        "consenter_ids": [
+          7
+        ],
+        "consenter_team_labels": [
+          "Commish is a bitch"
+        ],
+        "adds": [
+          {
+            "player_id": "11557",
+            "player_name": "Joe Milton",
+            "roster_id": 7,
+            "team_label": "Commish is a bitch"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 1,
+          "waiver_bid": 58
+        },
+        "metadata": {
+          "notes": "This player was claimed by another owner."
+        }
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433665554626912256",
+        "type": "waiver",
+        "status": "failed",
+        "created": 1796175013742,
+        "created_at": "2026-12-02T01:30:13.742000Z",
+        "status_updated": 1796199384199,
+        "status_updated_at": "2026-12-02T08:16:24.199000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13322",
+            "player_name": "Sam Roush",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 4,
+          "waiver_bid": 11
+        },
+        "metadata": {
+          "notes": "This player was claimed by another owner."
+        }
       }
     ],
     "trades": [
@@ -52654,6 +55170,225 @@
         },
         "metadata": {
           "notes": "Your waiver claim was processed successfully!"
+        }
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433441295996559360",
+        "type": "waiver",
+        "status": "complete",
+        "created": 1796121546318,
+        "created_at": "2026-12-01T10:39:06.318000Z",
+        "status_updated": 1796199384199,
+        "status_updated_at": "2026-12-02T08:16:24.199000Z",
+        "creator_user_id": "471501409838166016",
+        "roster_ids": [
+          9
+        ],
+        "team_labels": [
+          "off"
+        ],
+        "consenter_ids": [
+          9
+        ],
+        "consenter_team_labels": [
+          "off"
+        ],
+        "adds": [
+          {
+            "player_id": "11557",
+            "player_name": "Joe Milton",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "5849",
+            "player_name": "Kyler Murray",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 0,
+          "waiver_bid": 100
+        },
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        }
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433531428569628672",
+        "type": "waiver",
+        "status": "complete",
+        "created": 1796143035598,
+        "created_at": "2026-12-01T16:37:15.598000Z",
+        "status_updated": 1796199384199,
+        "status_updated_at": "2026-12-02T08:16:24.199000Z",
+        "creator_user_id": "471457570825957376",
+        "roster_ids": [
+          8
+        ],
+        "team_labels": [
+          "Back to the Future"
+        ],
+        "consenter_ids": [
+          8
+        ],
+        "consenter_team_labels": [
+          "Back to the Future"
+        ],
+        "adds": [
+          {
+            "player_id": "12524",
+            "player_name": "Shedeur Sanders",
+            "roster_id": 8,
+            "team_label": "Back to the Future"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "4017",
+            "player_name": "Deshaun Watson",
+            "roster_id": 8,
+            "team_label": "Back to the Future"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 2,
+          "waiver_bid": 42
+        },
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        }
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433538206392938496",
+        "type": "waiver",
+        "status": "complete",
+        "created": 1796144651558,
+        "created_at": "2026-12-01T17:04:11.558000Z",
+        "status_updated": 1796199384199,
+        "status_updated_at": "2026-12-02T08:16:24.199000Z",
+        "creator_user_id": "471403228244733952",
+        "roster_ids": [
+          2
+        ],
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "consenter_ids": [
+          2
+        ],
+        "consenter_team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "13322",
+            "player_name": "Sam Roush",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 3,
+          "waiver_bid": 35
+        },
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        }
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433642127249674240",
+        "type": "waiver",
+        "status": "failed",
+        "created": 1796169428221,
+        "created_at": "2026-12-01T23:57:08.221000Z",
+        "status_updated": 1796199384199,
+        "status_updated_at": "2026-12-02T08:16:24.199000Z",
+        "creator_user_id": "459751268567478272",
+        "roster_ids": [
+          7
+        ],
+        "team_labels": [
+          "Commish is a bitch"
+        ],
+        "consenter_ids": [
+          7
+        ],
+        "consenter_team_labels": [
+          "Commish is a bitch"
+        ],
+        "adds": [
+          {
+            "player_id": "11557",
+            "player_name": "Joe Milton",
+            "roster_id": 7,
+            "team_label": "Commish is a bitch"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 1,
+          "waiver_bid": 58
+        },
+        "metadata": {
+          "notes": "This player was claimed by another owner."
+        }
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433665554626912256",
+        "type": "waiver",
+        "status": "failed",
+        "created": 1796175013742,
+        "created_at": "2026-12-02T01:30:13.742000Z",
+        "status_updated": 1796199384199,
+        "status_updated_at": "2026-12-02T08:16:24.199000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13322",
+            "player_name": "Sam Roush",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 4,
+          "waiver_bid": 11
+        },
+        "metadata": {
+          "notes": "This player was claimed by another owner."
         }
       }
     ],
@@ -57764,23 +60499,95 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433538105993859072",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796144627620,
+        "created_at": "2026-12-01T17:03:47.620000Z",
+        "status_updated": 1796144627620,
+        "status_updated_at": "2026-12-01T17:03:47.620000Z",
+        "creator_user_id": "471403228244733952",
+        "roster_ids": [
+          2
+        ],
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "consenter_ids": [
+          2
+        ],
+        "consenter_team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "12048",
+            "player_name": "George Holani",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433584041637990400",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796155579531,
+        "created_at": "2026-12-01T20:06:19.531000Z",
+        "status_updated": 1796155579531,
+        "status_updated_at": "2026-12-01T20:06:19.531000Z",
+        "creator_user_id": "471501409838166016",
+        "roster_ids": [
+          9
+        ],
+        "team_labels": [
+          "off"
+        ],
+        "consenter_ids": [
+          9
+        ],
+        "consenter_team_labels": [
+          "off"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "13380",
+            "player_name": "Brenen Thompson",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "counts": {
-      "weeks": 12,
-      "transactions": 193,
+      "weeks": 13,
+      "transactions": 200,
       "trades": 19,
-      "waivers": 43,
-      "free_agent_moves": 130,
+      "waivers": 48,
+      "free_agent_moves": 132,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 130,
+        "free_agent": 132,
         "trade": 19,
-        "waiver": 43
+        "waiver": 48
       },
       "by_status": {
-        "complete": 178,
-        "failed": 15
+        "complete": 183,
+        "failed": 17
       }
     }
   },
@@ -61733,7 +64540,6 @@
       "braelon allen": "11576",
       "brandon aiyuk": "6803",
       "breece hall": "8155",
-      "brenen thompson": "13380",
       "brenton strange": "9480",
       "brian robinson jr.": "8154",
       "brian thomas jr.": "11631",
@@ -61790,7 +64596,6 @@
       "demond claiborne": "13347",
       "denzel boston": "13346",
       "derrick henry": "3198",
-      "deshaun watson": "4017",
       "devaughn vele": "11834",
       "devin singletary": "6130",
       "devonta smith": "7525",
@@ -61815,7 +64620,6 @@
       "fernando mendoza": "13269",
       "garrett wilson": "8146",
       "geno smith": "1373",
-      "george holani": "12048",
       "george kittle": "4217",
       "george pickens": "8137",
       "germie bernard": "13274",
@@ -61862,6 +64666,7 @@
       "jaylin noel": "12536",
       "jeremiyah love": "13287",
       "joe burrow": "6770",
+      "joe milton": "11557",
       "jonah coleman": "13345",
       "jonathan taylor": "6813",
       "jonathon brooks": "11583",
@@ -61901,7 +64706,6 @@
       "kyle monangai": "12534",
       "kyle pitts sr.": "7553",
       "kyle williams": "12547",
-      "kyler murray": "5849",
       "kyren williams": "8150",
       "ladd mcconkey": "11635",
       "lamar jackson": "4881",
@@ -61959,11 +64763,13 @@
       "ryan flournoy": "11783",
       "sam darnold": "4943",
       "sam laporta": "10859",
+      "sam roush": "13322",
       "samaje perine": "4147",
       "saquon barkley": "4866",
       "savion williams": "12482",
       "sean tucker": "9506",
       "seth mcgowan": "13424",
+      "shedeur sanders": "12524",
       "sione vaki": "11729",
       "skyler bell": "13402",
       "stefon diggs": "2449",
@@ -61999,6 +64805,7 @@
       "tyquan thornton": "8188",
       "tyreek hill": "3321",
       "tyrone tracy jr.": "11655",
+      "unknown player 0": "0",
       "wan'dale robinson": "8126",
       "will shipley": "11577",
       "woody marks": "12474",

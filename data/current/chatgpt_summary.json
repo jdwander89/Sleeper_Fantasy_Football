@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-01T00:07:59.791121Z",
-    "source_snapshot_generated_at": "2026-12-01T00:07:56.109621Z",
+    "generated_at": "2026-12-02T09:06:41.654548Z",
+    "source_snapshot_generated_at": "2026-12-02T09:06:39.046473Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -49,16 +49,16 @@
   "counts": {
     "users": 12,
     "rosters": 12,
-    "included_weeks": 12,
-    "matchups": 72,
-    "matchup_roster_results": 144,
-    "required_player_ids": 372,
-    "compact_player_lookup": 372,
+    "included_weeks": 13,
+    "matchups": 78,
+    "matchup_roster_results": 156,
+    "required_player_ids": 373,
+    "compact_player_lookup": 373,
     "missing_player_ids": 0,
-    "transactions": 193,
+    "transactions": 200,
     "trades": 19,
-    "waivers": 43,
-    "free_agent_moves": 130,
+    "waivers": 48,
+    "free_agent_moves": 132,
     "drafts": 1,
     "draft_picks": 60,
     "draft_traded_picks": 8,
@@ -75,17 +75,17 @@
       "team_label": "It’s Herbie Hancock",
       "owner_user_id": "464915162038530048",
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 7,
         "ties": 0
       },
       "points": {
-        "points_for": 1006.0,
-        "points_against": 1159.44,
-        "raw_fpts": 1006,
-        "raw_fpts_decimal": 0,
-        "raw_fpts_against": 1159,
-        "raw_fpts_against_decimal": 44
+        "points_for": 1098.6,
+        "points_against": 1249.18,
+        "raw_fpts": 1098,
+        "raw_fpts_decimal": 60,
+        "raw_fpts_against": 1249,
+        "raw_fpts_against_decimal": 18
       },
       "counts": {
         "players": 25,
@@ -112,12 +112,12 @@
           "name": "Ollie Gordon II",
           "team": "MIA",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "team": "NYJ",
+          "player_id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "team": "WAS",
           "position": "RB",
           "injury_status": null
         },
@@ -136,18 +136,18 @@
           "injury_status": null
         },
         {
-          "player_id": "12498",
-          "name": "Mason Taylor",
-          "team": "NYJ",
+          "player_id": "13421",
+          "name": "Eli Raridon",
+          "team": "NE",
           "position": "TE",
           "injury_status": null
         },
         {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
-          "team": "NYJ",
+          "player_id": "9756",
+          "name": "Jordan Addison",
+          "team": "MIN",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13296",
@@ -157,10 +157,10 @@
           "injury_status": null
         },
         {
-          "player_id": "12533",
-          "name": "Jacory Croskey-Merritt",
-          "team": "WAS",
-          "position": "RB",
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "team": "JAX",
+          "position": "WR",
           "injury_status": null
         }
       ],
@@ -187,16 +187,16 @@
       "owner_user_id": "471403228244733952",
       "record": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "points": {
-        "points_for": 1099.48,
-        "points_against": 1432.7,
-        "raw_fpts": 1099,
-        "raw_fpts_decimal": 48,
-        "raw_fpts_against": 1432,
-        "raw_fpts_against_decimal": 70
+        "points_for": 1163.5,
+        "points_against": 1561.14,
+        "raw_fpts": 1163,
+        "raw_fpts_decimal": 50,
+        "raw_fpts_against": 1561,
+        "raw_fpts_against_decimal": 14
       },
       "counts": {
         "players": 25,
@@ -206,8 +206,8 @@
       },
       "position_counts": {
         "QB": 3,
-        "RB": 6,
-        "TE": 2,
+        "RB": 5,
+        "TE": 3,
         "WR": 14
       },
       "starters": [
@@ -247,11 +247,11 @@
           "injury_status": null
         },
         {
-          "player_id": "12517",
-          "name": "Colston Loveland",
-          "team": "CHI",
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "team": "WAS",
           "position": "TE",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "12718",
@@ -261,27 +261,27 @@
           "injury_status": null
         },
         {
-          "player_id": "8210",
-          "name": "Chig Okonkwo",
-          "team": "WAS",
-          "position": "TE",
-          "injury_status": null
+          "player_id": "9487",
+          "name": "Parker Washington",
+          "team": "JAX",
+          "position": "WR",
+          "injury_status": "Questionable"
         },
         {
-          "player_id": "12496",
-          "name": "Tai Felton",
-          "team": "MIN",
+          "player_id": "8676",
+          "name": "Rashid Shaheed",
+          "team": "SEA",
           "position": "WR",
           "injury_status": null
         }
       ],
       "reserve": [
         {
-          "player_id": "12472",
-          "name": "Raheim Sanders",
-          "team": "CLE",
-          "position": "RB",
-          "injury_status": null
+          "player_id": "13417",
+          "name": "De'Zhaun Stribling",
+          "team": "SF",
+          "position": "WR",
+          "injury_status": "IR"
         },
         {
           "player_id": "6904",
@@ -297,17 +297,17 @@
       "team_label": "Laporta Potty",
       "owner_user_id": "471415197991432192",
       "record": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0
       },
       "points": {
-        "points_for": 1399.46,
-        "points_against": 1344.54,
-        "raw_fpts": 1399,
-        "raw_fpts_decimal": 46,
-        "raw_fpts_against": 1344,
-        "raw_fpts_against_decimal": 54
+        "points_for": 1586.22,
+        "points_against": 1486.06,
+        "raw_fpts": 1586,
+        "raw_fpts_decimal": 22,
+        "raw_fpts_against": 1486,
+        "raw_fpts_against_decimal": 6
       },
       "counts": {
         "players": 24,
@@ -323,9 +323,9 @@
       },
       "starters": [
         {
-          "player_id": "4046",
-          "name": "Patrick Mahomes",
-          "team": "KC",
+          "player_id": "6804",
+          "name": "Jordan Love",
+          "team": "GB",
           "position": "QB",
           "injury_status": null
         },
@@ -337,9 +337,9 @@
           "injury_status": null
         },
         {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
-          "team": "IND",
+          "player_id": "9509",
+          "name": "Bijan Robinson",
+          "team": "ATL",
           "position": "RB",
           "injury_status": null
         },
@@ -365,13 +365,6 @@
           "injury_status": null
         },
         {
-          "player_id": "10218",
-          "name": "Xavier Hutchinson",
-          "team": "HOU",
-          "position": "WR",
-          "injury_status": null
-        },
-        {
           "player_id": "2216",
           "name": "Mike Evans",
           "team": "SF",
@@ -379,10 +372,17 @@
           "injury_status": null
         },
         {
-          "player_id": "4993",
-          "name": "Mike Gesicki",
+          "player_id": "4147",
+          "name": "Samaje Perine",
           "team": "CIN",
-          "position": "TE",
+          "position": "RB",
+          "injury_status": null
+        },
+        {
+          "player_id": "8112",
+          "name": "Drake London",
+          "team": "ATL",
+          "position": "WR",
           "injury_status": null
         }
       ],
@@ -401,17 +401,17 @@
       "team_label": "Puka Troopas",
       "owner_user_id": "471415316501491712",
       "record": {
-        "wins": 5,
+        "wins": 6,
         "losses": 5,
         "ties": 1
       },
       "points": {
-        "points_for": 1377.62,
-        "points_against": 1407.8,
-        "raw_fpts": 1377,
-        "raw_fpts_decimal": 62,
-        "raw_fpts_against": 1407,
-        "raw_fpts_against_decimal": 80
+        "points_for": 1523.84,
+        "points_against": 1483.74,
+        "raw_fpts": 1523,
+        "raw_fpts_decimal": 84,
+        "raw_fpts_against": 1483,
+        "raw_fpts_against_decimal": 74
       },
       "counts": {
         "players": 25,
@@ -467,7 +467,7 @@
           "name": "Brenton Strange",
           "team": "JAX",
           "position": "TE",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8155",
@@ -513,17 +513,17 @@
       "team_label": "White Ice",
       "owner_user_id": "471424563457028096",
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "points": {
-        "points_for": 1467.06,
-        "points_against": 1244.04,
-        "raw_fpts": 1467,
-        "raw_fpts_decimal": 6,
-        "raw_fpts_against": 1244,
-        "raw_fpts_against_decimal": 4
+        "points_for": 1643.8,
+        "points_against": 1367.36,
+        "raw_fpts": 1643,
+        "raw_fpts_decimal": 80,
+        "raw_fpts_against": 1367,
+        "raw_fpts_against_decimal": 36
       },
       "counts": {
         "players": 25,
@@ -624,17 +624,17 @@
       "team_label": "andrewwelle",
       "owner_user_id": "471451909446692864",
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0
       },
       "points": {
-        "points_for": 1365.36,
-        "points_against": 1196.8,
-        "raw_fpts": 1365,
-        "raw_fpts_decimal": 36,
-        "raw_fpts_against": 1196,
-        "raw_fpts_against_decimal": 80
+        "points_for": 1493.8,
+        "points_against": 1260.82,
+        "raw_fpts": 1493,
+        "raw_fpts_decimal": 80,
+        "raw_fpts_against": 1260,
+        "raw_fpts_against_decimal": 82
       },
       "counts": {
         "players": 25,
@@ -671,9 +671,9 @@
           "injury_status": null
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
-          "team": "NYJ",
+          "player_id": "11628",
+          "name": "Marvin Harrison Jr.",
+          "team": "HOU",
           "position": "WR",
           "injury_status": null
         },
@@ -699,17 +699,17 @@
           "injury_status": null
         },
         {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
-          "team": "LV",
+          "player_id": "4199",
+          "name": "Aaron Jones Sr.",
+          "team": "MIN",
           "position": "RB",
           "injury_status": null
         },
         {
-          "player_id": "12483",
-          "name": "Jack Bech",
-          "team": "LV",
-          "position": "WR",
+          "player_id": "12534",
+          "name": "Kyle Monangai",
+          "team": "CHI",
+          "position": "RB",
           "injury_status": null
         }
       ],
@@ -736,16 +736,16 @@
       "owner_user_id": "459751268567478272",
       "record": {
         "wins": 7,
-        "losses": 3,
+        "losses": 4,
         "ties": 1
       },
       "points": {
-        "points_for": 1269.1,
-        "points_against": 1113.14,
-        "raw_fpts": 1269,
-        "raw_fpts_decimal": 10,
-        "raw_fpts_against": 1113,
-        "raw_fpts_against_decimal": 14
+        "points_for": 1392.42,
+        "points_against": 1289.88,
+        "raw_fpts": 1392,
+        "raw_fpts_decimal": 42,
+        "raw_fpts_against": 1289,
+        "raw_fpts_against_decimal": 88
       },
       "counts": {
         "players": 25,
@@ -761,11 +761,11 @@
       },
       "starters": [
         {
-          "player_id": "12545",
-          "name": "Tyler Shough",
-          "team": "NO",
+          "player_id": "4892",
+          "name": "Baker Mayfield",
+          "team": "TB",
           "position": "QB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8408",
@@ -779,14 +779,14 @@
           "name": "Kenny Gainwell",
           "team": "TB",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8167",
           "name": "Christian Watson",
           "team": "GB",
           "position": "WR",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12526",
@@ -796,9 +796,9 @@
           "injury_status": null
         },
         {
-          "player_id": "12518",
-          "name": "Tyler Warren",
-          "team": "IND",
+          "player_id": "9479",
+          "name": "Darnell Washington",
+          "team": "PIT",
           "position": "TE",
           "injury_status": null
         },
@@ -846,22 +846,22 @@
       "team_label": "Back to the Future",
       "owner_user_id": "471457570825957376",
       "record": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0
       },
       "points": {
-        "points_for": 1470.04,
-        "points_against": 1243.04,
-        "raw_fpts": 1470,
+        "points_for": 1631.04,
+        "points_against": 1379.56,
+        "raw_fpts": 1631,
         "raw_fpts_decimal": 4,
-        "raw_fpts_against": 1243,
-        "raw_fpts_against_decimal": 4
+        "raw_fpts_against": 1379,
+        "raw_fpts_against_decimal": 56
       },
       "counts": {
         "players": 25,
-        "starters": 9,
-        "bench": 14,
+        "starters": 8,
+        "bench": 15,
         "reserve": 2
       },
       "position_counts": {
@@ -871,13 +871,6 @@
         "WR": 12
       },
       "starters": [
-        {
-          "player_id": "4017",
-          "name": "Deshaun Watson",
-          "team": "CLE",
-          "position": "QB",
-          "injury_status": "Out"
-        },
         {
           "player_id": "7611",
           "name": "Rhamondre Stevenson",
@@ -890,7 +883,7 @@
           "name": "Kyren Williams",
           "team": "LAR",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6786",
@@ -932,7 +925,7 @@
           "name": "Antonio Williams",
           "team": "WAS",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         }
       ],
       "reserve": [
@@ -958,28 +951,28 @@
       "owner_user_id": "471501409838166016",
       "record": {
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0
       },
       "points": {
-        "points_for": 1002.52,
-        "points_against": 1262.3,
-        "raw_fpts": 1002,
-        "raw_fpts_decimal": 52,
-        "raw_fpts_against": 1262,
+        "points_for": 1139.04,
+        "points_against": 1423.3,
+        "raw_fpts": 1139,
+        "raw_fpts_decimal": 4,
+        "raw_fpts_against": 1423,
         "raw_fpts_against_decimal": 30
       },
       "counts": {
-        "players": 25,
+        "players": 24,
         "starters": 9,
-        "bench": 14,
+        "bench": 13,
         "reserve": 2
       },
       "position_counts": {
         "QB": 4,
         "RB": 8,
         "TE": 4,
-        "WR": 9
+        "WR": 8
       },
       "starters": [
         {
@@ -1048,10 +1041,10 @@
       ],
       "reserve": [
         {
-          "player_id": "11583",
-          "name": "Jonathon Brooks",
-          "team": "CAR",
-          "position": "RB",
+          "player_id": "8188",
+          "name": "Tyquan Thornton",
+          "team": "KC",
+          "position": "WR",
           "injury_status": "IR"
         },
         {
@@ -1069,16 +1062,16 @@
       "owner_user_id": "471717089472671744",
       "record": {
         "wins": 4,
-        "losses": 7,
+        "losses": 8,
         "ties": 0
       },
       "points": {
-        "points_for": 1287.38,
-        "points_against": 1364.78,
-        "raw_fpts": 1287,
-        "raw_fpts_decimal": 38,
-        "raw_fpts_against": 1364,
-        "raw_fpts_against_decimal": 78
+        "points_for": 1428.9,
+        "points_against": 1551.54,
+        "raw_fpts": 1428,
+        "raw_fpts_decimal": 90,
+        "raw_fpts_against": 1551,
+        "raw_fpts_against_decimal": 54
       },
       "counts": {
         "players": 24,
@@ -1180,16 +1173,16 @@
       "owner_user_id": "471724614532198400",
       "record": {
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 0
       },
       "points": {
-        "points_for": 1408.66,
-        "points_against": 1287.72,
-        "raw_fpts": 1408,
-        "raw_fpts_decimal": 66,
-        "raw_fpts_against": 1287,
-        "raw_fpts_against_decimal": 72
+        "points_for": 1498.4,
+        "points_against": 1380.32,
+        "raw_fpts": 1498,
+        "raw_fpts_decimal": 40,
+        "raw_fpts_against": 1380,
+        "raw_fpts_against_decimal": 32
       },
       "counts": {
         "players": 25,
@@ -1212,9 +1205,9 @@
           "injury_status": null
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
-          "team": "NYG",
+          "player_id": "5850",
+          "name": "Josh Jacobs",
+          "team": "GB",
           "position": "RB",
           "injury_status": "Questionable"
         },
@@ -1226,9 +1219,9 @@
           "injury_status": null
         },
         {
-          "player_id": "4177",
-          "name": "Mack Hollins",
-          "team": "NE",
+          "player_id": "6801",
+          "name": "Tee Higgins",
+          "team": "CIN",
           "position": "WR",
           "injury_status": "Questionable"
         },
@@ -1240,9 +1233,9 @@
           "injury_status": null
         },
         {
-          "player_id": "9482",
-          "name": "Michael Mayer",
-          "team": "LV",
+          "player_id": "3214",
+          "name": "Hunter Henry",
+          "team": "NE",
           "position": "TE",
           "injury_status": null
         },
@@ -1254,11 +1247,11 @@
           "injury_status": null
         },
         {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
-          "team": "CLE",
+          "player_id": "12481",
+          "name": "Cam Skattebo",
+          "team": "NYG",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5892",
@@ -1291,16 +1284,16 @@
       "owner_user_id": "471744678006353920",
       "record": {
         "wins": 6,
-        "losses": 5,
+        "losses": 6,
         "ties": 0
       },
       "points": {
-        "points_for": 1128.16,
-        "points_against": 1224.54,
-        "raw_fpts": 1128,
-        "raw_fpts_decimal": 16,
-        "raw_fpts_against": 1224,
-        "raw_fpts_against_decimal": 54
+        "points_for": 1204.1,
+        "points_against": 1370.76,
+        "raw_fpts": 1204,
+        "raw_fpts_decimal": 10,
+        "raw_fpts_against": 1370,
+        "raw_fpts_against_decimal": 76
       },
       "counts": {
         "players": 25,
@@ -1355,7 +1348,7 @@
           "name": "Dallas Goedert",
           "team": "PHI",
           "position": "TE",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7543",
@@ -1410,7 +1403,8 @@
       9,
       10,
       11,
-      12
+      12,
+      13
     ],
     "by_week": {
       "1": {
@@ -2991,20 +2985,20 @@
               {
                 "roster_id": 4,
                 "team_label": "Puka Troopas",
-                "points": 102.22,
+                "points": 146.22,
                 "custom_points": null
               },
               {
                 "roster_id": 12,
                 "team_label": "gullickson",
-                "points": 73.54,
+                "points": 75.94,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 4,
               "team_label": "Puka Troopas",
-              "points": 102.22
+              "points": 146.22
             }
           },
           {
@@ -3013,7 +3007,7 @@
               {
                 "roster_id": 3,
                 "team_label": "Laporta Potty",
-                "points": 158.06,
+                "points": 186.76,
                 "custom_points": null
               },
               {
@@ -3026,7 +3020,7 @@
             "winner": {
               "roster_id": 3,
               "team_label": "Laporta Potty",
-              "points": 158.06
+              "points": 186.76
             }
           },
           {
@@ -3057,7 +3051,7 @@
               {
                 "roster_id": 8,
                 "team_label": "Back to the Future",
-                "points": 140.6,
+                "points": 161.0,
                 "custom_points": null
               },
               {
@@ -3070,7 +3064,7 @@
             "winner": {
               "roster_id": 8,
               "team_label": "Back to the Future",
-              "points": 140.6
+              "points": 161.0
             }
           },
           {
@@ -3085,7 +3079,7 @@
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 104.32,
+                "points": 123.32,
                 "custom_points": null
               }
             ],
@@ -3100,38 +3094,155 @@
           "matchups": 6,
           "roster_results": 12
         }
+      },
+      "13": {
+        "week": 13,
+        "matchups": [
+          {
+            "matchup_id": "1",
+            "teams": [
+              {
+                "roster_id": 1,
+                "team_label": "It’s Herbie Hancock",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 12,
+                "team_label": "gullickson",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": "2",
+            "teams": [
+              {
+                "roster_id": 4,
+                "team_label": "Puka Troopas",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 11,
+                "team_label": "MOJO",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": "3",
+            "teams": [
+              {
+                "roster_id": 2,
+                "team_label": "Washington Monument",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 3,
+                "team_label": "Laporta Potty",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": "4",
+            "teams": [
+              {
+                "roster_id": 6,
+                "team_label": "andrewwelle",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 10,
+                "team_label": "Goin in Ra",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": "5",
+            "teams": [
+              {
+                "roster_id": 7,
+                "team_label": "Commish is a bitch",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 9,
+                "team_label": "off",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": "6",
+            "teams": [
+              {
+                "roster_id": 5,
+                "team_label": "White Ice",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 8,
+                "team_label": "Back to the Future",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          }
+        ],
+        "counts": {
+          "matchups": 6,
+          "roster_results": 12
+        }
       }
     },
     "counts": {
-      "weeks": 12,
-      "matchups": 72,
-      "roster_results": 144
+      "weeks": 13,
+      "matchups": 78,
+      "roster_results": 156
     }
   },
   "transactions": {
     "counts": {
-      "weeks": 12,
-      "transactions": 193,
+      "weeks": 13,
+      "transactions": 200,
       "trades": 19,
-      "waivers": 43,
-      "free_agent_moves": 130,
+      "waivers": 48,
+      "free_agent_moves": 132,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 130,
+        "free_agent": 132,
         "trade": 19,
-        "waiver": 43
+        "waiver": 48
       },
       "by_status": {
-        "complete": 178,
-        "failed": 15
+        "complete": 183,
+        "failed": 17
       }
     },
     "activity_by_roster_id": {
       "9": {
-        "transactions": 13,
+        "transactions": 15,
         "trades": 1,
-        "waivers": 1,
-        "free_agent_moves": 11
+        "waivers": 2,
+        "free_agent_moves": 12
       },
       "12": {
         "transactions": 9,
@@ -3140,9 +3251,9 @@
         "free_agent_moves": 7
       },
       "7": {
-        "transactions": 13,
+        "transactions": 14,
         "trades": 2,
-        "waivers": 2,
+        "waivers": 3,
         "free_agent_moves": 9
       },
       "1": {
@@ -3152,16 +3263,16 @@
         "free_agent_moves": 16
       },
       "11": {
-        "transactions": 35,
+        "transactions": 36,
         "trades": 6,
-        "waivers": 4,
+        "waivers": 5,
         "free_agent_moves": 25
       },
       "2": {
-        "transactions": 43,
+        "transactions": 45,
         "trades": 13,
-        "waivers": 9,
-        "free_agent_moves": 20
+        "waivers": 10,
+        "free_agent_moves": 21
       },
       "10": {
         "transactions": 7,
@@ -3188,9 +3299,9 @@
         "free_agent_moves": 3
       },
       "8": {
-        "transactions": 5,
+        "transactions": 6,
         "trades": 1,
-        "waivers": 1,
+        "waivers": 2,
         "free_agent_moves": 3
       },
       "5": {
@@ -3201,6 +3312,160 @@
       }
     },
     "recent_transactions": [
+      {
+        "week": 12,
+        "transaction_id": "1433665554626912256",
+        "type": "waiver",
+        "status": "failed",
+        "created_at": "2026-12-02T01:30:13.742000Z",
+        "team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13322",
+            "player_name": "Sam Roush",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [],
+        "draft_picks": []
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433642127249674240",
+        "type": "waiver",
+        "status": "failed",
+        "created_at": "2026-12-01T23:57:08.221000Z",
+        "team_labels": [
+          "Commish is a bitch"
+        ],
+        "adds": [
+          {
+            "player_id": "11557",
+            "player_name": "Joe Milton",
+            "roster_id": 7,
+            "team_label": "Commish is a bitch"
+          }
+        ],
+        "drops": [],
+        "draft_picks": []
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433584041637990400",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-01T20:06:19.531000Z",
+        "team_labels": [
+          "off"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "13380",
+            "player_name": "Brenen Thompson",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "draft_picks": []
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433538206392938496",
+        "type": "waiver",
+        "status": "complete",
+        "created_at": "2026-12-01T17:04:11.558000Z",
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "13322",
+            "player_name": "Sam Roush",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [],
+        "draft_picks": []
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433538105993859072",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-01T17:03:47.620000Z",
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "12048",
+            "player_name": "George Holani",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "draft_picks": []
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433531428569628672",
+        "type": "waiver",
+        "status": "complete",
+        "created_at": "2026-12-01T16:37:15.598000Z",
+        "team_labels": [
+          "Back to the Future"
+        ],
+        "adds": [
+          {
+            "player_id": "12524",
+            "player_name": "Shedeur Sanders",
+            "roster_id": 8,
+            "team_label": "Back to the Future"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "4017",
+            "player_name": "Deshaun Watson",
+            "roster_id": 8,
+            "team_label": "Back to the Future"
+          }
+        ],
+        "draft_picks": []
+      },
+      {
+        "week": 12,
+        "transaction_id": "1433441295996559360",
+        "type": "waiver",
+        "status": "complete",
+        "created_at": "2026-12-01T10:39:06.318000Z",
+        "team_labels": [
+          "off"
+        ],
+        "adds": [
+          {
+            "player_id": "11557",
+            "player_name": "Joe Milton",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "5849",
+            "player_name": "Kyler Murray",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "draft_picks": []
+      },
       {
         "week": 12,
         "transaction_id": "1432550345925492736",
@@ -3668,174 +3933,6 @@
             "player_name": "Jarquez Hunter",
             "roster_id": 8,
             "team_label": "Back to the Future"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 10,
-        "transaction_id": "1428640864111951872",
-        "type": "waiver",
-        "status": "failed",
-        "created_at": "2026-11-18T04:43:54.170000Z",
-        "team_labels": [
-          "White Ice"
-        ],
-        "adds": [
-          {
-            "player_id": "10218",
-            "player_name": "Xavier Hutchinson",
-            "roster_id": 5,
-            "team_label": "White Ice"
-          }
-        ],
-        "drops": [],
-        "draft_picks": []
-      },
-      {
-        "week": 10,
-        "transaction_id": "1428618666886316032",
-        "type": "waiver",
-        "status": "failed",
-        "created_at": "2026-11-18T03:15:41.938000Z",
-        "team_labels": [
-          "andrewwelle"
-        ],
-        "adds": [
-          {
-            "player_id": "13075",
-            "player_name": "Myles Price",
-            "roster_id": 6,
-            "team_label": "andrewwelle"
-          }
-        ],
-        "drops": [],
-        "draft_picks": []
-      },
-      {
-        "week": 10,
-        "transaction_id": "1428618311880417281",
-        "type": "waiver",
-        "status": "complete",
-        "created_at": "2026-11-18T03:14:17.299000Z",
-        "team_labels": [
-          "andrewwelle"
-        ],
-        "adds": [
-          {
-            "player_id": "13075",
-            "player_name": "Myles Price",
-            "roster_id": 6,
-            "team_label": "andrewwelle"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "13420",
-            "player_name": "Bryce Lance",
-            "roster_id": 6,
-            "team_label": "andrewwelle"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 10,
-        "transaction_id": "1428618089766866944",
-        "type": "waiver",
-        "status": "failed",
-        "created_at": "2026-11-18T03:13:24.343000Z",
-        "team_labels": [
-          "andrewwelle"
-        ],
-        "adds": [
-          {
-            "player_id": "10218",
-            "player_name": "Xavier Hutchinson",
-            "roster_id": 6,
-            "team_label": "andrewwelle"
-          }
-        ],
-        "drops": [],
-        "draft_picks": []
-      },
-      {
-        "week": 10,
-        "transaction_id": "1428405896223916032",
-        "type": "waiver",
-        "status": "complete",
-        "created_at": "2026-11-17T13:10:13.459000Z",
-        "team_labels": [
-          "Laporta Potty"
-        ],
-        "adds": [
-          {
-            "player_id": "10218",
-            "player_name": "Xavier Hutchinson",
-            "roster_id": 3,
-            "team_label": "Laporta Potty"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "8161",
-            "player_name": "Malik Willis",
-            "roster_id": 3,
-            "team_label": "Laporta Potty"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 10,
-        "transaction_id": "1427480659902861312",
-        "type": "free_agent",
-        "status": "complete",
-        "created_at": "2026-11-14T23:53:39.930000Z",
-        "team_labels": [
-          "MOJO"
-        ],
-        "adds": [
-          {
-            "player_id": "12540",
-            "player_name": "Chimere Dike",
-            "roster_id": 11,
-            "team_label": "MOJO"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "3286",
-            "player_name": "Demarcus Robinson",
-            "roster_id": 11,
-            "team_label": "MOJO"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 10,
-        "transaction_id": "1426610720308473856",
-        "type": "free_agent",
-        "status": "complete",
-        "created_at": "2026-11-12T14:16:50.168000Z",
-        "team_labels": [
-          "MOJO"
-        ],
-        "adds": [
-          {
-            "player_id": "7562",
-            "player_name": "Tutu Atwell",
-            "roster_id": 11,
-            "team_label": "MOJO"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "8116",
-            "player_name": "Pierre Strong Jr.",
-            "roster_id": 11,
-            "team_label": "MOJO"
           }
         ],
         "draft_picks": []
