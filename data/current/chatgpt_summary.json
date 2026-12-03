@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T09:06:41.654548Z",
-    "source_snapshot_generated_at": "2026-12-02T09:06:39.046473Z",
+    "generated_at": "2026-12-03T13:33:11.464086Z",
+    "source_snapshot_generated_at": "2026-12-03T13:33:09.678792Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -112,7 +112,7 @@
           "name": "Ollie Gordon II",
           "team": "MIA",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12533",
@@ -126,7 +126,7 @@
           "name": "Matthew Golden",
           "team": "GB",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13281",
@@ -261,11 +261,11 @@
           "injury_status": null
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "team": "JAX",
-          "position": "WR",
-          "injury_status": "Questionable"
+          "player_id": "13322",
+          "name": "Sam Roush",
+          "team": "CHI",
+          "position": "TE",
+          "injury_status": null
         },
         {
           "player_id": "8676",
@@ -369,7 +369,7 @@
           "name": "Mike Evans",
           "team": "SF",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4147",
@@ -453,7 +453,7 @@
           "name": "Carnell Tate",
           "team": "TEN",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12519",
@@ -539,9 +539,9 @@
       },
       "starters": [
         {
-          "player_id": "3294",
-          "name": "Dak Prescott",
-          "team": "DAL",
+          "player_id": "11560",
+          "name": "Caleb Williams",
+          "team": "CHI",
           "position": "QB",
           "injury_status": null
         },
@@ -553,9 +553,9 @@
           "injury_status": null
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
-          "team": "CIN",
+          "player_id": "11586",
+          "name": "Blake Corum",
+          "team": "LAR",
           "position": "RB",
           "injury_status": null
         },
@@ -588,9 +588,9 @@
           "injury_status": null
         },
         {
-          "player_id": "11586",
-          "name": "Blake Corum",
-          "team": "LAR",
+          "player_id": "9224",
+          "name": "Chase Brown",
+          "team": "CIN",
           "position": "RB",
           "injury_status": null
         },
@@ -675,7 +675,7 @@
           "name": "Marvin Harrison Jr.",
           "team": "HOU",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5872",
@@ -696,7 +696,7 @@
           "name": "Harold Fannin Jr.",
           "team": "CLE",
           "position": "TE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4199",
@@ -779,7 +779,7 @@
           "name": "Kenny Gainwell",
           "team": "TB",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": "IR"
         },
         {
           "player_id": "8167",
@@ -807,14 +807,14 @@
           "name": "KC Concepcion Jr.",
           "team": "CLE",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11632",
           "name": "Malik Nabers",
           "team": "NYG",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9488",
@@ -860,8 +860,8 @@
       },
       "counts": {
         "players": 25,
-        "starters": 8,
-        "bench": 15,
+        "starters": 9,
+        "bench": 14,
         "reserve": 2
       },
       "position_counts": {
@@ -872,9 +872,16 @@
       },
       "starters": [
         {
-          "player_id": "7611",
-          "name": "Rhamondre Stevenson",
-          "team": "NE",
+          "player_id": "12524",
+          "name": "Shedeur Sanders",
+          "team": "CLE",
+          "position": "QB",
+          "injury_status": null
+        },
+        {
+          "player_id": "8151",
+          "name": "Kenneth Walker III",
+          "team": "KC",
           "position": "RB",
           "injury_status": null
         },
@@ -883,7 +890,7 @@
           "name": "Kyren Williams",
           "team": "LAR",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6786",
@@ -921,11 +928,11 @@
           "injury_status": null
         },
         {
-          "player_id": "13301",
-          "name": "Antonio Williams",
-          "team": "WAS",
-          "position": "WR",
-          "injury_status": "Doubtful"
+          "player_id": "7611",
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
+          "position": "RB",
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -976,9 +983,9 @@
       },
       "starters": [
         {
-          "player_id": "11565",
-          "name": "J.J. McCarthy",
-          "team": "NYG",
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "team": "PHI",
           "position": "QB",
           "injury_status": null
         },
@@ -1036,7 +1043,7 @@
           "name": "Greg Dulcich",
           "team": "MIA",
           "position": "TE",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "reserve": [
@@ -1119,7 +1126,7 @@
           "name": "Jakobi Meyers",
           "team": "JAX",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9484",
@@ -1247,10 +1254,10 @@
           "injury_status": null
         },
         {
-          "player_id": "12481",
-          "name": "Cam Skattebo",
-          "team": "NYG",
-          "position": "RB",
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "team": "TEN",
+          "position": "WR",
           "injury_status": "Questionable"
         },
         {
@@ -1258,7 +1265,7 @@
           "name": "David Montgomery",
           "team": "HOU",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "reserve": [
@@ -1348,7 +1355,7 @@
           "name": "Dallas Goedert",
           "team": "PHI",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": "Doubtful"
         },
         {
           "player_id": "7543",
@@ -1369,7 +1376,7 @@
           "name": "Darren Waller",
           "team": "CAR",
           "position": "TE",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "reserve": [
