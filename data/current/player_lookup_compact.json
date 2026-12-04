@@ -101,23 +101,6 @@
     "depth_chart_position": null,
     "search_rank": 75
   },
-  "10235": {
-    "player_id": "10235",
-    "name": "Roschon Johnson",
-    "first_name": "Roschon",
-    "last_name": "Johnson",
-    "team": "CHI",
-    "position": "RB",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 3,
-    "age": 25,
-    "depth_chart_position": "RB",
-    "search_rank": 681
-  },
   "10236": {
     "player_id": "10236",
     "name": "Dalton Kincaid",
@@ -214,7 +197,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 2,
     "age": 26,
     "depth_chart_position": "QB",
@@ -741,7 +724,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -837,7 +820,7 @@
     "name": "Jaydon Blue",
     "first_name": "Jaydon",
     "last_name": "Blue",
-    "team": null,
+    "team": "PHI",
     "position": "RB",
     "fantasy_positions": [
       "RB"
@@ -1098,7 +1081,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "RB",
@@ -1564,23 +1547,6 @@
     "depth_chart_position": null,
     "search_rank": 190
   },
-  "12540": {
-    "player_id": "12540",
-    "name": "Chimere Dike",
-    "first_name": "Chimere",
-    "last_name": "Dike",
-    "team": "TEN",
-    "position": "WR",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "status": "Active",
-    "injury_status": "Questionable",
-    "years_exp": 1,
-    "age": 24,
-    "depth_chart_position": "SWR",
-    "search_rank": 175
-  },
   "12542": {
     "player_id": "12542",
     "name": "Efton Chism III",
@@ -1608,7 +1574,7 @@
     "fantasy_positions": [
       "QB"
     ],
-    "status": "Inactive",
+    "status": "Active",
     "injury_status": "Out",
     "years_exp": 1,
     "age": 27,
@@ -1762,7 +1728,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "QB",
@@ -1796,7 +1762,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "QB",
@@ -1887,6 +1853,23 @@
     "depth_chart_position": "RWR",
     "search_rank": 62
   },
+  "13282": {
+    "player_id": "13282",
+    "name": "Jack Endries",
+    "first_name": "Jack",
+    "last_name": "Endries",
+    "team": "CIN",
+    "position": "TE",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 0,
+    "age": 22,
+    "depth_chart_position": "TE",
+    "search_rank": 508
+  },
   "13285": {
     "player_id": "13285",
     "name": "Malachi Fields",
@@ -1915,7 +1898,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "RB",
@@ -2153,7 +2136,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "SWR",
@@ -2595,7 +2578,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 11,
     "age": 34,
     "depth_chart_position": "TE",
@@ -2816,7 +2799,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 9,
     "age": 33,
     "depth_chart_position": "SWR",
@@ -2935,7 +2918,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 17,
     "age": 38,
     "depth_chart_position": "QB",
@@ -3224,7 +3207,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 7,
     "age": 28,
     "depth_chart_position": "LWR",
@@ -3496,11 +3479,28 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 6,
     "age": 29,
     "depth_chart_position": "QB",
     "search_rank": 15
+  },
+  "6783": {
+    "player_id": "6783",
+    "name": "Jerry Jeudy",
+    "first_name": "Jerry",
+    "last_name": "Jeudy",
+    "team": "CLE",
+    "position": "WR",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "status": "Active",
+    "injury_status": "Questionable",
+    "years_exp": 6,
+    "age": 27,
+    "depth_chart_position": "RWR",
+    "search_rank": 160
   },
   "6786": {
     "player_id": "6786",
@@ -3626,7 +3626,7 @@
     "name": "J.K. Dobbins",
     "first_name": "J.K.",
     "last_name": "Dobbins",
-    "team": "DEN",
+    "team": null,
     "position": "RB",
     "fantasy_positions": [
       "RB"
@@ -3666,7 +3666,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 6,
     "age": 29,
     "depth_chart_position": "RWR",
@@ -3955,7 +3955,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 5,
     "age": 28,
     "depth_chart_position": "TE",
@@ -3977,6 +3977,23 @@
     "age": 28,
     "depth_chart_position": "RB",
     "search_rank": 58
+  },
+  "7812": {
+    "player_id": "7812",
+    "name": "Simi Fehoko",
+    "first_name": "Simi",
+    "last_name": "Fehoko",
+    "team": "ARI",
+    "position": "WR",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 5,
+    "age": 29,
+    "depth_chart_position": "SWR",
+    "search_rank": 427
   },
   "8110": {
     "player_id": "8110",
@@ -4040,7 +4057,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "RWR",
@@ -4074,7 +4091,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "years_exp": 4,
     "age": 25,
     "depth_chart_position": "RB",
@@ -4244,7 +4261,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "RB",
@@ -4419,23 +4436,6 @@
     "age": 26,
     "depth_chart_position": "TE",
     "search_rank": 230
-  },
-  "8180": {
-    "player_id": "8180",
-    "name": "Jalen Nailor",
-    "first_name": "Jalen",
-    "last_name": "Nailor",
-    "team": "LV",
-    "position": "WR",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 4,
-    "age": 27,
-    "depth_chart_position": "LWR",
-    "search_rank": 171
   },
   "8183": {
     "player_id": "8183",
@@ -4941,7 +4941,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "RB",
@@ -5065,6 +5065,23 @@
     "age": 27,
     "depth_chart_position": "SWR",
     "search_rank": 503
+  },
+  "10235": {
+    "player_id": "10235",
+    "name": "Roschon Johnson",
+    "first_name": "Roschon",
+    "last_name": "Johnson",
+    "team": "CHI",
+    "position": "RB",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 3,
+    "age": 25,
+    "depth_chart_position": "RB",
+    "search_rank": 681
   },
   "10444": {
     "player_id": "10444",
@@ -5406,6 +5423,23 @@
     "depth_chart_position": "KR",
     "search_rank": 686
   },
+  "12540": {
+    "player_id": "12540",
+    "name": "Chimere Dike",
+    "first_name": "Chimere",
+    "last_name": "Dike",
+    "team": "TEN",
+    "position": "WR",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "status": "Active",
+    "injury_status": "Out",
+    "years_exp": 1,
+    "age": 24,
+    "depth_chart_position": "SWR",
+    "search_rank": 175
+  },
   "12543": {
     "player_id": "12543",
     "name": "Tahj Brooks",
@@ -5456,23 +5490,6 @@
     "age": 23,
     "depth_chart_position": "LWR",
     "search_rank": 201
-  },
-  "13282": {
-    "player_id": "13282",
-    "name": "Jack Endries",
-    "first_name": "Jack",
-    "last_name": "Endries",
-    "team": "CIN",
-    "position": "TE",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 0,
-    "age": 22,
-    "depth_chart_position": "TE",
-    "search_rank": 508
   },
   "13303": {
     "player_id": "13303",
@@ -5553,7 +5570,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "RWR",
@@ -5570,7 +5587,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "QB",
@@ -5984,27 +6001,10 @@
     "depth_chart_position": "SWR",
     "search_rank": 698
   },
-  "6783": {
-    "player_id": "6783",
-    "name": "Jerry Jeudy",
-    "first_name": "Jerry",
-    "last_name": "Jeudy",
-    "team": "CLE",
-    "position": "WR",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "status": "Active",
-    "injury_status": "Questionable",
-    "years_exp": 6,
-    "age": 27,
-    "depth_chart_position": "RWR",
-    "search_rank": 160
-  },
   "6828": {
     "player_id": "6828",
-    "name": "AJ Dillon",
-    "first_name": "AJ",
+    "name": "A.J. Dillon",
+    "first_name": "A.J.",
     "last_name": "Dillon",
     "team": "PHI",
     "position": "RB",
@@ -6255,6 +6255,23 @@
     "age": 27,
     "depth_chart_position": "QB",
     "search_rank": 122
+  },
+  "8180": {
+    "player_id": "8180",
+    "name": "Jalen Nailor",
+    "first_name": "Jalen",
+    "last_name": "Nailor",
+    "team": "LV",
+    "position": "WR",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 4,
+    "age": 27,
+    "depth_chart_position": "LWR",
+    "search_rank": 171
   },
   "8207": {
     "player_id": "8207",

@@ -4194,7 +4194,7 @@
               "David Montgomery",
               "Jerry Jeudy",
               "CeeDee Lamb",
-              "AJ Dillon",
+              "A.J. Dillon",
               "Jalen Hurts",
               "Javonte Williams",
               "Chig Okonkwo",
@@ -4228,7 +4228,7 @@
               "Josh Jacobs",
               "A.J. Brown",
               "Jerry Jeudy",
-              "AJ Dillon",
+              "A.J. Dillon",
               "Chig Okonkwo",
               "Jordan Mason",
               "Malik Davis",
@@ -6098,7 +6098,7 @@
               "Josh Jacobs",
               "David Montgomery",
               "Jerry Jeudy",
-              "AJ Dillon",
+              "A.J. Dillon",
               "Jalen Hurts",
               "Javonte Williams",
               "Chig Okonkwo",
@@ -6131,7 +6131,7 @@
               "Mike Gesicki",
               "Josh Jacobs",
               "Jerry Jeudy",
-              "AJ Dillon",
+              "A.J. Dillon",
               "Chig Okonkwo",
               "Jordan Mason",
               "Rashid Shaheed",
@@ -23197,7 +23197,7 @@
             {
               "roster_id": 2,
               "team_label": "Washington Monument",
-              "points": 0.0,
+              "points": 6.3,
               "custom_points": null
             },
             {
@@ -23207,7 +23207,11 @@
               "custom_points": null
             }
           ],
-          "winner": null
+          "winner": {
+            "roster_id": 2,
+            "team_label": "Washington Monument",
+            "points": 6.3
+          }
         },
         {
           "week": 13,
@@ -23222,11 +23226,15 @@
             {
               "roster_id": 10,
               "team_label": "Goin in Ra",
-              "points": 0.0,
+              "points": 6.0,
               "custom_points": null
             }
           ],
-          "winner": null
+          "winner": {
+            "roster_id": 10,
+            "team_label": "Goin in Ra",
+            "points": 6.0
+          }
         },
         {
           "week": 13,
@@ -23241,11 +23249,15 @@
             {
               "roster_id": 9,
               "team_label": "off",
-              "points": 0.0,
+              "points": 9.2,
               "custom_points": null
             }
           ],
-          "winner": null
+          "winner": {
+            "roster_id": 9,
+            "team_label": "off",
+            "points": 9.2
+          }
         },
         {
           "week": 13,
@@ -23254,17 +23266,21 @@
             {
               "roster_id": 5,
               "team_label": "White Ice",
-              "points": 0.0,
+              "points": 19.4,
               "custom_points": null
             },
             {
               "roster_id": 8,
               "team_label": "Back to the Future",
-              "points": 0.0,
+              "points": 21.5,
               "custom_points": null
             }
           ],
-          "winner": null
+          "winner": {
+            "roster_id": 8,
+            "team_label": "Back to the Future",
+            "points": 21.5
+          }
         }
       ],
       "roster_results": [
@@ -23334,7 +23350,7 @@
           "players_points": {
             "11566": 0.0,
             "11576": 0.0,
-            "11624": 0.0,
+            "11624": 8.5,
             "11625": 0.0,
             "11643": 0.0,
             "12495": 0.0,
@@ -23423,10 +23439,9 @@
           "matchup_id": 3,
           "roster_id": 2,
           "team_label": "Washington Monument",
-          "points": 0.0,
+          "points": 6.3,
           "custom_points": null,
           "players": [
-            "10235",
             "12472",
             "12491",
             "12492",
@@ -23436,6 +23451,7 @@
             "12517",
             "12718",
             "13276",
+            "13282",
             "13289",
             "13294",
             "13297",
@@ -23464,12 +23480,12 @@
             "8676"
           ],
           "bench": [
-            "10235",
             "12472",
             "12496",
             "12509",
             "12517",
             "13276",
+            "13282",
             "13289",
             "13297",
             "13338",
@@ -23482,7 +23498,6 @@
             "9754"
           ],
           "players_points": {
-            "10235": 0.0,
             "12472": 0.0,
             "12491": 0.0,
             "12492": 0.0,
@@ -23490,14 +23505,15 @@
             "12504": 0.0,
             "12509": 0.0,
             "12517": 0.0,
-            "12718": 0.0,
+            "12718": 6.3,
             "13276": 0.0,
+            "13282": 0.0,
             "13289": 0.0,
             "13294": 0.0,
             "13297": 0.0,
             "13322": 0.0,
             "13338": 0.0,
-            "13413": 0.0,
+            "13413": 3.5,
             "13417": 0.0,
             "13424": 0.0,
             "6904": 0.0,
@@ -23511,7 +23527,6 @@
           "starters_points": {},
           "display": {
             "players": [
-              "Roschon Johnson",
               "Raheim Sanders",
               "Corey Kiner",
               "Pat Bryant",
@@ -23521,6 +23536,7 @@
               "Colston Loveland",
               "Konata Mumpfield",
               "Omar Cooper Jr.",
+              "Jack Endries",
               "Drew Allar",
               "Makai Lemon",
               "Reggie Virgil",
@@ -23549,12 +23565,12 @@
               "Rashid Shaheed"
             ],
             "bench": [
-              "Roschon Johnson",
               "Raheim Sanders",
               "Tai Felton",
               "Tre' Harris",
               "Colston Loveland",
               "Omar Cooper Jr.",
+              "Jack Endries",
               "Drew Allar",
               "Reggie Virgil",
               "Kevin Coleman Jr.",
@@ -23638,7 +23654,7 @@
             "13269": 0.0,
             "2216": 0.0,
             "2449": 0.0,
-            "4046": 0.0,
+            "4046": 13.2,
             "4147": 0.0,
             "4993": 0.0,
             "5995": 0.0,
@@ -23868,7 +23884,7 @@
           "matchup_id": 6,
           "roster_id": 5,
           "team_label": "White Ice",
-          "points": 0.0,
+          "points": 19.4,
           "custom_points": null,
           "players": [
             "10213",
@@ -23931,14 +23947,14 @@
             "10236": 0.0,
             "11560": 0.0,
             "11577": 0.0,
-            "11586": 0.0,
+            "11586": 13.0,
             "11620": 0.0,
             "12467": 0.0,
             "12497": 0.0,
             "12499": 0.0,
             "13288": 0.0,
             "13317": 0.0,
-            "1466": 0.0,
+            "1466": 6.4,
             "3294": 0.0,
             "5001": 0.0,
             "7002": 0.0,
@@ -24200,7 +24216,7 @@
           "starters": [
             "4892",
             "8408",
-            "7567",
+            "12474",
             "8167",
             "12526",
             "9479",
@@ -24212,7 +24228,6 @@
             "10222",
             "11559",
             "11637",
-            "12474",
             "12518",
             "12535",
             "12545",
@@ -24224,6 +24239,7 @@
             "13414",
             "13533",
             "4663",
+            "7567",
             "8205"
           ],
           "players_points": {
@@ -24285,7 +24301,7 @@
             "starters": [
               "Baker Mayfield",
               "Jordan Mason",
-              "Kenny Gainwell",
+              "Woody Marks",
               "Christian Watson",
               "Tetairoa McMillan",
               "Darnell Washington",
@@ -24297,7 +24313,6 @@
               "Jayden Reed",
               "Michael Penix Jr.",
               "Keon Coleman",
-              "Woody Marks",
               "Tyler Warren",
               "Isaac TeSlaa",
               "Tyler Shough",
@@ -24309,6 +24324,7 @@
               "Kaelon Black",
               "Barion Brown",
               "Austin Ekeler",
+              "Kenny Gainwell",
               "Isiah Pacheco"
             ]
           }
@@ -24318,7 +24334,7 @@
           "matchup_id": 6,
           "roster_id": 8,
           "team_label": "Back to the Future",
-          "points": 0.0,
+          "points": 21.5,
           "custom_points": null,
           "players": [
             "11435",
@@ -24398,9 +24414,9 @@
             "8130": 0.0,
             "8131": 0.0,
             "8142": 0.0,
-            "8150": 0.0,
-            "8151": 0.0,
-            "9500": 0.0,
+            "8150": 2.5,
+            "8151": 19.0,
+            "9500": 16.6,
             "9753": 0.0
           },
           "starters_points": {},
@@ -24468,7 +24484,7 @@
           "matchup_id": 5,
           "roster_id": 9,
           "team_label": "off",
-          "points": 0.0,
+          "points": 9.2,
           "custom_points": null,
           "players": [
             "10219",
@@ -24526,7 +24542,7 @@
           ],
           "players_points": {
             "10219": 0.0,
-            "10229": 0.0,
+            "10229": 9.2,
             "11557": 0.0,
             "11565": 0.0,
             "11583": 0.0,
@@ -24613,7 +24629,7 @@
           "matchup_id": 4,
           "roster_id": 10,
           "team_label": "Goin in Ra",
-          "points": 0.0,
+          "points": 6.0,
           "custom_points": null,
           "players": [
             "11626",
@@ -24648,21 +24664,21 @@
             "7547",
             "5947",
             "9484",
-            "3198",
-            "13286",
+            "12490",
+            "5846",
             "5844"
           ],
           "bench": [
             "11626",
             "11729",
             "11783",
-            "12490",
             "12536",
+            "13286",
+            "3198",
             "3271",
             "4881",
             "4943",
             "4950",
-            "5846",
             "5848",
             "5927",
             "7600",
@@ -24677,9 +24693,9 @@
             "12522": 0.0,
             "12536": 0.0,
             "13286": 0.0,
-            "13337": 0.0,
+            "13337": 6.0,
             "3198": 0.0,
-            "3271": 0.0,
+            "3271": 5.3,
             "4881": 0.0,
             "4943": 0.0,
             "4950": 0.0,
@@ -24730,21 +24746,21 @@
               "Amon-Ra St. Brown",
               "Jakobi Meyers",
               "Tucker Kraft",
-              "Derrick Henry",
-              "Jadarian Price",
+              "Bhayshul Tuten",
+              "DK Metcalf",
               "T.J. Hockenson"
             ],
             "bench": [
               "Xavier Legette",
               "Sione Vaki",
               "Ryan Flournoy",
-              "Bhayshul Tuten",
               "Jaylin Noel",
+              "Jadarian Price",
+              "Derrick Henry",
               "Tyler Higbee",
               "Lamar Jackson",
               "Sam Darnold",
               "Christian Kirk",
-              "DK Metcalf",
               "Marquise Brown",
               "Terry McLaurin",
               "Pat Freiermuth",
@@ -24767,7 +24783,6 @@
             "12469",
             "12481",
             "12482",
-            "12540",
             "13320",
             "2133",
             "3214",
@@ -24779,6 +24794,7 @@
             "5859",
             "5892",
             "6039",
+            "6783",
             "6801",
             "7021",
             "7526",
@@ -24795,7 +24811,6 @@
             "7526",
             "3214",
             "8228",
-            "12540",
             "5892"
           ],
           "bench": [
@@ -24812,6 +24827,7 @@
             "5045",
             "5859",
             "6039",
+            "6783",
             "7021",
             "9228",
             "9482"
@@ -24823,7 +24839,6 @@
             "12469": 0.0,
             "12481": 0.0,
             "12482": 0.0,
-            "12540": 0.0,
             "13320": 0.0,
             "2133": 0.0,
             "3214": 0.0,
@@ -24835,6 +24850,7 @@
             "5859": 0.0,
             "5892": 0.0,
             "6039": 0.0,
+            "6783": 0.0,
             "6801": 0.0,
             "7021": 0.0,
             "7526": 0.0,
@@ -24852,7 +24868,6 @@
               "Dylan Sampson",
               "Cam Skattebo",
               "Savion Williams",
-              "Chimere Dike",
               "Zachariah Branch",
               "Davante Adams",
               "Hunter Henry",
@@ -24864,6 +24879,7 @@
               "A.J. Brown",
               "David Montgomery",
               "Ty Johnson",
+              "Jerry Jeudy",
               "Tee Higgins",
               "Rico Dowdle",
               "Jaylen Waddle",
@@ -24880,7 +24896,6 @@
               "Jaylen Waddle",
               "Hunter Henry",
               "Jaylen Warren",
-              "Chimere Dike",
               "David Montgomery"
             ],
             "bench": [
@@ -24897,6 +24912,7 @@
               "Courtland Sutton",
               "A.J. Brown",
               "Ty Johnson",
+              "Jerry Jeudy",
               "Rico Dowdle",
               "Bryce Young",
               "Michael Mayer"
@@ -24933,7 +24949,7 @@
             "5906",
             "6770",
             "7543",
-            "8180",
+            "7812",
             "9508",
             "9997"
           ],
@@ -24942,11 +24958,11 @@
             "12512",
             "4866",
             "4983",
-            "9997",
-            "5022",
+            "13274",
+            "2505",
             "7543",
             "11635",
-            "2505"
+            "7812"
           ],
           "bench": [
             "10232",
@@ -24955,16 +24971,16 @@
             "11618",
             "11647",
             "12487",
-            "13274",
             "13278",
             "13287",
             "3163",
             "421",
             "4454",
             "5012",
+            "5022",
             "5906",
-            "8180",
-            "9508"
+            "9508",
+            "9997"
           ],
           "players_points": {
             "10232": 0.0,
@@ -24976,11 +24992,11 @@
             "12487": 0.0,
             "12512": 0.0,
             "13274": 0.0,
-            "13278": 0.0,
+            "13278": 8.6,
             "13287": 0.0,
             "2505": 0.0,
             "3163": 0.0,
-            "421": 0.0,
+            "421": 10.24,
             "4454": 0.0,
             "4866": 0.0,
             "4983": 0.0,
@@ -24989,7 +25005,7 @@
             "5906": 0.0,
             "6770": 0.0,
             "7543": 0.0,
-            "8180": 0.0,
+            "7812": 0.0,
             "9508": 0.0,
             "9997": 0.0
           },
@@ -25018,7 +25034,7 @@
               "Dawson Knox",
               "Joe Burrow",
               "Travis Etienne Jr.",
-              "Jalen Nailor",
+              "Simi Fehoko",
               "Tyjae Spears",
               "Zay Flowers"
             ],
@@ -25027,11 +25043,11 @@
               "Quinshon Judkins",
               "Saquon Barkley",
               "DJ Moore",
-              "Zay Flowers",
-              "Dallas Goedert",
+              "Germie Bernard",
+              "Darren Waller",
               "Travis Etienne Jr.",
               "Ladd McConkey",
-              "Darren Waller"
+              "Simi Fehoko"
             ],
             "bench": [
               "Michael Wilson",
@@ -25040,16 +25056,16 @@
               "Jalen McMillan",
               "Kimani Vidal",
               "Terrance Ferguson",
-              "Germie Bernard",
               "Max Klare",
               "Jeremiyah Love",
               "Jared Goff",
               "Matthew Stafford",
               "Kendrick Bourne",
               "Mark Andrews",
+              "Dallas Goedert",
               "Dawson Knox",
-              "Jalen Nailor",
-              "Tyjae Spears"
+              "Tyjae Spears",
+              "Zay Flowers"
             ]
           }
         }

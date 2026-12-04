@@ -154,7 +154,6 @@
     "roster_id": 2,
     "owner_user_id": "471403228244733952",
     "players": [
-      "10235",
       "12472",
       "12491",
       "12492",
@@ -164,6 +163,7 @@
       "12517",
       "12718",
       "13276",
+      "13282",
       "13289",
       "13294",
       "13297",
@@ -192,12 +192,12 @@
       "8676"
     ],
     "bench": [
-      "10235",
       "12472",
       "12496",
       "12509",
       "12517",
       "13276",
+      "13282",
       "13289",
       "13297",
       "13338",
@@ -219,7 +219,6 @@
     "taxi_count": 0,
     "display": {
       "players": [
-        "Roschon Johnson",
         "Raheim Sanders",
         "Corey Kiner",
         "Pat Bryant",
@@ -229,6 +228,7 @@
         "Colston Loveland",
         "Konata Mumpfield",
         "Omar Cooper Jr.",
+        "Jack Endries",
         "Drew Allar",
         "Makai Lemon",
         "Reggie Virgil",
@@ -257,12 +257,12 @@
         "Rashid Shaheed"
       ],
       "bench": [
-        "Roschon Johnson",
         "Raheim Sanders",
         "Tai Felton",
         "Tre' Harris",
         "Colston Loveland",
         "Omar Cooper Jr.",
+        "Jack Endries",
         "Drew Allar",
         "Reggie Virgil",
         "Kevin Coleman Jr.",
@@ -916,7 +916,7 @@
     "starters": [
       "4892",
       "8408",
-      "7567",
+      "12474",
       "8167",
       "12526",
       "9479",
@@ -927,7 +927,6 @@
     "bench": [
       "11559",
       "11637",
-      "12474",
       "12518",
       "12535",
       "12545",
@@ -938,7 +937,8 @@
       "13311",
       "13414",
       "13533",
-      "4663"
+      "4663",
+      "7567"
     ],
     "reserve": [
       "10222",
@@ -981,7 +981,7 @@
       "starters": [
         "Baker Mayfield",
         "Jordan Mason",
-        "Kenny Gainwell",
+        "Woody Marks",
         "Christian Watson",
         "Tetairoa McMillan",
         "Darnell Washington",
@@ -992,7 +992,6 @@
       "bench": [
         "Michael Penix Jr.",
         "Keon Coleman",
-        "Woody Marks",
         "Tyler Warren",
         "Isaac TeSlaa",
         "Tyler Shough",
@@ -1003,7 +1002,8 @@
         "Chris Bell",
         "Kaelon Black",
         "Barion Brown",
-        "Austin Ekeler"
+        "Austin Ekeler",
+        "Kenny Gainwell"
       ],
       "reserve": [
         "Jayden Reed",
@@ -1363,20 +1363,20 @@
       "7547",
       "5947",
       "9484",
-      "3198",
-      "13286",
+      "12490",
+      "5846",
       "5844"
     ],
     "bench": [
       "11626",
       "11729",
       "11783",
-      "12490",
+      "13286",
+      "3198",
       "3271",
       "4881",
       "4943",
       "4950",
-      "5846",
       "5848",
       "7600",
       "8126",
@@ -1426,20 +1426,20 @@
         "Amon-Ra St. Brown",
         "Jakobi Meyers",
         "Tucker Kraft",
-        "Derrick Henry",
-        "Jadarian Price",
+        "Bhayshul Tuten",
+        "DK Metcalf",
         "T.J. Hockenson"
       ],
       "bench": [
         "Xavier Legette",
         "Sione Vaki",
         "Ryan Flournoy",
-        "Bhayshul Tuten",
+        "Jadarian Price",
+        "Derrick Henry",
         "Tyler Higbee",
         "Lamar Jackson",
         "Sam Darnold",
         "Christian Kirk",
-        "DK Metcalf",
         "Marquise Brown",
         "Pat Freiermuth",
         "Wan'Dale Robinson",
@@ -1480,7 +1480,6 @@
       "12469",
       "12481",
       "12482",
-      "12540",
       "13320",
       "2133",
       "3214",
@@ -1492,6 +1491,7 @@
       "5859",
       "5892",
       "6039",
+      "6783",
       "6801",
       "7021",
       "7526",
@@ -1508,7 +1508,6 @@
       "7526",
       "3214",
       "8228",
-      "12540",
       "5892"
     ],
     "bench": [
@@ -1523,6 +1522,7 @@
       "4177",
       "5045",
       "6039",
+      "6783",
       "7021",
       "9228",
       "9482"
@@ -1534,7 +1534,7 @@
     "taxi": [],
     "player_count": 25,
     "starter_count": 9,
-    "bench_count": 14,
+    "bench_count": 15,
     "reserve_count": 2,
     "taxi_count": 0,
     "display": {
@@ -1545,7 +1545,6 @@
         "Dylan Sampson",
         "Cam Skattebo",
         "Savion Williams",
-        "Chimere Dike",
         "Zachariah Branch",
         "Davante Adams",
         "Hunter Henry",
@@ -1557,6 +1556,7 @@
         "A.J. Brown",
         "David Montgomery",
         "Ty Johnson",
+        "Jerry Jeudy",
         "Tee Higgins",
         "Rico Dowdle",
         "Jaylen Waddle",
@@ -1573,7 +1573,6 @@
         "Jaylen Waddle",
         "Hunter Henry",
         "Jaylen Warren",
-        "Chimere Dike",
         "David Montgomery"
       ],
       "bench": [
@@ -1588,6 +1587,7 @@
         "Mack Hollins",
         "Courtland Sutton",
         "Ty Johnson",
+        "Jerry Jeudy",
         "Rico Dowdle",
         "Bryce Young",
         "Michael Mayer"
@@ -1643,7 +1643,7 @@
       "5906",
       "6770",
       "7543",
-      "8180",
+      "7812",
       "9508",
       "9997"
     ],
@@ -1652,11 +1652,11 @@
       "12512",
       "4866",
       "4983",
-      "9997",
-      "5022",
+      "13274",
+      "2505",
       "7543",
       "11635",
-      "2505"
+      "7812"
     ],
     "bench": [
       "10232",
@@ -1664,15 +1664,15 @@
       "11608",
       "11647",
       "12487",
-      "13274",
       "13278",
       "3163",
       "421",
       "4454",
       "5012",
+      "5022",
       "5906",
-      "8180",
-      "9508"
+      "9508",
+      "9997"
     ],
     "reserve": [
       "11618",
@@ -1708,7 +1708,7 @@
         "Dawson Knox",
         "Joe Burrow",
         "Travis Etienne Jr.",
-        "Jalen Nailor",
+        "Simi Fehoko",
         "Tyjae Spears",
         "Zay Flowers"
       ],
@@ -1717,11 +1717,11 @@
         "Quinshon Judkins",
         "Saquon Barkley",
         "DJ Moore",
-        "Zay Flowers",
-        "Dallas Goedert",
+        "Germie Bernard",
+        "Darren Waller",
         "Travis Etienne Jr.",
         "Ladd McConkey",
-        "Darren Waller"
+        "Simi Fehoko"
       ],
       "bench": [
         "Michael Wilson",
@@ -1729,15 +1729,15 @@
         "Isaiah Williams",
         "Kimani Vidal",
         "Terrance Ferguson",
-        "Germie Bernard",
         "Max Klare",
         "Jared Goff",
         "Matthew Stafford",
         "Kendrick Bourne",
         "Mark Andrews",
+        "Dallas Goedert",
         "Dawson Knox",
-        "Jalen Nailor",
-        "Tyjae Spears"
+        "Tyjae Spears",
+        "Zay Flowers"
       ],
       "reserve": [
         "Jalen McMillan",
