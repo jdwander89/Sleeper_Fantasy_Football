@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-04T19:46:17.989394Z",
+    "generated_at": "2026-12-05T19:21:49.687629Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -700,18 +700,18 @@
     {
       "roster_id": 8,
       "owner_user_id": "471457570825957376",
-      "team_name": "Back to the Future",
-      "display_label": "Back to the Future",
+      "team_name": "Shedeur? Hardly know her!",
+      "display_label": "Shedeur? Hardly know her!",
       "owner": {
         "user_id": "471457570825957376",
         "username": null,
         "display_name": "johnwander",
-        "team_name": "Back to the Future",
+        "team_name": "Shedeur? Hardly know her!",
         "is_owner": false,
         "metadata": {
           "allow_pn": "on",
           "archived": "off",
-          "avatar": "https://sleepercdn.com/uploads/14badf5875e056e335a9f6c77ba45fe3.jpg",
+          "avatar": "https://sleepercdn.com/uploads/f8cb7c7b1743aa07f71018a455c0ce10.jpg",
           "mascot_item_type_id_leg_1": "smoothie",
           "mascot_item_type_id_leg_10": "smoothie",
           "mascot_item_type_id_leg_11": "smoothie",
@@ -731,7 +731,7 @@
           "mascot_item_type_id_leg_9": "smoothie",
           "mascot_message_emotion_leg_1": "idle_happy",
           "mention_pn": "on",
-          "team_name": "Back to the Future"
+          "team_name": "Shedeur? Hardly know her!"
         }
       },
       "record": {
@@ -1524,31 +1524,31 @@
         "9493"
       ],
       "starters": [
-        "1373",
+        "8183",
         "5967",
         "7594",
         "13279",
         "12519",
-        "9480",
-        "8155",
+        "11603",
+        "4037",
         "13345",
         "8132"
       ],
       "bench": [
-        "11603",
         "11610",
         "11631",
         "12457",
         "12530",
         "13293",
+        "1373",
         "4033",
         "4035",
-        "4037",
         "4039",
         "5870",
         "7571",
         "8111",
-        "8183"
+        "8155",
+        "9480"
       ],
       "reserve": [
         "8698",
@@ -1589,31 +1589,31 @@
           "Puka Nacua"
         ],
         "starters": [
-          "Geno Smith",
+          "Brock Purdy",
           "Tony Pollard",
           "Chuba Hubbard",
           "Carnell Tate",
           "Luther Burden III",
-          "Brenton Strange",
-          "Breece Hall",
+          "AJ Barner",
+          "Chris Godwin Jr.",
           "Jonah Coleman",
           "Tyler Allgeier"
         ],
         "bench": [
-          "AJ Barner",
           "Malik Washington",
           "Brian Thomas Jr.",
           "Jaydon Blue",
           "Travis Hunter",
           "Ja'Kobi Lane",
+          "Geno Smith",
           "David Njoku",
           "Alvin Kamara",
-          "Chris Godwin Jr.",
           "Cooper Kupp",
           "Daniel Jones",
           "Rashod Bateman",
           "Cade Otton",
-          "Brock Purdy"
+          "Breece Hall",
+          "Brenton Strange"
         ],
         "reserve": [
           "Jake Tonges",
@@ -2271,12 +2271,11 @@
         "7553",
         "8144",
         "13285",
-        "8172"
+        "12489"
       ],
       "bench": [
         "11565",
         "11583",
-        "12489",
         "12493",
         "12634",
         "13272",
@@ -2286,7 +2285,8 @@
         "3321",
         "3634",
         "6130",
-        "8154"
+        "8154",
+        "8172"
       ],
       "reserve": [
         "8188",
@@ -2334,12 +2334,11 @@
           "Kyle Pitts Sr.",
           "Chris Olave",
           "Malachi Fields",
-          "Greg Dulcich"
+          "RJ Harvey"
         ],
         "bench": [
           "J.J. McCarthy",
           "Jonathon Brooks",
-          "RJ Harvey",
           "Oronde Gadsden",
           "Jordan Watkins",
           "Carson Beck",
@@ -2349,7 +2348,8 @@
           "Tyreek Hill",
           "Kalif Raymond",
           "Devin Singletary",
-          "Brian Robinson Jr."
+          "Brian Robinson Jr.",
+          "Greg Dulcich"
         ],
         "reserve": [
           "Tyquan Thornton",
@@ -2532,11 +2532,11 @@
         "11604",
         "12469",
         "12481",
-        "12482",
+        "12502",
+        "13299",
         "13320",
         "2133",
         "3214",
-        "4066",
         "4177",
         "4984",
         "5045",
@@ -2561,6 +2561,7 @@
         "7526",
         "3214",
         "8228",
+        "7021",
         "5892"
       ],
       "bench": [
@@ -2569,14 +2570,13 @@
         "11604",
         "12469",
         "12481",
-        "12482",
+        "12502",
+        "13299",
         "13320",
-        "4066",
         "4177",
         "5045",
         "6039",
         "6783",
-        "7021",
         "9228",
         "9482"
       ],
@@ -2587,7 +2587,7 @@
       "taxi": [],
       "player_count": 25,
       "starter_count": 9,
-      "bench_count": 15,
+      "bench_count": 14,
       "reserve_count": 2,
       "taxi_count": 0,
       "display": {
@@ -2597,11 +2597,11 @@
           "Brock Bowers",
           "Dylan Sampson",
           "Cam Skattebo",
-          "Savion Williams",
+          "Gunnar Helm",
+          "Nate Boerkircher",
           "Zachariah Branch",
           "Davante Adams",
           "Hunter Henry",
-          "Evan Engram",
           "Mack Hollins",
           "Josh Allen",
           "Courtland Sutton",
@@ -2626,6 +2626,7 @@
           "Jaylen Waddle",
           "Hunter Henry",
           "Jaylen Warren",
+          "Rico Dowdle",
           "David Montgomery"
         ],
         "bench": [
@@ -2634,14 +2635,13 @@
           "Brock Bowers",
           "Dylan Sampson",
           "Cam Skattebo",
-          "Savion Williams",
+          "Gunnar Helm",
+          "Nate Boerkircher",
           "Zachariah Branch",
-          "Evan Engram",
           "Mack Hollins",
           "Courtland Sutton",
           "Ty Johnson",
           "Jerry Jeudy",
-          "Rico Dowdle",
           "Bryce Young",
           "Michael Mayer"
         ],
@@ -3154,7 +3154,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 2,
         "age": 24,
         "depth_chart_position": "RB",
@@ -3306,7 +3306,7 @@
         "fantasy_positions": [
           "WR"
         ],
-        "status": "Inactive",
+        "status": "Active",
         "injury_status": "IR",
         "years_exp": 2,
         "age": 24,
@@ -3732,28 +3732,11 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "RB",
         "search_rank": 37
-      },
-      "12482": {
-        "player_id": "12482",
-        "name": "Savion Williams",
-        "first_name": "Savion",
-        "last_name": "Williams",
-        "team": "GB",
-        "position": "WR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 1,
-        "age": 25,
-        "depth_chart_position": "SWR",
-        "search_rank": 679
       },
       "12483": {
         "player_id": "12483",
@@ -3834,7 +3817,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RB",
@@ -3993,6 +3976,23 @@
         "depth_chart_position": "RWR",
         "search_rank": 118
       },
+      "12502": {
+        "player_id": "12502",
+        "name": "Gunnar Helm",
+        "first_name": "Gunnar",
+        "last_name": "Helm",
+        "team": "TEN",
+        "position": "TE",
+        "fantasy_positions": [
+          "TE"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 1,
+        "age": 24,
+        "depth_chart_position": "TE",
+        "search_rank": 153
+      },
       "12504": {
         "player_id": "12504",
         "name": "Kaleb Johnson",
@@ -4021,7 +4021,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "TE",
@@ -4430,7 +4430,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -4855,11 +4855,28 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
         "search_rank": 111
+      },
+      "13299": {
+        "player_id": "13299",
+        "name": "Nate Boerkircher",
+        "first_name": "Nate",
+        "last_name": "Boerkircher",
+        "team": "JAX",
+        "position": "TE",
+        "fantasy_positions": [
+          "TE"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 0,
+        "age": 25,
+        "depth_chart_position": "TE",
+        "search_rank": 674
       },
       "13301": {
         "player_id": "13301",
@@ -5643,23 +5660,6 @@
         "depth_chart_position": "QB",
         "search_rank": 39
       },
-      "4066": {
-        "player_id": "4066",
-        "name": "Evan Engram",
-        "first_name": "Evan",
-        "last_name": "Engram",
-        "team": "DEN",
-        "position": "TE",
-        "fantasy_positions": [
-          "TE"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 9,
-        "age": 32,
-        "depth_chart_position": "TE",
-        "search_rank": 462
-      },
       "4137": {
         "player_id": "4137",
         "name": "James Conner",
@@ -5705,7 +5705,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 9,
         "age": 33,
         "depth_chart_position": "RWR",
@@ -5790,7 +5790,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 9,
         "age": 31,
         "depth_chart_position": "RB",
@@ -5807,7 +5807,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 8,
         "age": 29,
         "depth_chart_position": "RB",
@@ -5977,7 +5977,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "years_exp": 8,
         "age": 31,
         "depth_chart_position": "TE",
@@ -6028,7 +6028,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 7,
         "age": 28,
         "depth_chart_position": "LWR",
@@ -6130,7 +6130,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 7,
         "age": 30,
         "depth_chart_position": "SWR",
@@ -6147,7 +6147,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 7,
         "age": 29,
         "depth_chart_position": "RB",
@@ -6198,7 +6198,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 7,
         "age": 30,
         "depth_chart_position": "RWR",
@@ -6300,7 +6300,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 29,
         "depth_chart_position": "QB",
@@ -6317,7 +6317,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 6,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -6521,7 +6521,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 6,
         "age": 30,
         "depth_chart_position": "TE",
@@ -6894,7 +6894,7 @@
         "fantasy_positions": [
           "WR"
         ],
-        "status": "Inactive",
+        "status": "Active",
         "injury_status": "IR",
         "years_exp": 4,
         "age": 26,
@@ -7031,7 +7031,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RWR",
@@ -7082,7 +7082,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "RB",
@@ -7252,7 +7252,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "TE",
@@ -7524,7 +7524,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "TE",
@@ -7592,7 +7592,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -7677,7 +7677,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -7694,7 +7694,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -8176,6 +8176,23 @@
         "depth_chart_position": null,
         "search_rank": 169
       },
+      "12482": {
+        "player_id": "12482",
+        "name": "Savion Williams",
+        "first_name": "Savion",
+        "last_name": "Williams",
+        "team": "GB",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 1,
+        "age": 25,
+        "depth_chart_position": "SWR",
+        "search_rank": 679
+      },
       "12485": {
         "player_id": "12485",
         "name": "Tez Johnson",
@@ -8192,23 +8209,6 @@
         "age": 24,
         "depth_chart_position": "SWR",
         "search_rank": 674
-      },
-      "12502": {
-        "player_id": "12502",
-        "name": "Gunnar Helm",
-        "first_name": "Gunnar",
-        "last_name": "Helm",
-        "team": "TEN",
-        "position": "TE",
-        "fantasy_positions": [
-          "TE"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 1,
-        "age": 24,
-        "depth_chart_position": "TE",
-        "search_rank": 153
       },
       "12503": {
         "player_id": "12503",
@@ -8258,7 +8258,7 @@
         "injury_status": "Out",
         "years_exp": 1,
         "age": 24,
-        "depth_chart_position": "SWR",
+        "depth_chart_position": null,
         "search_rank": 175
       },
       "12543": {
@@ -8510,7 +8510,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 11,
         "age": 32,
         "depth_chart_position": "QB",
@@ -8617,6 +8617,23 @@
         "age": 30,
         "depth_chart_position": null,
         "search_rank": 164
+      },
+      "4066": {
+        "player_id": "4066",
+        "name": "Evan Engram",
+        "first_name": "Evan",
+        "last_name": "Engram",
+        "team": "DEN",
+        "position": "TE",
+        "fantasy_positions": [
+          "TE"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 9,
+        "age": 32,
+        "depth_chart_position": "TE",
+        "search_rank": 462
       },
       "4098": {
         "player_id": "4098",
@@ -9299,7 +9316,7 @@
             "teams": [
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 180.42,
                 "custom_points": null
               },
@@ -9312,7 +9329,7 @@
             ],
             "winner": {
               "roster_id": 8,
-              "team_label": "Back to the Future",
+              "team_label": "Shedeur? Hardly know her!",
               "points": 180.42
             }
           },
@@ -10365,7 +10382,7 @@
             "week": 1,
             "matchup_id": 5,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 180.42,
             "custom_points": null,
             "players": [
@@ -11212,14 +11229,14 @@
               },
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 114.82,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 8,
-              "team_label": "Back to the Future",
+              "team_label": "Shedeur? Hardly know her!",
               "points": 114.82
             }
           }
@@ -12254,7 +12271,7 @@
             "week": 2,
             "matchup_id": 6,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 114.82,
             "custom_points": null,
             "players": [
@@ -13106,7 +13123,7 @@
               },
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 101.06,
                 "custom_points": null
               }
@@ -14153,7 +14170,7 @@
             "week": 3,
             "matchup_id": 6,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 101.06,
             "custom_points": null,
             "players": [
@@ -14964,14 +14981,14 @@
               },
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 182.06,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 8,
-              "team_label": "Back to the Future",
+              "team_label": "Shedeur? Hardly know her!",
               "points": 182.06
             }
           },
@@ -16062,7 +16079,7 @@
             "week": 4,
             "matchup_id": 4,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 182.06,
             "custom_points": null,
             "players": [
@@ -16869,7 +16886,7 @@
             "teams": [
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 171.16,
                 "custom_points": null
               },
@@ -16882,7 +16899,7 @@
             ],
             "winner": {
               "roster_id": 8,
-              "team_label": "Back to the Future",
+              "team_label": "Shedeur? Hardly know her!",
               "points": 171.16
             }
           },
@@ -17996,7 +18013,7 @@
             "week": 5,
             "matchup_id": 3,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 171.16,
             "custom_points": null,
             "players": [
@@ -18872,7 +18889,7 @@
             "teams": [
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 149.7,
                 "custom_points": null
               },
@@ -18885,7 +18902,7 @@
             ],
             "winner": {
               "roster_id": 8,
-              "team_label": "Back to the Future",
+              "team_label": "Shedeur? Hardly know her!",
               "points": 149.7
             }
           }
@@ -19935,7 +19952,7 @@
             "week": 6,
             "matchup_id": 6,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 149.7,
             "custom_points": null,
             "players": [
@@ -20790,14 +20807,14 @@
               },
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 124.94,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 8,
-              "team_label": "Back to the Future",
+              "team_label": "Shedeur? Hardly know her!",
               "points": 124.94
             }
           },
@@ -21875,7 +21892,7 @@
             "week": 7,
             "matchup_id": 5,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 124.94,
             "custom_points": null,
             "players": [
@@ -22654,7 +22671,7 @@
             "teams": [
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 124.36,
                 "custom_points": null
               },
@@ -23819,7 +23836,7 @@
             "week": 8,
             "matchup_id": 2,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 124.36,
             "custom_points": null,
             "players": [
@@ -24581,14 +24598,14 @@
               },
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 142.46,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 8,
-              "team_label": "Back to the Future",
+              "team_label": "Shedeur? Hardly know her!",
               "points": 142.46
             }
           },
@@ -25758,7 +25775,7 @@
             "week": 9,
             "matchup_id": 1,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 142.46,
             "custom_points": null,
             "players": [
@@ -26635,7 +26652,7 @@
               },
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 67.32,
                 "custom_points": null
               }
@@ -27702,7 +27719,7 @@
             "week": 10,
             "matchup_id": 6,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 67.32,
             "custom_points": null,
             "players": [
@@ -28556,14 +28573,14 @@
               },
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 111.74,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 8,
-              "team_label": "Back to the Future",
+              "team_label": "Shedeur? Hardly know her!",
               "points": 111.74
             }
           },
@@ -29641,7 +29658,7 @@
             "week": 11,
             "matchup_id": 5,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 111.74,
             "custom_points": null,
             "players": [
@@ -30494,7 +30511,7 @@
             "teams": [
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 161.0,
                 "custom_points": null
               },
@@ -30507,7 +30524,7 @@
             ],
             "winner": {
               "roster_id": 8,
-              "team_label": "Back to the Future",
+              "team_label": "Shedeur? Hardly know her!",
               "points": 161.0
             }
           },
@@ -31585,7 +31602,7 @@
             "week": 12,
             "matchup_id": 5,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 161.0,
             "custom_points": null,
             "players": [
@@ -32454,14 +32471,14 @@
               },
               {
                 "roster_id": 8,
-                "team_label": "Back to the Future",
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 21.5,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 8,
-              "team_label": "Back to the Future",
+              "team_label": "Shedeur? Hardly know her!",
               "points": 21.5
             }
           }
@@ -32947,32 +32964,32 @@
               "9493"
             ],
             "starters": [
-              "1373",
+              "8183",
               "5967",
               "7594",
               "13279",
               "12519",
-              "9480",
-              "8155",
+              "11603",
+              "4037",
               "13345",
               "8132"
             ],
             "bench": [
-              "11603",
               "11610",
               "11631",
               "12457",
               "12530",
               "13293",
+              "1373",
               "4033",
               "4035",
-              "4037",
               "4039",
               "5870",
               "7571",
               "8111",
-              "8183",
+              "8155",
               "8698",
+              "9480",
               "9493"
             ],
             "players_points": {
@@ -33032,32 +33049,32 @@
                 "Puka Nacua"
               ],
               "starters": [
-                "Geno Smith",
+                "Brock Purdy",
                 "Tony Pollard",
                 "Chuba Hubbard",
                 "Carnell Tate",
                 "Luther Burden III",
-                "Brenton Strange",
-                "Breece Hall",
+                "AJ Barner",
+                "Chris Godwin Jr.",
                 "Jonah Coleman",
                 "Tyler Allgeier"
               ],
               "bench": [
-                "AJ Barner",
                 "Malik Washington",
                 "Brian Thomas Jr.",
                 "Jaydon Blue",
                 "Travis Hunter",
                 "Ja'Kobi Lane",
+                "Geno Smith",
                 "David Njoku",
                 "Alvin Kamara",
-                "Chris Godwin Jr.",
                 "Cooper Kupp",
                 "Daniel Jones",
                 "Rashod Bateman",
                 "Cade Otton",
-                "Brock Purdy",
+                "Breece Hall",
                 "Jake Tonges",
+                "Brenton Strange",
                 "Puka Nacua"
               ]
             }
@@ -33516,7 +33533,7 @@
             "week": 13,
             "matchup_id": 6,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "points": 21.5,
             "custom_points": null,
             "players": [
@@ -33704,12 +33721,11 @@
               "7553",
               "8144",
               "13285",
-              "8172"
+              "12489"
             ],
             "bench": [
               "11565",
               "11583",
-              "12489",
               "12493",
               "12634",
               "13272",
@@ -33720,6 +33736,7 @@
               "3634",
               "6130",
               "8154",
+              "8172",
               "8188",
               "9226"
             ],
@@ -33786,12 +33803,11 @@
                 "Kyle Pitts Sr.",
                 "Chris Olave",
                 "Malachi Fields",
-                "Greg Dulcich"
+                "RJ Harvey"
               ],
               "bench": [
                 "J.J. McCarthy",
                 "Jonathon Brooks",
-                "RJ Harvey",
                 "Oronde Gadsden",
                 "Jordan Watkins",
                 "Carson Beck",
@@ -33802,6 +33818,7 @@
                 "Kalif Raymond",
                 "Devin Singletary",
                 "Brian Robinson Jr.",
+                "Greg Dulcich",
                 "Tyquan Thornton",
                 "De'Von Achane"
               ]
@@ -33965,11 +33982,11 @@
               "11604",
               "12469",
               "12481",
-              "12482",
+              "12502",
+              "13299",
               "13320",
               "2133",
               "3214",
-              "4066",
               "4177",
               "4984",
               "5045",
@@ -33994,6 +34011,7 @@
               "7526",
               "3214",
               "8228",
+              "7021",
               "5892"
             ],
             "bench": [
@@ -34002,16 +34020,15 @@
               "11604",
               "12469",
               "12481",
-              "12482",
+              "12502",
+              "13299",
               "13320",
               "2133",
-              "4066",
               "4177",
               "5045",
               "5859",
               "6039",
               "6783",
-              "7021",
               "9228",
               "9482"
             ],
@@ -34021,11 +34038,11 @@
               "11604": 0.0,
               "12469": 0.0,
               "12481": 0.0,
-              "12482": 0.0,
+              "12502": 0.0,
+              "13299": 0.0,
               "13320": 0.0,
               "2133": 0.0,
               "3214": 0.0,
-              "4066": 0.0,
               "4177": 0.0,
               "4984": 0.0,
               "5045": 0.0,
@@ -34050,11 +34067,11 @@
                 "Brock Bowers",
                 "Dylan Sampson",
                 "Cam Skattebo",
-                "Savion Williams",
+                "Gunnar Helm",
+                "Nate Boerkircher",
                 "Zachariah Branch",
                 "Davante Adams",
                 "Hunter Henry",
-                "Evan Engram",
                 "Mack Hollins",
                 "Josh Allen",
                 "Courtland Sutton",
@@ -34079,6 +34096,7 @@
                 "Jaylen Waddle",
                 "Hunter Henry",
                 "Jaylen Warren",
+                "Rico Dowdle",
                 "David Montgomery"
               ],
               "bench": [
@@ -34087,16 +34105,15 @@
                 "Brock Bowers",
                 "Dylan Sampson",
                 "Cam Skattebo",
-                "Savion Williams",
+                "Gunnar Helm",
+                "Nate Boerkircher",
                 "Zachariah Branch",
                 "Davante Adams",
-                "Evan Engram",
                 "Mack Hollins",
                 "Courtland Sutton",
                 "A.J. Brown",
                 "Ty Johnson",
                 "Jerry Jeudy",
-                "Rico Dowdle",
                 "Bryce Young",
                 "Michael Mayer"
               ]
@@ -35695,20 +35712,20 @@
               8
             ],
             "team_labels": [
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "consenter_ids": [
               8
             ],
             "consenter_team_labels": [
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "adds": [
               {
                 "player_id": "11199",
                 "player_name": "Emari Demercado",
                 "roster_id": 8,
-                "team_label": "Back to the Future"
+                "team_label": "Shedeur? Hardly know her!"
               }
             ],
             "drops": [],
@@ -38133,7 +38150,7 @@
             ],
             "team_labels": [
               "Washington Monument",
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "consenter_ids": [
               2,
@@ -38141,14 +38158,14 @@
             ],
             "consenter_team_labels": [
               "Washington Monument",
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "adds": [
               {
                 "player_id": "6786",
                 "player_name": "CeeDee Lamb",
                 "roster_id": 8,
-                "team_label": "Back to the Future"
+                "team_label": "Shedeur? Hardly know her!"
               }
             ],
             "drops": [
@@ -38164,9 +38181,9 @@
                 "season": "2027",
                 "round": 1,
                 "original_roster_id": 8,
-                "original_team_label": "Back to the Future",
+                "original_team_label": "Shedeur? Hardly know her!",
                 "previous_owner_id": 8,
-                "previous_owner_team_label": "Back to the Future",
+                "previous_owner_team_label": "Shedeur? Hardly know her!",
                 "owner_id": 2,
                 "owner_team_label": "Washington Monument"
               },
@@ -38174,9 +38191,9 @@
                 "season": "2027",
                 "round": 2,
                 "original_roster_id": 8,
-                "original_team_label": "Back to the Future",
+                "original_team_label": "Shedeur? Hardly know her!",
                 "previous_owner_id": 8,
-                "previous_owner_team_label": "Back to the Future",
+                "previous_owner_team_label": "Shedeur? Hardly know her!",
                 "owner_id": 2,
                 "owner_team_label": "Washington Monument"
               },
@@ -38184,9 +38201,9 @@
                 "season": "2028",
                 "round": 1,
                 "original_roster_id": 8,
-                "original_team_label": "Back to the Future",
+                "original_team_label": "Shedeur? Hardly know her!",
                 "previous_owner_id": 8,
-                "previous_owner_team_label": "Back to the Future",
+                "previous_owner_team_label": "Shedeur? Hardly know her!",
                 "owner_id": 2,
                 "owner_team_label": "Washington Monument"
               }
@@ -38211,13 +38228,13 @@
               8
             ],
             "team_labels": [
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "consenter_ids": [
               8
             ],
             "consenter_team_labels": [
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "adds": [],
             "drops": [
@@ -38225,7 +38242,7 @@
                 "player_id": "11199",
                 "player_name": "Emari Demercado",
                 "roster_id": 8,
-                "team_label": "Back to the Future"
+                "team_label": "Shedeur? Hardly know her!"
               }
             ],
             "draft_picks": [],
@@ -42050,20 +42067,20 @@
               8
             ],
             "team_labels": [
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "consenter_ids": [
               8
             ],
             "consenter_team_labels": [
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "adds": [
               {
                 "player_id": "11199",
                 "player_name": "Emari Demercado",
                 "roster_id": 8,
-                "team_label": "Back to the Future"
+                "team_label": "Shedeur? Hardly know her!"
               }
             ],
             "drops": [
@@ -42071,7 +42088,7 @@
                 "player_id": "11569",
                 "player_name": "Jarquez Hunter",
                 "roster_id": 8,
-                "team_label": "Back to the Future"
+                "team_label": "Shedeur? Hardly know her!"
               }
             ],
             "draft_picks": [],
@@ -42546,20 +42563,20 @@
               8
             ],
             "team_labels": [
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "consenter_ids": [
               8
             ],
             "consenter_team_labels": [
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "adds": [
               {
                 "player_id": "4017",
                 "player_name": "Deshaun Watson",
                 "roster_id": 8,
-                "team_label": "Back to the Future"
+                "team_label": "Shedeur? Hardly know her!"
               }
             ],
             "drops": [
@@ -42567,7 +42584,7 @@
                 "player_id": "11199",
                 "player_name": "Emari Demercado",
                 "roster_id": 8,
-                "team_label": "Back to the Future"
+                "team_label": "Shedeur? Hardly know her!"
               }
             ],
             "draft_picks": [],
@@ -42902,20 +42919,20 @@
               8
             ],
             "team_labels": [
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "consenter_ids": [
               8
             ],
             "consenter_team_labels": [
-              "Back to the Future"
+              "Shedeur? Hardly know her!"
             ],
             "adds": [
               {
                 "player_id": "12524",
                 "player_name": "Shedeur Sanders",
                 "roster_id": 8,
-                "team_label": "Back to the Future"
+                "team_label": "Shedeur? Hardly know her!"
               }
             ],
             "drops": [
@@ -42923,7 +42940,7 @@
                 "player_id": "4017",
                 "player_name": "Deshaun Watson",
                 "roster_id": 8,
-                "team_label": "Back to the Future"
+                "team_label": "Shedeur? Hardly know her!"
               }
             ],
             "draft_picks": [],
@@ -43270,13 +43287,99 @@
             "waiver_budget": [],
             "settings": {},
             "metadata": {}
+          },
+          {
+            "week": 13,
+            "transaction_id": "1434725995214036992",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1796427842481,
+            "created_at": "2026-12-04T23:44:02.481000Z",
+            "status_updated": 1796427842481,
+            "status_updated_at": "2026-12-04T23:44:02.481000Z",
+            "creator_user_id": "471724614532198400",
+            "roster_ids": [
+              11
+            ],
+            "team_labels": [
+              "MOJO"
+            ],
+            "consenter_ids": [
+              11
+            ],
+            "consenter_team_labels": [
+              "MOJO"
+            ],
+            "adds": [
+              {
+                "player_id": "12502",
+                "player_name": "Gunnar Helm",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "4066",
+                "player_name": "Evan Engram",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          },
+          {
+            "week": 13,
+            "transaction_id": "1434726230858436608",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1796427898662,
+            "created_at": "2026-12-04T23:44:58.662000Z",
+            "status_updated": 1796427898662,
+            "status_updated_at": "2026-12-04T23:44:58.662000Z",
+            "creator_user_id": "471724614532198400",
+            "roster_ids": [
+              11
+            ],
+            "team_labels": [
+              "MOJO"
+            ],
+            "consenter_ids": [
+              11
+            ],
+            "consenter_team_labels": [
+              "MOJO"
+            ],
+            "adds": [
+              {
+                "player_id": "13299",
+                "player_name": "Nate Boerkircher",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "12482",
+                "player_name": "Savion Williams",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
           }
         ],
         "counts": {
-          "transactions": 3,
+          "transactions": 5,
           "trades": 0,
           "waivers": 0,
-          "free_agent_moves": 3
+          "free_agent_moves": 5
         }
       }
     },
@@ -44706,20 +44809,20 @@
           8
         ],
         "team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           8
         ],
         "consenter_team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [
           {
             "player_id": "11199",
             "player_name": "Emari Demercado",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "drops": [],
@@ -47111,7 +47214,7 @@
         ],
         "team_labels": [
           "Washington Monument",
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           2,
@@ -47119,14 +47222,14 @@
         ],
         "consenter_team_labels": [
           "Washington Monument",
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [
           {
             "player_id": "6786",
             "player_name": "CeeDee Lamb",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "drops": [
@@ -47142,9 +47245,9 @@
             "season": "2027",
             "round": 1,
             "original_roster_id": 8,
-            "original_team_label": "Back to the Future",
+            "original_team_label": "Shedeur? Hardly know her!",
             "previous_owner_id": 8,
-            "previous_owner_team_label": "Back to the Future",
+            "previous_owner_team_label": "Shedeur? Hardly know her!",
             "owner_id": 2,
             "owner_team_label": "Washington Monument"
           },
@@ -47152,9 +47255,9 @@
             "season": "2027",
             "round": 2,
             "original_roster_id": 8,
-            "original_team_label": "Back to the Future",
+            "original_team_label": "Shedeur? Hardly know her!",
             "previous_owner_id": 8,
-            "previous_owner_team_label": "Back to the Future",
+            "previous_owner_team_label": "Shedeur? Hardly know her!",
             "owner_id": 2,
             "owner_team_label": "Washington Monument"
           },
@@ -47162,9 +47265,9 @@
             "season": "2028",
             "round": 1,
             "original_roster_id": 8,
-            "original_team_label": "Back to the Future",
+            "original_team_label": "Shedeur? Hardly know her!",
             "previous_owner_id": 8,
-            "previous_owner_team_label": "Back to the Future",
+            "previous_owner_team_label": "Shedeur? Hardly know her!",
             "owner_id": 2,
             "owner_team_label": "Washington Monument"
           }
@@ -47189,13 +47292,13 @@
           8
         ],
         "team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           8
         ],
         "consenter_team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [],
         "drops": [
@@ -47203,7 +47306,7 @@
             "player_id": "11199",
             "player_name": "Emari Demercado",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "draft_picks": [],
@@ -50951,20 +51054,20 @@
           8
         ],
         "team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           8
         ],
         "consenter_team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [
           {
             "player_id": "11199",
             "player_name": "Emari Demercado",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "drops": [
@@ -50972,7 +51075,7 @@
             "player_id": "11569",
             "player_name": "Jarquez Hunter",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "draft_picks": [],
@@ -51447,20 +51550,20 @@
           8
         ],
         "team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           8
         ],
         "consenter_team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [
           {
             "player_id": "4017",
             "player_name": "Deshaun Watson",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "drops": [
@@ -51468,7 +51571,7 @@
             "player_id": "11199",
             "player_name": "Emari Demercado",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "draft_picks": [],
@@ -51792,20 +51895,20 @@
           8
         ],
         "team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           8
         ],
         "consenter_team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [
           {
             "player_id": "12524",
             "player_name": "Shedeur Sanders",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "drops": [
@@ -51813,7 +51916,7 @@
             "player_id": "4017",
             "player_name": "Deshaun Watson",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "draft_picks": [],
@@ -52141,6 +52244,92 @@
           {
             "player_id": "12540",
             "player_name": "Chimere Dike",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 13,
+        "transaction_id": "1434725995214036992",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796427842481,
+        "created_at": "2026-12-04T23:44:02.481000Z",
+        "status_updated": 1796427842481,
+        "status_updated_at": "2026-12-04T23:44:02.481000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "12502",
+            "player_name": "Gunnar Helm",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "4066",
+            "player_name": "Evan Engram",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 13,
+        "transaction_id": "1434726230858436608",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796427898662,
+        "created_at": "2026-12-04T23:44:58.662000Z",
+        "status_updated": 1796427898662,
+        "status_updated_at": "2026-12-04T23:44:58.662000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13299",
+            "player_name": "Nate Boerkircher",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12482",
+            "player_name": "Savion Williams",
             "roster_id": 11,
             "team_label": "MOJO"
           }
@@ -52880,7 +53069,7 @@
         ],
         "team_labels": [
           "Washington Monument",
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           2,
@@ -52888,14 +53077,14 @@
         ],
         "consenter_team_labels": [
           "Washington Monument",
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [
           {
             "player_id": "6786",
             "player_name": "CeeDee Lamb",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "drops": [
@@ -52911,9 +53100,9 @@
             "season": "2027",
             "round": 1,
             "original_roster_id": 8,
-            "original_team_label": "Back to the Future",
+            "original_team_label": "Shedeur? Hardly know her!",
             "previous_owner_id": 8,
-            "previous_owner_team_label": "Back to the Future",
+            "previous_owner_team_label": "Shedeur? Hardly know her!",
             "owner_id": 2,
             "owner_team_label": "Washington Monument"
           },
@@ -52921,9 +53110,9 @@
             "season": "2027",
             "round": 2,
             "original_roster_id": 8,
-            "original_team_label": "Back to the Future",
+            "original_team_label": "Shedeur? Hardly know her!",
             "previous_owner_id": 8,
-            "previous_owner_team_label": "Back to the Future",
+            "previous_owner_team_label": "Shedeur? Hardly know her!",
             "owner_id": 2,
             "owner_team_label": "Washington Monument"
           },
@@ -52931,9 +53120,9 @@
             "season": "2028",
             "round": 1,
             "original_roster_id": 8,
-            "original_team_label": "Back to the Future",
+            "original_team_label": "Shedeur? Hardly know her!",
             "previous_owner_id": 8,
-            "previous_owner_team_label": "Back to the Future",
+            "previous_owner_team_label": "Shedeur? Hardly know her!",
             "owner_id": 2,
             "owner_team_label": "Washington Monument"
           }
@@ -55382,20 +55571,20 @@
           8
         ],
         "team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           8
         ],
         "consenter_team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [
           {
             "player_id": "4017",
             "player_name": "Deshaun Watson",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "drops": [
@@ -55403,7 +55592,7 @@
             "player_id": "11199",
             "player_name": "Emari Demercado",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "draft_picks": [],
@@ -55526,20 +55715,20 @@
           8
         ],
         "team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           8
         ],
         "consenter_team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [
           {
             "player_id": "12524",
             "player_name": "Shedeur Sanders",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "drops": [
@@ -55547,7 +55736,7 @@
             "player_id": "4017",
             "player_name": "Deshaun Watson",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "draft_picks": [],
@@ -56784,20 +56973,20 @@
           8
         ],
         "team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           8
         ],
         "consenter_team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [
           {
             "player_id": "11199",
             "player_name": "Emari Demercado",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "drops": [],
@@ -58386,13 +58575,13 @@
           8
         ],
         "team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           8
         ],
         "consenter_team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [],
         "drops": [
@@ -58400,7 +58589,7 @@
             "player_id": "11199",
             "player_name": "Emari Demercado",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "draft_picks": [],
@@ -60325,20 +60514,20 @@
           8
         ],
         "team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "consenter_ids": [
           8
         ],
         "consenter_team_labels": [
-          "Back to the Future"
+          "Shedeur? Hardly know her!"
         ],
         "adds": [
           {
             "player_id": "11199",
             "player_name": "Emari Demercado",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "drops": [
@@ -60346,7 +60535,7 @@
             "player_id": "11569",
             "player_name": "Jarquez Hunter",
             "roster_id": 8,
-            "team_label": "Back to the Future"
+            "team_label": "Shedeur? Hardly know her!"
           }
         ],
         "draft_picks": [],
@@ -60992,22 +61181,108 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 13,
+        "transaction_id": "1434725995214036992",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796427842481,
+        "created_at": "2026-12-04T23:44:02.481000Z",
+        "status_updated": 1796427842481,
+        "status_updated_at": "2026-12-04T23:44:02.481000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "12502",
+            "player_name": "Gunnar Helm",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "4066",
+            "player_name": "Evan Engram",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 13,
+        "transaction_id": "1434726230858436608",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796427898662,
+        "created_at": "2026-12-04T23:44:58.662000Z",
+        "status_updated": 1796427898662,
+        "status_updated_at": "2026-12-04T23:44:58.662000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13299",
+            "player_name": "Nate Boerkircher",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12482",
+            "player_name": "Savion Williams",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "counts": {
       "weeks": 13,
-      "transactions": 203,
+      "transactions": 205,
       "trades": 19,
       "waivers": 48,
-      "free_agent_moves": 135,
+      "free_agent_moves": 137,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 135,
+        "free_agent": 137,
         "trade": 19,
         "waiver": 48
       },
       "by_status": {
-        "complete": 186,
+        "complete": 188,
         "failed": 17
       }
     }
@@ -61228,7 +61503,7 @@
           "round": 1,
           "draft_slot": 7,
           "roster_id": 8,
-          "team_label": "Back to the Future",
+          "team_label": "Shedeur? Hardly know her!",
           "player_id": "13346",
           "player_name": "Denzel Boston",
           "metadata": {
@@ -61540,7 +61815,7 @@
           "round": 2,
           "draft_slot": 7,
           "roster_id": 8,
-          "team_label": "Back to the Future",
+          "team_label": "Shedeur? Hardly know her!",
           "player_id": "13301",
           "player_name": "Antonio Williams",
           "metadata": {
@@ -61852,7 +62127,7 @@
           "round": 3,
           "draft_slot": 7,
           "roster_id": 8,
-          "team_label": "Back to the Future",
+          "team_label": "Shedeur? Hardly know her!",
           "player_id": "13270",
           "player_name": "CJ Daniels",
           "metadata": {
@@ -62164,7 +62439,7 @@
           "round": 4,
           "draft_slot": 7,
           "roster_id": 8,
-          "team_label": "Back to the Future",
+          "team_label": "Shedeur? Hardly know her!",
           "player_id": "12521",
           "player_name": "Elijah Arroyo",
           "metadata": {
@@ -62476,7 +62751,7 @@
           "round": 5,
           "draft_slot": 7,
           "roster_id": 8,
-          "team_label": "Back to the Future",
+          "team_label": "Shedeur? Hardly know her!",
           "player_id": "12531",
           "player_name": "Trevor Etienne",
           "metadata": {
@@ -62791,7 +63066,7 @@
             "round": 1,
             "draft_slot": 7,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "player_id": "13346",
             "player_name": "Denzel Boston",
             "metadata": {
@@ -63105,7 +63380,7 @@
             "round": 2,
             "draft_slot": 7,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "player_id": "13301",
             "player_name": "Antonio Williams",
             "metadata": {
@@ -63419,7 +63694,7 @@
             "round": 3,
             "draft_slot": 7,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "player_id": "13270",
             "player_name": "CJ Daniels",
             "metadata": {
@@ -63733,7 +64008,7 @@
             "round": 4,
             "draft_slot": 7,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "player_id": "12521",
             "player_name": "Elijah Arroyo",
             "metadata": {
@@ -64047,7 +64322,7 @@
             "round": 5,
             "draft_slot": 7,
             "roster_id": 8,
-            "team_label": "Back to the Future",
+            "team_label": "Shedeur? Hardly know her!",
             "player_id": "12531",
             "player_name": "Trevor Etienne",
             "metadata": {
@@ -64622,9 +64897,9 @@
         "round": 1,
         "draft_id": null,
         "original_roster_id": 8,
-        "original_team_label": "Back to the Future",
+        "original_team_label": "Shedeur? Hardly know her!",
         "previous_owner_id": 8,
-        "previous_owner_team_label": "Back to the Future",
+        "previous_owner_team_label": "Shedeur? Hardly know her!",
         "owner_id": 2,
         "owner_team_label": "Washington Monument"
       },
@@ -64633,9 +64908,9 @@
         "round": 2,
         "draft_id": null,
         "original_roster_id": 8,
-        "original_team_label": "Back to the Future",
+        "original_team_label": "Shedeur? Hardly know her!",
         "previous_owner_id": 8,
-        "previous_owner_team_label": "Back to the Future",
+        "previous_owner_team_label": "Shedeur? Hardly know her!",
         "owner_id": 2,
         "owner_team_label": "Washington Monument"
       },
@@ -64644,9 +64919,9 @@
         "round": 1,
         "draft_id": null,
         "original_roster_id": 8,
-        "original_team_label": "Back to the Future",
+        "original_team_label": "Shedeur? Hardly know her!",
         "previous_owner_id": 8,
-        "previous_owner_team_label": "Back to the Future",
+        "previous_owner_team_label": "Shedeur? Hardly know her!",
         "owner_id": 2,
         "owner_team_label": "Washington Monument"
       },
@@ -64886,7 +65161,7 @@
       },
       "8": {
         "roster_id": 8,
-        "display_label": "Back to the Future",
+        "display_label": "Shedeur? Hardly know her!",
         "owner_user_id": "471457570825957376"
       },
       "9": {
@@ -64912,7 +65187,6 @@
     },
     "team_name_to_roster_id": {
       "andrewwelle": 6,
-      "back to the future": 8,
       "commish is a bitch": 7,
       "goin in ra": 10,
       "gullickson": 12,
@@ -64921,6 +65195,7 @@
       "mojo": 11,
       "off": 9,
       "puka troopas": 4,
+      "shedeur? hardly know her!": 8,
       "washington monument": 2,
       "white ice": 5
     },
@@ -65036,7 +65311,6 @@
       "emanuel wilson": "11435",
       "emeka egbuka": "12514",
       "emmett johnson": "13337",
-      "evan engram": "4066",
       "fernando mendoza": "13269",
       "garrett wilson": "8146",
       "geno smith": "1373",
@@ -65044,6 +65318,7 @@
       "george pickens": "8137",
       "germie bernard": "13274",
       "greg dulcich": "8172",
+      "gunnar helm": "12502",
       "harold fannin jr.": "12506",
       "hunter henry": "3214",
       "isaac teslaa": "12535",
@@ -65152,6 +65427,7 @@
       "mike gesicki": "4993",
       "mike washington jr.": "13305",
       "myles price": "13075",
+      "nate boerkircher": "13299",
       "nicholas singleton": "13288",
       "nico collins": "7569",
       "off defense": "off",
@@ -65186,7 +65462,6 @@
       "sam roush": "13322",
       "samaje perine": "4147",
       "saquon barkley": "4866",
-      "savion williams": "12482",
       "sean tucker": "9506",
       "seth mcgowan": "13424",
       "shedeur sanders": "12524",
@@ -65226,7 +65501,6 @@
       "tyquan thornton": "8188",
       "tyreek hill": "3321",
       "tyrone tracy jr.": "11655",
-      "unknown player 0": "0",
       "wan'dale robinson": "8126",
       "will shipley": "11577",
       "woody marks": "12474",
