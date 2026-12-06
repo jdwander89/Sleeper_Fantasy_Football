@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-05T19:21:51.826196Z",
-    "source_snapshot_generated_at": "2026-12-05T19:21:49.728861Z",
+    "generated_at": "2026-12-06T19:21:51.583732Z",
+    "source_snapshot_generated_at": "2026-12-06T19:21:48.183368Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -55,10 +55,10 @@
     "required_player_ids": 375,
     "compact_player_lookup": 375,
     "missing_player_ids": 0,
-    "transactions": 205,
+    "transactions": 207,
     "trades": 19,
     "waivers": 48,
-    "free_agent_moves": 137,
+    "free_agent_moves": 139,
     "drafts": 1,
     "draft_picks": 60,
     "draft_traded_picks": 8,
@@ -105,7 +105,7 @@
           "name": "Jayden Daniels",
           "team": "WAS",
           "position": "QB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12495",
@@ -126,7 +126,7 @@
           "name": "Matthew Golden",
           "team": "GB",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13281",
@@ -268,9 +268,9 @@
           "injury_status": null
         },
         {
-          "player_id": "8676",
-          "name": "Rashid Shaheed",
-          "team": "SEA",
+          "player_id": "12509",
+          "name": "Tre' Harris",
+          "team": "LAC",
           "position": "WR",
           "injury_status": null
         }
@@ -310,16 +310,16 @@
         "raw_fpts_against_decimal": 6
       },
       "counts": {
-        "players": 24,
+        "players": 23,
         "starters": 9,
         "bench": 14,
-        "reserve": 1
+        "reserve": 0
       },
       "position_counts": {
         "QB": 3,
         "RB": 7,
         "TE": 3,
-        "WR": 11
+        "WR": 10
       },
       "starters": [
         {
@@ -369,7 +369,7 @@
           "name": "Mike Evans",
           "team": "SF",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4147",
@@ -383,18 +383,10 @@
           "name": "Drake London",
           "team": "ATL",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
-      "reserve": [
-        {
-          "player_id": "8121",
-          "name": "Romeo Doubs",
-          "team": "NE",
-          "position": "WR",
-          "injury_status": "IR"
-        }
-      ]
+      "reserve": []
     },
     {
       "roster_id": 4,
@@ -432,7 +424,7 @@
           "name": "Brock Purdy",
           "team": "SF",
           "position": "QB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5967",
@@ -453,7 +445,7 @@
           "name": "Carnell Tate",
           "team": "TEN",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12519",
@@ -474,7 +466,7 @@
           "name": "Chris Godwin Jr.",
           "team": "TB",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13345",
@@ -585,7 +577,7 @@
           "name": "Jameson Williams",
           "team": "DET",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9224",
@@ -678,11 +670,11 @@
           "injury_status": "Questionable"
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
-          "team": "SF",
+          "player_id": "8135",
+          "name": "Treylon Burks",
+          "team": "WAS",
           "position": "WR",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
           "player_id": "4217",
@@ -786,7 +778,7 @@
           "name": "Christian Watson",
           "team": "GB",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12526",
@@ -814,7 +806,7 @@
           "name": "Malik Nabers",
           "team": "NYG",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9488",
@@ -914,10 +906,10 @@
           "injury_status": null
         },
         {
-          "player_id": "8131",
-          "name": "Isaiah Likely",
-          "team": "NYG",
-          "position": "TE",
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
+          "team": "SEA",
+          "position": "RB",
           "injury_status": null
         },
         {
@@ -1039,11 +1031,11 @@
           "injury_status": null
         },
         {
-          "player_id": "12489",
-          "name": "RJ Harvey",
-          "team": "DEN",
+          "player_id": "6130",
+          "name": "Devin Singletary",
+          "team": "NYG",
           "position": "RB",
-          "injury_status": "IR"
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -1200,8 +1192,8 @@
       "position_counts": {
         "QB": 3,
         "RB": 9,
-        "TE": 5,
-        "WR": 8
+        "TE": 4,
+        "WR": 9
       },
       "starters": [
         {
@@ -1216,7 +1208,7 @@
           "name": "Josh Jacobs",
           "team": "GB",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8138",
@@ -1226,11 +1218,11 @@
           "injury_status": null
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "10226",
+          "name": "Andrei Iosivas",
           "team": "CIN",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7526",
@@ -1320,7 +1312,7 @@
           "name": "Joe Burrow",
           "team": "CIN",
           "position": "QB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12512",
@@ -1385,7 +1377,7 @@
           "name": "Jalen McMillan",
           "team": "TB",
           "position": "WR",
-          "injury_status": "IR"
+          "injury_status": null
         },
         {
           "player_id": "13287",
@@ -3111,17 +3103,21 @@
               {
                 "roster_id": 1,
                 "team_label": "It’s Herbie Hancock",
-                "points": 0.0,
+                "points": 16.8,
                 "custom_points": null
               },
               {
                 "roster_id": 12,
                 "team_label": "gullickson",
-                "points": 0.0,
+                "points": 23.4,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 12,
+              "team_label": "gullickson",
+              "points": 23.4
+            }
           },
           {
             "matchup_id": "2",
@@ -3129,17 +3125,21 @@
               {
                 "roster_id": 4,
                 "team_label": "Puka Troopas",
-                "points": 0.0,
+                "points": 52.02,
                 "custom_points": null
               },
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 0.0,
+                "points": 8.6,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 4,
+              "team_label": "Puka Troopas",
+              "points": 52.02
+            }
           },
           {
             "matchup_id": "3",
@@ -3147,20 +3147,20 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 6.3,
+                "points": 18.26,
                 "custom_points": null
               },
               {
                 "roster_id": 3,
                 "team_label": "Laporta Potty",
-                "points": 0.0,
+                "points": 38.82,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 2,
-              "team_label": "Washington Monument",
-              "points": 6.3
+              "roster_id": 3,
+              "team_label": "Laporta Potty",
+              "points": 38.82
             }
           },
           {
@@ -3169,20 +3169,20 @@
               {
                 "roster_id": 6,
                 "team_label": "andrewwelle",
-                "points": 0.0,
+                "points": 16.8,
                 "custom_points": null
               },
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 6.0,
+                "points": 36.16,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 10,
               "team_label": "Goin in Ra",
-              "points": 6.0
+              "points": 36.16
             }
           },
           {
@@ -3191,20 +3191,20 @@
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 0.0,
+                "points": 34.6,
                 "custom_points": null
               },
               {
                 "roster_id": 9,
                 "team_label": "off",
-                "points": 9.2,
+                "points": 37.1,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 9,
               "team_label": "off",
-              "points": 9.2
+              "points": 37.1
             }
           },
           {
@@ -3213,20 +3213,20 @@
               {
                 "roster_id": 5,
                 "team_label": "White Ice",
-                "points": 19.4,
+                "points": 48.78,
                 "custom_points": null
               },
               {
                 "roster_id": 8,
                 "team_label": "Shedeur? Hardly know her!",
-                "points": 21.5,
+                "points": 34.8,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 8,
-              "team_label": "Shedeur? Hardly know her!",
-              "points": 21.5
+              "roster_id": 5,
+              "team_label": "White Ice",
+              "points": 48.78
             }
           }
         ],
@@ -3245,18 +3245,18 @@
   "transactions": {
     "counts": {
       "weeks": 13,
-      "transactions": 205,
+      "transactions": 207,
       "trades": 19,
       "waivers": 48,
-      "free_agent_moves": 137,
+      "free_agent_moves": 139,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 137,
+        "free_agent": 139,
         "trade": 19,
         "waiver": 48
       },
       "by_status": {
-        "complete": 188,
+        "complete": 190,
         "failed": 17
       }
     },
@@ -3286,10 +3286,10 @@
         "free_agent_moves": 16
       },
       "11": {
-        "transactions": 39,
+        "transactions": 40,
         "trades": 6,
         "waivers": 5,
-        "free_agent_moves": 28
+        "free_agent_moves": 29
       },
       "2": {
         "transactions": 46,
@@ -3304,10 +3304,10 @@
         "free_agent_moves": 5
       },
       "3": {
-        "transactions": 26,
+        "transactions": 27,
         "trades": 1,
         "waivers": 7,
-        "free_agent_moves": 18
+        "free_agent_moves": 19
       },
       "6": {
         "transactions": 16,
@@ -3335,6 +3335,53 @@
       }
     },
     "recent_transactions": [
+      {
+        "week": 13,
+        "transaction_id": "1435344973938565120",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-06T16:43:38.508000Z",
+        "team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "10226",
+            "player_name": "Andrei Iosivas",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13299",
+            "player_name": "Nate Boerkircher",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": []
+      },
+      {
+        "week": 13,
+        "transaction_id": "1435102338174943268",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-06T00:39:29.634000Z",
+        "team_labels": [
+          "Laporta Potty"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "6427",
+            "player_name": "Ashton Dulin",
+            "roster_id": 3,
+            "team_label": "Laporta Potty"
+          }
+        ],
+        "draft_picks": []
+      },
       {
         "week": 13,
         "transaction_id": "1434726230858436608",
@@ -3896,46 +3943,6 @@
             "team_label": "White Ice"
           }
         ],
-        "draft_picks": []
-      },
-      {
-        "week": 11,
-        "transaction_id": "1429269051355459584",
-        "type": "free_agent",
-        "status": "complete",
-        "created_at": "2026-11-19T22:20:05.680000Z",
-        "team_labels": [
-          "It’s Herbie Hancock"
-        ],
-        "adds": [],
-        "drops": [
-          {
-            "player_id": "9227",
-            "player_name": "Israel Abanikanda",
-            "roster_id": 1,
-            "team_label": "It’s Herbie Hancock"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 11,
-        "transaction_id": "1429267520921018368",
-        "type": "free_agent",
-        "status": "complete",
-        "created_at": "2026-11-19T22:14:00.795000Z",
-        "team_labels": [
-          "Washington Monument"
-        ],
-        "adds": [
-          {
-            "player_id": "4718",
-            "player_name": "Dare Ogunbowale",
-            "roster_id": 2,
-            "team_label": "Washington Monument"
-          }
-        ],
-        "drops": [],
         "draft_picks": []
       }
     ]

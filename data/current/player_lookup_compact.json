@@ -67,6 +67,23 @@
     "depth_chart_position": null,
     "search_rank": 99
   },
+  "10226": {
+    "player_id": "10226",
+    "name": "Andrei Iosivas",
+    "first_name": "Andrei",
+    "last_name": "Iosivas",
+    "team": "CIN",
+    "position": "WR",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 3,
+    "age": 27,
+    "depth_chart_position": "SWR",
+    "search_rank": 503
+  },
   "10229": {
     "player_id": "10229",
     "name": "Rashee Rice",
@@ -197,7 +214,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 26,
     "depth_chart_position": "QB",
@@ -282,7 +299,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "QB",
@@ -350,7 +367,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -486,7 +503,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "IR",
+    "injury_status": null,
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "LWR",
@@ -622,7 +639,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 2,
     "age": 23,
     "depth_chart_position": "LWR",
@@ -978,8 +995,8 @@
     "fantasy_positions": [
       "RB"
     ],
-    "status": "Inactive",
-    "injury_status": "IR",
+    "status": "Active",
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 25,
     "depth_chart_position": "RB",
@@ -1149,7 +1166,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "RWR",
@@ -1251,7 +1268,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "RWR",
@@ -1830,7 +1847,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 21,
     "depth_chart_position": "RWR",
@@ -1898,7 +1915,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "RB",
@@ -2040,23 +2057,6 @@
     "depth_chart_position": "SWR",
     "search_rank": 111
   },
-  "13299": {
-    "player_id": "13299",
-    "name": "Nate Boerkircher",
-    "first_name": "Nate",
-    "last_name": "Boerkircher",
-    "team": "JAX",
-    "position": "TE",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 0,
-    "age": 25,
-    "depth_chart_position": "TE",
-    "search_rank": 674
-  },
   "13301": {
     "player_id": "13301",
     "name": "Antonio Williams",
@@ -2153,7 +2153,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "SWR",
@@ -2255,9 +2255,9 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
-    "age": 22,
+    "age": 23,
     "depth_chart_position": "LWR",
     "search_rank": 153
   },
@@ -2476,7 +2476,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "SWR",
@@ -2527,7 +2527,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 13,
     "age": 34,
     "depth_chart_position": "RWR",
@@ -2561,7 +2561,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 12,
     "age": 33,
     "depth_chart_position": "LWR",
@@ -2748,7 +2748,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "TE",
@@ -2799,7 +2799,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "SWR",
@@ -2816,7 +2816,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 9,
     "age": 33,
     "depth_chart_position": "SWR",
@@ -3241,7 +3241,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 7,
     "age": 28,
     "depth_chart_position": "RB",
@@ -3451,23 +3451,6 @@
     "depth_chart_position": "RB",
     "search_rank": 660
   },
-  "6427": {
-    "player_id": "6427",
-    "name": "Ashton Dulin",
-    "first_name": "Ashton",
-    "last_name": "Dulin",
-    "team": "IND",
-    "position": "WR",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 7,
-    "age": 29,
-    "depth_chart_position": "SWR",
-    "search_rank": 697
-  },
   "6770": {
     "player_id": "6770",
     "name": "Joe Burrow",
@@ -3479,7 +3462,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 6,
     "age": 29,
     "depth_chart_position": "QB",
@@ -3564,7 +3547,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 6,
     "age": 28,
     "depth_chart_position": "QB",
@@ -3581,7 +3564,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 6,
     "age": 27,
     "depth_chart_position": "RWR",
@@ -4006,7 +3989,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "TE",
@@ -4040,7 +4023,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 25,
     "depth_chart_position": "LWR",
@@ -4074,7 +4057,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "IR",
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "RWR",
@@ -4329,7 +4312,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 25,
     "depth_chart_position": "RWR",
@@ -4414,7 +4397,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "LWR",
@@ -4448,7 +4431,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "QB",
@@ -5049,23 +5032,6 @@
     "depth_chart_position": "SWR",
     "search_rank": 40
   },
-  "10226": {
-    "player_id": "10226",
-    "name": "Andrei Iosivas",
-    "first_name": "Andrei",
-    "last_name": "Iosivas",
-    "team": "CIN",
-    "position": "WR",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 3,
-    "age": 27,
-    "depth_chart_position": "SWR",
-    "search_rank": 503
-  },
   "10235": {
     "player_id": "10235",
     "name": "Roschon Johnson",
@@ -5145,7 +5111,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "RB",
@@ -5247,7 +5213,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "TE",
@@ -5433,8 +5399,8 @@
     "fantasy_positions": [
       "WR"
     ],
-    "status": "Active",
-    "injury_status": "Out",
+    "status": "Inactive",
+    "injury_status": "IR",
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": null,
@@ -5490,6 +5456,23 @@
     "age": 23,
     "depth_chart_position": "LWR",
     "search_rank": 201
+  },
+  "13299": {
+    "player_id": "13299",
+    "name": "Nate Boerkircher",
+    "first_name": "Nate",
+    "last_name": "Boerkircher",
+    "team": "JAX",
+    "position": "TE",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 0,
+    "age": 25,
+    "depth_chart_position": "TE",
+    "search_rank": 674
   },
   "13303": {
     "player_id": "13303",
@@ -5569,8 +5552,8 @@
     "fantasy_positions": [
       "WR"
     ],
-    "status": "Active",
-    "injury_status": "Out",
+    "status": "Inactive",
+    "injury_status": "IR",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "RWR",
@@ -6018,6 +6001,23 @@
     "depth_chart_position": "SWR",
     "search_rank": 698
   },
+  "6427": {
+    "player_id": "6427",
+    "name": "Ashton Dulin",
+    "first_name": "Ashton",
+    "last_name": "Dulin",
+    "team": "IND",
+    "position": "WR",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 7,
+    "age": 29,
+    "depth_chart_position": "SWR",
+    "search_rank": 697
+  },
   "6828": {
     "player_id": "6828",
     "name": "A.J. Dillon",
@@ -6032,7 +6032,7 @@
     "injury_status": null,
     "years_exp": 6,
     "age": 28,
-    "depth_chart_position": null,
+    "depth_chart_position": "RB",
     "search_rank": 688
   },
   "6865": {
@@ -6236,7 +6236,7 @@
     "injury_status": null,
     "years_exp": 4,
     "age": 27,
-    "depth_chart_position": null,
+    "depth_chart_position": "RB",
     "search_rank": 637
   },
   "8147": {

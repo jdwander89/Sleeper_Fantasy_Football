@@ -9089,13 +9089,92 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 13,
+          "transaction_id": "1435102338174943268",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796517569634,
+          "created_at": "2026-12-06T00:39:29.634000Z",
+          "status_updated": 1796517569634,
+          "status_updated_at": "2026-12-06T00:39:29.634000Z",
+          "creator_user_id": "471415197991432192",
+          "roster_ids": [
+            3
+          ],
+          "team_labels": [
+            "Laporta Potty"
+          ],
+          "consenter_ids": [
+            3
+          ],
+          "consenter_team_labels": [
+            "Laporta Potty"
+          ],
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "6427",
+              "player_name": "Ashton Dulin",
+              "roster_id": 3,
+              "team_label": "Laporta Potty"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
+        },
+        {
+          "week": 13,
+          "transaction_id": "1435344973938565120",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796575418508,
+          "created_at": "2026-12-06T16:43:38.508000Z",
+          "status_updated": 1796575418508,
+          "status_updated_at": "2026-12-06T16:43:38.508000Z",
+          "creator_user_id": "471724614532198400",
+          "roster_ids": [
+            11
+          ],
+          "team_labels": [
+            "MOJO"
+          ],
+          "consenter_ids": [
+            11
+          ],
+          "consenter_team_labels": [
+            "MOJO"
+          ],
+          "adds": [
+            {
+              "player_id": "10226",
+              "player_name": "Andrei Iosivas",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "13299",
+              "player_name": "Nate Boerkircher",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
         }
       ],
       "counts": {
-        "transactions": 5,
+        "transactions": 7,
         "trades": 0,
         "waivers": 0,
-        "free_agent_moves": 5
+        "free_agent_moves": 7
       }
     }
   },
@@ -18054,6 +18133,85 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 13,
+      "transaction_id": "1435102338174943268",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796517569634,
+      "created_at": "2026-12-06T00:39:29.634000Z",
+      "status_updated": 1796517569634,
+      "status_updated_at": "2026-12-06T00:39:29.634000Z",
+      "creator_user_id": "471415197991432192",
+      "roster_ids": [
+        3
+      ],
+      "team_labels": [
+        "Laporta Potty"
+      ],
+      "consenter_ids": [
+        3
+      ],
+      "consenter_team_labels": [
+        "Laporta Potty"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "6427",
+          "player_name": "Ashton Dulin",
+          "roster_id": 3,
+          "team_label": "Laporta Potty"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 13,
+      "transaction_id": "1435344973938565120",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796575418508,
+      "created_at": "2026-12-06T16:43:38.508000Z",
+      "status_updated": 1796575418508,
+      "status_updated_at": "2026-12-06T16:43:38.508000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "10226",
+          "player_name": "Andrei Iosivas",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13299",
+          "player_name": "Nate Boerkircher",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -26983,22 +27141,101 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 13,
+      "transaction_id": "1435102338174943268",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796517569634,
+      "created_at": "2026-12-06T00:39:29.634000Z",
+      "status_updated": 1796517569634,
+      "status_updated_at": "2026-12-06T00:39:29.634000Z",
+      "creator_user_id": "471415197991432192",
+      "roster_ids": [
+        3
+      ],
+      "team_labels": [
+        "Laporta Potty"
+      ],
+      "consenter_ids": [
+        3
+      ],
+      "consenter_team_labels": [
+        "Laporta Potty"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "6427",
+          "player_name": "Ashton Dulin",
+          "roster_id": 3,
+          "team_label": "Laporta Potty"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 13,
+      "transaction_id": "1435344973938565120",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796575418508,
+      "created_at": "2026-12-06T16:43:38.508000Z",
+      "status_updated": 1796575418508,
+      "status_updated_at": "2026-12-06T16:43:38.508000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "10226",
+          "player_name": "Andrei Iosivas",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13299",
+          "player_name": "Nate Boerkircher",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 13,
-    "transactions": 205,
+    "transactions": 207,
     "trades": 19,
     "waivers": 48,
-    "free_agent_moves": 137,
+    "free_agent_moves": 139,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 137,
+      "free_agent": 139,
       "trade": 19,
       "waiver": 48
     },
     "by_status": {
-      "complete": 188,
+      "complete": 190,
       "failed": 17
     }
   }
