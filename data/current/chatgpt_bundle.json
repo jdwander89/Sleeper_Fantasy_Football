@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-06T19:21:48.147320Z",
+    "generated_at": "2026-12-08T00:34:36.233779Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -2670,7 +2670,6 @@
       "players": [
         "10232",
         "11237",
-        "11608",
         "11618",
         "11635",
         "11647",
@@ -2708,7 +2707,7 @@
       "bench": [
         "10232",
         "11237",
-        "11608",
+        "11618",
         "11647",
         "12487",
         "13278",
@@ -2722,20 +2721,18 @@
         "9997"
       ],
       "reserve": [
-        "11618",
         "13287"
       ],
       "taxi": [],
-      "player_count": 25,
+      "player_count": 24,
       "starter_count": 9,
       "bench_count": 14,
-      "reserve_count": 2,
+      "reserve_count": 1,
       "taxi_count": 0,
       "display": {
         "players": [
           "Michael Wilson",
           "Jacob Saylors",
-          "Isaiah Williams",
           "Jalen McMillan",
           "Ladd McConkey",
           "Kimani Vidal",
@@ -2773,7 +2770,7 @@
         "bench": [
           "Michael Wilson",
           "Jacob Saylors",
-          "Isaiah Williams",
+          "Jalen McMillan",
           "Kimani Vidal",
           "Terrance Ferguson",
           "Max Klare",
@@ -2787,7 +2784,6 @@
           "Zay Flowers"
         ],
         "reserve": [
-          "Jalen McMillan",
           "Jeremiyah Love"
         ],
         "taxi": []
@@ -3046,7 +3042,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "QB",
@@ -3114,7 +3110,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "QB",
@@ -3273,23 +3269,6 @@
         "depth_chart_position": "TE",
         "search_rank": 19
       },
-      "11608": {
-        "player_id": "11608",
-        "name": "Isaiah Williams",
-        "first_name": "Isaiah",
-        "last_name": "Williams",
-        "team": "NYJ",
-        "position": "WR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 2,
-        "age": 25,
-        "depth_chart_position": "SWR",
-        "search_rank": 650
-      },
       "11610": {
         "player_id": "11610",
         "name": "Malik Washington",
@@ -3320,7 +3299,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 2,
-        "age": 24,
+        "age": 25,
         "depth_chart_position": "LWR",
         "search_rank": 165
       },
@@ -3403,7 +3382,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 2,
         "age": 24,
         "depth_chart_position": "LWR",
@@ -3488,7 +3467,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 2,
         "age": 23,
         "depth_chart_position": "LWR",
@@ -3811,7 +3790,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3896,7 +3875,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "RB",
@@ -3981,7 +3960,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RWR",
@@ -4100,7 +4079,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RB",
@@ -4475,7 +4454,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -4628,7 +4607,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "RB",
@@ -4781,7 +4760,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "QB",
@@ -5463,7 +5442,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 10,
-        "age": 31,
+        "age": 32,
         "depth_chart_position": "TE",
         "search_rank": 92
       },
@@ -6424,7 +6403,7 @@
         "name": "J.K. Dobbins",
         "first_name": "J.K.",
         "last_name": "Dobbins",
-        "team": null,
+        "team": "JAX",
         "position": "RB",
         "fantasy_positions": [
           "RB"
@@ -6433,7 +6412,7 @@
         "injury_status": null,
         "years_exp": 6,
         "age": 27,
-        "depth_chart_position": null,
+        "depth_chart_position": "RB",
         "search_rank": 68
       },
       "6813": {
@@ -6464,7 +6443,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 6,
         "age": 29,
         "depth_chart_position": "RWR",
@@ -6515,7 +6494,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 6,
         "age": 28,
         "depth_chart_position": "RB",
@@ -6566,7 +6545,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 5,
         "age": 28,
         "depth_chart_position": "LWR",
@@ -6753,7 +6732,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 5,
         "age": 28,
         "depth_chart_position": "TE",
@@ -6872,7 +6851,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RWR",
@@ -7144,7 +7123,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RB",
@@ -7382,7 +7361,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RB",
@@ -7637,9 +7616,9 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
-        "age": 25,
+        "age": 26,
         "depth_chart_position": "SWR",
         "search_rank": 484
       },
@@ -7810,7 +7789,7 @@
         "injury_status": null,
         "years_exp": 3,
         "age": 24,
-        "depth_chart_position": null,
+        "depth_chart_position": "RB",
         "search_rank": 180
       },
       "9758": {
@@ -8045,11 +8024,28 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 2,
         "age": 23,
         "depth_chart_position": "TE",
         "search_rank": 576
+      },
+      "11608": {
+        "player_id": "11608",
+        "name": "Isaiah Williams",
+        "first_name": "Isaiah",
+        "last_name": "Williams",
+        "team": "NYJ",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 2,
+        "age": 25,
+        "depth_chart_position": "SWR",
+        "search_rank": 650
       },
       "11627": {
         "player_id": "11627",
@@ -8419,7 +8415,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "RB",
@@ -8521,7 +8517,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 10,
         "age": 33,
         "depth_chart_position": "QB",
@@ -8847,7 +8843,7 @@
         "injury_status": null,
         "years_exp": 6,
         "age": 28,
-        "depth_chart_position": "RB",
+        "depth_chart_position": null,
         "search_rank": 688
       },
       "6865": {
@@ -9051,7 +9047,7 @@
         "injury_status": null,
         "years_exp": 4,
         "age": 27,
-        "depth_chart_position": "RB",
+        "depth_chart_position": null,
         "search_rank": 637
       },
       "8147": {
@@ -32353,20 +32349,20 @@
               {
                 "roster_id": 1,
                 "team_label": "It’s Herbie Hancock",
-                "points": 16.8,
+                "points": 83.0,
                 "custom_points": null
               },
               {
                 "roster_id": 12,
                 "team_label": "gullickson",
-                "points": 23.4,
+                "points": 97.54,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 12,
               "team_label": "gullickson",
-              "points": 23.4
+              "points": 97.54
             }
           },
           {
@@ -32376,20 +32372,20 @@
               {
                 "roster_id": 4,
                 "team_label": "Puka Troopas",
-                "points": 52.02,
+                "points": 133.92,
                 "custom_points": null
               },
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 8.6,
+                "points": 95.98,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 4,
               "team_label": "Puka Troopas",
-              "points": 52.02
+              "points": 133.92
             }
           },
           {
@@ -32399,20 +32395,20 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 18.26,
+                "points": 60.36,
                 "custom_points": null
               },
               {
                 "roster_id": 3,
                 "team_label": "Laporta Potty",
-                "points": 38.82,
+                "points": 122.96,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 3,
               "team_label": "Laporta Potty",
-              "points": 38.82
+              "points": 122.96
             }
           },
           {
@@ -32422,20 +32418,20 @@
               {
                 "roster_id": 6,
                 "team_label": "andrewwelle",
-                "points": 16.8,
+                "points": 114.38,
                 "custom_points": null
               },
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 36.16,
+                "points": 89.4,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 10,
-              "team_label": "Goin in Ra",
-              "points": 36.16
+              "roster_id": 6,
+              "team_label": "andrewwelle",
+              "points": 114.38
             }
           },
           {
@@ -32445,20 +32441,20 @@
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 34.6,
+                "points": 109.96,
                 "custom_points": null
               },
               {
                 "roster_id": 9,
                 "team_label": "off",
-                "points": 37.1,
+                "points": 52.0,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 9,
-              "team_label": "off",
-              "points": 37.1
+              "roster_id": 7,
+              "team_label": "Commish is a bitch",
+              "points": 109.96
             }
           },
           {
@@ -32468,20 +32464,20 @@
               {
                 "roster_id": 5,
                 "team_label": "White Ice",
-                "points": 48.78,
+                "points": 141.36,
                 "custom_points": null
               },
               {
                 "roster_id": 8,
                 "team_label": "Shedeur? Hardly know her!",
-                "points": 34.8,
+                "points": 120.96,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 5,
               "team_label": "White Ice",
-              "points": 48.78
+              "points": 141.36
             }
           }
         ],
@@ -32491,7 +32487,7 @@
             "matchup_id": 1,
             "roster_id": 1,
             "team_label": "It’s Herbie Hancock",
-            "points": 16.8,
+            "points": 83.0,
             "custom_points": null,
             "players": [
               "11566",
@@ -32554,27 +32550,27 @@
               "11576": 0.0,
               "11624": 8.5,
               "11625": 0.0,
-              "11643": 0.0,
-              "12495": 0.0,
+              "11643": 2.4,
+              "12495": 5.6,
               "12498": 0.0,
-              "12501": 7.9,
+              "12501": 25.6,
               "12529": 0.0,
-              "12533": 2.7,
+              "12533": 11.9,
               "12542": 0.0,
               "13281": 5.8,
-              "13296": 0.0,
+              "13296": 11.0,
               "13302": 0.0,
               "13305": 0.0,
               "13347": 0.0,
-              "13349": 0.0,
-              "13394": 0.0,
+              "13349": 4.7,
+              "13394": 2.5,
               "13402": 0.0,
-              "13411": 0.0,
-              "13421": 0.0,
+              "13411": 11.9,
+              "13421": 14.1,
               "8136": 0.0,
               "9229": 0.0,
-              "9756": 0.0,
-              "9758": 0.0
+              "9756": 6.1,
+              "9758": 11.82
             },
             "starters_points": {},
             "display": {
@@ -32641,7 +32637,7 @@
             "matchup_id": 3,
             "roster_id": 2,
             "team_label": "Washington Monument",
-            "points": 18.26,
+            "points": 60.36,
             "custom_points": null,
             "players": [
               "12472",
@@ -32700,31 +32696,31 @@
               "9754"
             ],
             "players_points": {
-              "12472": 1.2,
-              "12491": 0.0,
-              "12492": 0.0,
-              "12496": 0.0,
-              "12504": 0.0,
-              "12509": 0.0,
+              "12472": 1.3,
+              "12491": 1.6,
+              "12492": 31.5,
+              "12496": 8.5,
+              "12504": 1.2,
+              "12509": 2.9,
               "12517": 0.0,
               "12718": 6.3,
               "13276": 0.0,
               "13282": 1.4,
               "13289": 0.0,
-              "13294": 0.0,
-              "13297": 0.0,
+              "13294": 5.1,
+              "13297": 25.4,
               "13322": 0.0,
-              "13338": 0.0,
+              "13338": 3.9,
               "13413": 3.5,
               "13417": 0.0,
               "13424": 0.0,
               "6904": 0.0,
-              "7523": 11.96,
-              "8210": 0.0,
+              "7523": 8.56,
+              "8210": 3.2,
               "8676": 0.0,
               "9487": 0.0,
               "9504": 0.0,
-              "9754": 0.0
+              "9754": 3.9
             },
             "starters_points": {},
             "display": {
@@ -32791,7 +32787,7 @@
             "matchup_id": 3,
             "roster_id": 3,
             "team_label": "Laporta Potty",
-            "points": 38.82,
+            "points": 122.96,
             "custom_points": null,
             "players": [
               "10218",
@@ -32846,29 +32842,29 @@
               "9506"
             ],
             "players_points": {
-              "10218": 0.0,
-              "10859": 3.4,
-              "11584": 14.9,
+              "10218": 12.3,
+              "10859": 5.3,
+              "11584": 20.8,
               "11655": 0.0,
-              "13150": 0.0,
+              "13150": 11.0,
               "13269": 0.0,
-              "2216": 4.7,
-              "2449": 1.5,
+              "2216": 9.4,
+              "2449": 6.0,
               "4046": 13.2,
-              "4147": 3.8,
-              "4993": 0.0,
+              "4147": 4.7,
+              "4993": 2.2,
               "5995": 0.0,
-              "6804": 6.12,
+              "6804": 23.76,
               "6813": 0.0,
-              "6819": 0.0,
-              "7525": 0.0,
+              "6819": 4.9,
+              "7525": 16.0,
               "8110": 0.0,
-              "8112": 2.7,
-              "8121": 0.0,
-              "9501": 0.0,
-              "9502": 0.0,
+              "8112": 22.8,
+              "8121": 3.9,
+              "9501": 12.6,
+              "9502": 6.5,
               "9506": 0.0,
-              "9509": 1.7
+              "9509": 14.2
             },
             "starters_points": {},
             "display": {
@@ -32931,7 +32927,7 @@
             "matchup_id": 2,
             "roster_id": 4,
             "team_label": "Puka Troopas",
-            "points": 52.02,
+            "points": 133.92,
             "custom_points": null,
             "players": [
               "11603",
@@ -32994,24 +32990,24 @@
               "11610": 0.0,
               "11631": 0.0,
               "12457": 0.0,
-              "12519": 1.4,
+              "12519": 8.5,
               "12530": 0.0,
-              "13279": 28.4,
+              "13279": 30.7,
               "13293": 0.0,
-              "13345": 0.0,
+              "13345": 16.3,
               "1373": 0.0,
-              "4033": 1.0,
-              "4035": 0.0,
+              "4033": 8.8,
+              "4035": 1.5,
               "4037": 4.4,
               "4039": 0.0,
               "5870": 0.0,
-              "5967": 4.5,
+              "5967": 11.7,
               "7571": 0.0,
-              "7594": 0.0,
+              "7594": 13.2,
               "8111": 9.8,
-              "8132": 0.0,
+              "8132": 20.8,
               "8155": 0.0,
-              "8183": 13.32,
+              "8183": 28.32,
               "8698": 0.0,
               "9480": 0.0,
               "9493": 0.0
@@ -33081,7 +33077,7 @@
             "matchup_id": 6,
             "roster_id": 5,
             "team_label": "White Ice",
-            "points": 48.78,
+            "points": 141.36,
             "custom_points": null,
             "players": [
               "10213",
@@ -33141,27 +33137,27 @@
             ],
             "players_points": {
               "10213": 0.0,
-              "10236": 0.0,
-              "11560": 1.08,
-              "11577": 0.0,
+              "10236": 14.1,
+              "11560": 21.16,
+              "11577": 3.1,
               "11586": 13.0,
-              "11620": 1.5,
+              "11620": 29.9,
               "12467": 0.0,
               "12497": 0.0,
-              "12499": 0.0,
-              "13288": 0.0,
-              "13317": 3.0,
+              "12499": 10.4,
+              "13288": 0.4,
+              "13317": 5.7,
               "1466": 6.4,
               "3294": 0.0,
-              "5001": 0.0,
+              "5001": 1.5,
               "7002": 0.3,
               "7049": 0.0,
-              "7564": 14.8,
-              "7569": 0.0,
-              "8134": 0.0,
-              "8148": 0.0,
-              "9221": 7.8,
-              "9224": 4.2,
+              "7564": 29.2,
+              "7569": 4.5,
+              "8134": 20.0,
+              "8148": 3.4,
+              "9221": 23.5,
+              "9224": 10.3,
               "9225": 0.0,
               "9486": 0.0,
               "9757": 0.0
@@ -33231,7 +33227,7 @@
             "matchup_id": 4,
             "roster_id": 6,
             "team_label": "andrewwelle",
-            "points": 16.8,
+            "points": 114.38,
             "custom_points": null,
             "players": [
               "11628",
@@ -33290,22 +33286,22 @@
               "8146"
             ],
             "players_points": {
-              "11628": 0.0,
+              "11628": 8.8,
               "11638": 0.0,
-              "1166": 0.0,
-              "11834": 4.2,
+              "1166": 21.68,
+              "11834": 12.0,
               "12483": 0.0,
-              "12506": 4.7,
+              "12506": 11.1,
               "12508": 0.0,
               "12527": 0.0,
-              "12534": 2.7,
+              "12534": 6.8,
               "13075": 0.0,
               "13353": 0.0,
-              "1479": 13.2,
-              "4034": 9.4,
+              "1479": 22.9,
+              "4034": 24.8,
               "4137": 0.0,
-              "4199": 0.0,
-              "4217": 0.0,
+              "4199": 16.8,
+              "4217": 14.8,
               "5854": 0.0,
               "5872": 0.0,
               "6803": 0.0,
@@ -33313,7 +33309,7 @@
               "7588": 0.0,
               "8119": 0.0,
               "8122": 0.0,
-              "8135": 0.0,
+              "8135": 9.6,
               "8146": 0.0
             },
             "starters_points": {},
@@ -33381,7 +33377,7 @@
             "matchup_id": 5,
             "roster_id": 7,
             "team_label": "Commish is a bitch",
-            "points": 34.6,
+            "points": 109.96,
             "custom_points": null,
             "players": [
               "10222",
@@ -33444,26 +33440,26 @@
               "11559": 0.0,
               "11632": 4.7,
               "11637": 0.0,
-              "12474": 0.0,
+              "12474": 7.9,
               "12518": 0.0,
-              "12526": 0.0,
+              "12526": 22.4,
               "12535": 10.8,
               "12545": 0.0,
               "12547": 0.0,
-              "13264": 0.0,
+              "13264": 2.4,
               "13275": 0.0,
               "13277": 0.0,
-              "13298": 13.6,
-              "13311": 0.0,
-              "13414": 0.0,
+              "13298": 17.4,
+              "13311": 9.9,
+              "13414": 4.1,
               "13533": 0.0,
-              "4663": 1.8,
-              "4892": 12.1,
+              "4663": 5.2,
+              "4892": 19.36,
               "7567": 0.0,
-              "8167": 4.2,
+              "8167": 20.3,
               "8205": 0.0,
-              "8408": 0.0,
-              "9479": 0.0,
+              "8408": 11.5,
+              "9479": 6.4,
               "9488": 0.0
             },
             "starters_points": {},
@@ -33531,7 +33527,7 @@
             "matchup_id": 6,
             "roster_id": 8,
             "team_label": "Shedeur? Hardly know her!",
-            "points": 34.8,
+            "points": 120.96,
             "custom_points": null,
             "players": [
               "11435",
@@ -33593,23 +33589,23 @@
               "11435": 0.0,
               "11564": 0.0,
               "11581": 0.0,
-              "11630": 0.0,
-              "11646": 0.0,
+              "11630": 4.1,
+              "11646": 2.0,
               "12484": 0.0,
-              "12514": 2.5,
+              "12514": 9.7,
               "12521": 0.0,
-              "12524": 10.8,
+              "12524": 20.86,
               "12531": 0.0,
               "13270": 0.0,
               "13301": 0.0,
               "13346": 2.9,
               "6786": 0.0,
-              "6794": 0.0,
-              "6797": -0.4,
-              "7611": 0.0,
+              "6794": 40.9,
+              "6797": 4.96,
+              "7611": 15.6,
               "8125": 0.0,
-              "8130": 0.0,
-              "8131": 9.2,
+              "8130": 12.4,
+              "8131": 18.7,
               "8142": 0.0,
               "8150": 2.5,
               "8151": 19.0,
@@ -33681,7 +33677,7 @@
             "matchup_id": 5,
             "roster_id": 9,
             "team_label": "off",
-            "points": 37.1,
+            "points": 52.0,
             "custom_points": null,
             "players": [
               "10219",
@@ -33740,26 +33736,26 @@
             "players_points": {
               "10219": 3.2,
               "10229": 9.2,
-              "11557": 0.0,
-              "11565": 7.96,
-              "11583": 0.0,
-              "12489": 0.0,
+              "11557": 9.8,
+              "11565": 14.02,
+              "11583": 2.8,
+              "12489": 17.6,
               "12493": 0.0,
-              "12507": 3.8,
-              "12634": 3.1,
+              "12507": 4.9,
+              "12634": 6.9,
               "13272": 0.0,
-              "13285": 1.6,
+              "13285": 4.4,
               "13330": 0.0,
-              "13405": 0.0,
+              "13405": 3.1,
               "3257": 0.0,
               "3321": 0.0,
-              "3634": 1.5,
-              "6130": 11.3,
-              "7553": 6.1,
+              "3634": 2.8,
+              "6130": 11.2,
+              "7553": 7.4,
               "8137": 0.0,
               "8144": 1.9,
               "8154": 0.0,
-              "8172": 0.0,
+              "8172": 4.0,
               "8188": 0.0,
               "9226": 0.0
             },
@@ -33826,7 +33822,7 @@
             "matchup_id": 4,
             "roster_id": 10,
             "team_label": "Goin in Ra",
-            "points": 36.16,
+            "points": 89.4,
             "custom_points": null,
             "players": [
               "11626",
@@ -33884,10 +33880,10 @@
             ],
             "players_points": {
               "11626": 0.0,
-              "11729": 2.6,
+              "11729": 6.4,
               "11783": 0.0,
               "12490": 0.0,
-              "12522": 13.06,
+              "12522": 26.1,
               "12536": 0.0,
               "13286": 0.0,
               "13337": 6.0,
@@ -33896,17 +33892,17 @@
               "4881": 0.0,
               "4943": 0.0,
               "4950": 0.0,
-              "5844": 0.0,
-              "5846": 0.0,
+              "5844": 10.8,
+              "5846": 9.9,
               "5848": 0.0,
               "5927": 0.0,
-              "5947": 9.0,
-              "6790": 1.1,
-              "7547": 4.6,
-              "7600": 0.0,
+              "5947": 17.3,
+              "6790": 3.5,
+              "7547": 12.1,
+              "7600": 12.8,
               "8126": 0.0,
-              "9484": 2.4,
-              "9511": -0.2
+              "9484": 3.7,
+              "9511": 1.8
             },
             "starters_points": {},
             "display": {
@@ -33971,7 +33967,7 @@
             "matchup_id": 2,
             "roster_id": 11,
             "team_label": "MOJO",
-            "points": 8.6,
+            "points": 95.98,
             "custom_points": null,
             "players": [
               "10226",
@@ -34030,30 +34026,30 @@
               "9482"
             ],
             "players_points": {
-              "10226": 2.8,
-              "11563": 0.0,
+              "10226": 7.5,
+              "11563": 22.42,
               "11575": 0.0,
               "11604": 0.0,
-              "12469": 9.3,
+              "12469": 10.1,
               "12481": 0.0,
               "12502": 0.0,
-              "13320": 0.8,
+              "13320": 4.2,
               "2133": 0.0,
-              "3214": 0.0,
-              "4177": 0.0,
-              "4984": 0.0,
+              "3214": 11.3,
+              "4177": 9.2,
+              "4984": 21.68,
               "5045": 0.0,
-              "5850": 5.8,
+              "5850": 10.7,
               "5859": 0.0,
-              "5892": 0.0,
-              "6039": 0.0,
-              "6783": 0.0,
+              "5892": 7.9,
+              "6039": 2.7,
+              "6783": 9.2,
               "6801": 0.0,
-              "7021": 0.0,
-              "7526": 0.0,
-              "8138": 0.0,
-              "8228": 0.0,
-              "9228": 0.0,
+              "7021": 0.3,
+              "7526": 10.6,
+              "8138": 14.3,
+              "8228": 11.7,
+              "9228": 20.2,
               "9482": 0.0
             },
             "starters_points": {},
@@ -34121,12 +34117,11 @@
             "matchup_id": 1,
             "roster_id": 12,
             "team_label": "gullickson",
-            "points": 23.4,
+            "points": 97.54,
             "custom_points": null,
             "players": [
               "10232",
               "11237",
-              "11608",
               "11618",
               "11635",
               "11647",
@@ -34164,7 +34159,6 @@
             "bench": [
               "10232",
               "11237",
-              "11608",
               "11618",
               "11647",
               "12487",
@@ -34182,27 +34176,26 @@
             "players_points": {
               "10232": 0.0,
               "11237": 0.0,
-              "11608": 0.0,
               "11618": 0.0,
-              "11635": 9.5,
+              "11635": 17.2,
               "11647": 0.0,
               "12487": 0.0,
-              "12512": 2.4,
-              "13274": 0.0,
+              "12512": 10.4,
+              "13274": 1.3,
               "13278": 8.6,
               "13287": 0.0,
-              "2505": 0.0,
-              "3163": 7.56,
+              "2505": 12.1,
+              "3163": 15.32,
               "421": 10.24,
               "4454": 0.0,
-              "4866": 0.0,
-              "4983": 0.0,
+              "4866": 23.8,
+              "4983": 7.5,
               "5012": 0.0,
               "5022": 0.0,
-              "5906": 0.0,
-              "6770": 6.2,
-              "7543": 5.3,
-              "7812": 0.0,
+              "5906": 3.0,
+              "6770": 10.24,
+              "7543": 13.4,
+              "7812": 1.6,
               "9508": 0.0,
               "9997": 0.0
             },
@@ -34211,7 +34204,6 @@
               "players": [
                 "Michael Wilson",
                 "Jacob Saylors",
-                "Isaiah Williams",
                 "Jalen McMillan",
                 "Ladd McConkey",
                 "Kimani Vidal",
@@ -34249,7 +34241,6 @@
               "bench": [
                 "Michael Wilson",
                 "Jacob Saylors",
-                "Isaiah Williams",
                 "Jalen McMillan",
                 "Kimani Vidal",
                 "Terrance Ferguson",
@@ -43449,13 +43440,49 @@
             "waiver_budget": [],
             "settings": {},
             "metadata": {}
+          },
+          {
+            "week": 13,
+            "transaction_id": "1435393268383760384",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1796586932802,
+            "created_at": "2026-12-06T19:55:32.802000Z",
+            "status_updated": 1796586932802,
+            "status_updated_at": "2026-12-06T19:55:32.802000Z",
+            "creator_user_id": "471744678006353920",
+            "roster_ids": [
+              12
+            ],
+            "team_labels": [
+              "gullickson"
+            ],
+            "consenter_ids": [
+              12
+            ],
+            "consenter_team_labels": [
+              "gullickson"
+            ],
+            "adds": [],
+            "drops": [
+              {
+                "player_id": "11608",
+                "player_name": "Isaiah Williams",
+                "roster_id": 12,
+                "team_label": "gullickson"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
           }
         ],
         "counts": {
-          "transactions": 7,
+          "transactions": 8,
           "trades": 0,
           "waivers": 0,
-          "free_agent_moves": 7
+          "free_agent_moves": 8
         }
       }
     },
@@ -52493,6 +52520,42 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 13,
+        "transaction_id": "1435393268383760384",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796586932802,
+        "created_at": "2026-12-06T19:55:32.802000Z",
+        "status_updated": 1796586932802,
+        "status_updated_at": "2026-12-06T19:55:32.802000Z",
+        "creator_user_id": "471744678006353920",
+        "roster_ids": [
+          12
+        ],
+        "team_labels": [
+          "gullickson"
+        ],
+        "consenter_ids": [
+          12
+        ],
+        "consenter_team_labels": [
+          "gullickson"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "11608",
+            "player_name": "Isaiah Williams",
+            "roster_id": 12,
+            "team_label": "gullickson"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "trades": [
@@ -61501,22 +61564,58 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 13,
+        "transaction_id": "1435393268383760384",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796586932802,
+        "created_at": "2026-12-06T19:55:32.802000Z",
+        "status_updated": 1796586932802,
+        "status_updated_at": "2026-12-06T19:55:32.802000Z",
+        "creator_user_id": "471744678006353920",
+        "roster_ids": [
+          12
+        ],
+        "team_labels": [
+          "gullickson"
+        ],
+        "consenter_ids": [
+          12
+        ],
+        "consenter_team_labels": [
+          "gullickson"
+        ],
+        "adds": [],
+        "drops": [
+          {
+            "player_id": "11608",
+            "player_name": "Isaiah Williams",
+            "roster_id": 12,
+            "team_label": "gullickson"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "counts": {
       "weeks": 13,
-      "transactions": 207,
+      "transactions": 208,
       "trades": 19,
       "waivers": 48,
-      "free_agent_moves": 139,
+      "free_agent_moves": 140,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 139,
+        "free_agent": 140,
         "trade": 19,
         "waiver": 48
       },
       "by_status": {
-        "complete": 190,
+        "complete": 191,
         "failed": 17
       }
     }
@@ -65557,7 +65656,6 @@
       "hunter henry": "3214",
       "isaac teslaa": "12535",
       "isaiah likely": "8131",
-      "isaiah williams": "11608",
       "isiah pacheco": "8205",
       "j.j. mccarthy": "11565",
       "j.k. dobbins": "6806",

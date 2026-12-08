@@ -9168,13 +9168,49 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 13,
+          "transaction_id": "1435393268383760384",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796586932802,
+          "created_at": "2026-12-06T19:55:32.802000Z",
+          "status_updated": 1796586932802,
+          "status_updated_at": "2026-12-06T19:55:32.802000Z",
+          "creator_user_id": "471744678006353920",
+          "roster_ids": [
+            12
+          ],
+          "team_labels": [
+            "gullickson"
+          ],
+          "consenter_ids": [
+            12
+          ],
+          "consenter_team_labels": [
+            "gullickson"
+          ],
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "11608",
+              "player_name": "Isaiah Williams",
+              "roster_id": 12,
+              "team_label": "gullickson"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
         }
       ],
       "counts": {
-        "transactions": 7,
+        "transactions": 8,
         "trades": 0,
         "waivers": 0,
-        "free_agent_moves": 7
+        "free_agent_moves": 8
       }
     }
   },
@@ -18212,6 +18248,42 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 13,
+      "transaction_id": "1435393268383760384",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796586932802,
+      "created_at": "2026-12-06T19:55:32.802000Z",
+      "status_updated": 1796586932802,
+      "status_updated_at": "2026-12-06T19:55:32.802000Z",
+      "creator_user_id": "471744678006353920",
+      "roster_ids": [
+        12
+      ],
+      "team_labels": [
+        "gullickson"
+      ],
+      "consenter_ids": [
+        12
+      ],
+      "consenter_team_labels": [
+        "gullickson"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "11608",
+          "player_name": "Isaiah Williams",
+          "roster_id": 12,
+          "team_label": "gullickson"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -27220,22 +27292,58 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 13,
+      "transaction_id": "1435393268383760384",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796586932802,
+      "created_at": "2026-12-06T19:55:32.802000Z",
+      "status_updated": 1796586932802,
+      "status_updated_at": "2026-12-06T19:55:32.802000Z",
+      "creator_user_id": "471744678006353920",
+      "roster_ids": [
+        12
+      ],
+      "team_labels": [
+        "gullickson"
+      ],
+      "consenter_ids": [
+        12
+      ],
+      "consenter_team_labels": [
+        "gullickson"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "11608",
+          "player_name": "Isaiah Williams",
+          "roster_id": 12,
+          "team_label": "gullickson"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 13,
-    "transactions": 207,
+    "transactions": 208,
     "trades": 19,
     "waivers": 48,
-    "free_agent_moves": 139,
+    "free_agent_moves": 140,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 139,
+      "free_agent": 140,
       "trade": 19,
       "waiver": 48
     },
     "by_status": {
-      "complete": 190,
+      "complete": 191,
       "failed": 17
     }
   }
