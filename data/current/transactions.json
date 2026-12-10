@@ -9215,12 +9215,92 @@
     },
     "14": {
       "week": 14,
-      "transactions": [],
+      "transactions": [
+        {
+          "week": 14,
+          "transaction_id": "1436421535035318272",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796832090675,
+          "created_at": "2026-12-09T16:01:30.675000Z",
+          "status_updated": 1796832090675,
+          "status_updated_at": "2026-12-09T16:01:30.675000Z",
+          "creator_user_id": "471424563457028096",
+          "roster_ids": [
+            5
+          ],
+          "team_labels": [
+            "White Ice"
+          ],
+          "consenter_ids": [
+            5
+          ],
+          "consenter_team_labels": [
+            "White Ice"
+          ],
+          "adds": [
+            {
+              "player_id": "11579",
+              "player_name": "Audric Estime",
+              "roster_id": 5,
+              "team_label": "White Ice"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "7002",
+              "player_name": "Juwan Johnson",
+              "roster_id": 5,
+              "team_label": "White Ice"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
+        },
+        {
+          "week": 14,
+          "transaction_id": "1436428306357424128",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796833705085,
+          "created_at": "2026-12-09T16:28:25.085000Z",
+          "status_updated": 1796833705085,
+          "status_updated_at": "2026-12-09T16:28:25.085000Z",
+          "creator_user_id": "471744678006353920",
+          "roster_ids": [
+            12
+          ],
+          "team_labels": [
+            "gullickson"
+          ],
+          "consenter_ids": [
+            12
+          ],
+          "consenter_team_labels": [
+            "gullickson"
+          ],
+          "adds": [
+            {
+              "player_id": "12520",
+              "player_name": "Xavier Restrepo",
+              "roster_id": 12,
+              "team_label": "gullickson"
+            }
+          ],
+          "drops": [],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
+        }
+      ],
       "counts": {
-        "transactions": 0,
+        "transactions": 2,
         "trades": 0,
         "waivers": 0,
-        "free_agent_moves": 0
+        "free_agent_moves": 2
       }
     }
   },
@@ -18294,6 +18374,85 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1436421535035318272",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796832090675,
+      "created_at": "2026-12-09T16:01:30.675000Z",
+      "status_updated": 1796832090675,
+      "status_updated_at": "2026-12-09T16:01:30.675000Z",
+      "creator_user_id": "471424563457028096",
+      "roster_ids": [
+        5
+      ],
+      "team_labels": [
+        "White Ice"
+      ],
+      "consenter_ids": [
+        5
+      ],
+      "consenter_team_labels": [
+        "White Ice"
+      ],
+      "adds": [
+        {
+          "player_id": "11579",
+          "player_name": "Audric Estime",
+          "roster_id": 5,
+          "team_label": "White Ice"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "7002",
+          "player_name": "Juwan Johnson",
+          "roster_id": 5,
+          "team_label": "White Ice"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1436428306357424128",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796833705085,
+      "created_at": "2026-12-09T16:28:25.085000Z",
+      "status_updated": 1796833705085,
+      "status_updated_at": "2026-12-09T16:28:25.085000Z",
+      "creator_user_id": "471744678006353920",
+      "roster_ids": [
+        12
+      ],
+      "team_labels": [
+        "gullickson"
+      ],
+      "consenter_ids": [
+        12
+      ],
+      "consenter_team_labels": [
+        "gullickson"
+      ],
+      "adds": [
+        {
+          "player_id": "12520",
+          "player_name": "Xavier Restrepo",
+          "roster_id": 12,
+          "team_label": "gullickson"
+        }
+      ],
+      "drops": [],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -27338,22 +27497,101 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1436421535035318272",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796832090675,
+      "created_at": "2026-12-09T16:01:30.675000Z",
+      "status_updated": 1796832090675,
+      "status_updated_at": "2026-12-09T16:01:30.675000Z",
+      "creator_user_id": "471424563457028096",
+      "roster_ids": [
+        5
+      ],
+      "team_labels": [
+        "White Ice"
+      ],
+      "consenter_ids": [
+        5
+      ],
+      "consenter_team_labels": [
+        "White Ice"
+      ],
+      "adds": [
+        {
+          "player_id": "11579",
+          "player_name": "Audric Estime",
+          "roster_id": 5,
+          "team_label": "White Ice"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "7002",
+          "player_name": "Juwan Johnson",
+          "roster_id": 5,
+          "team_label": "White Ice"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1436428306357424128",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796833705085,
+      "created_at": "2026-12-09T16:28:25.085000Z",
+      "status_updated": 1796833705085,
+      "status_updated_at": "2026-12-09T16:28:25.085000Z",
+      "creator_user_id": "471744678006353920",
+      "roster_ids": [
+        12
+      ],
+      "team_labels": [
+        "gullickson"
+      ],
+      "consenter_ids": [
+        12
+      ],
+      "consenter_team_labels": [
+        "gullickson"
+      ],
+      "adds": [
+        {
+          "player_id": "12520",
+          "player_name": "Xavier Restrepo",
+          "roster_id": 12,
+          "team_label": "gullickson"
+        }
+      ],
+      "drops": [],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 14,
-    "transactions": 208,
+    "transactions": 210,
     "trades": 19,
     "waivers": 48,
-    "free_agent_moves": 140,
+    "free_agent_moves": 142,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 140,
+      "free_agent": 142,
       "trade": 19,
       "waiver": 48
     },
     "by_status": {
-      "complete": 191,
+      "complete": 193,
       "failed": 17
     }
   }

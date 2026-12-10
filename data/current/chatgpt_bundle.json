@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-08T22:27:25.226594Z",
+    "generated_at": "2026-12-10T01:33:17.771442Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -89,7 +89,7 @@
       "trade_review_days": 0,
       "bench_lock": 1,
       "offseason_adds": 0,
-      "leg": 13,
+      "leg": 14,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
       "daily_waivers_last_ran": 9
@@ -220,7 +220,7 @@
       "league_season": "2026",
       "previous_season": "2025",
       "season_start_date": "2026-09-09",
-      "display_week": 13,
+      "display_week": 14,
       "league_create_season": "2027",
       "season_has_scores": true
     }
@@ -1644,6 +1644,7 @@
         "10236",
         "11560",
         "11577",
+        "11579",
         "11586",
         "11620",
         "12467",
@@ -1654,7 +1655,6 @@
         "1466",
         "3294",
         "5001",
-        "7002",
         "7049",
         "7564",
         "7569",
@@ -1681,6 +1681,7 @@
         "10213",
         "10236",
         "11577",
+        "11579",
         "12467",
         "12497",
         "12499",
@@ -1688,7 +1689,6 @@
         "13317",
         "3294",
         "5001",
-        "7002",
         "7049",
         "9224",
         "9757"
@@ -1709,6 +1709,7 @@
           "Dalton Kincaid",
           "Caleb Williams",
           "Will Shipley",
+          "Audric Estime",
           "Blake Corum",
           "Rome Odunze",
           "Jordan James",
@@ -1719,7 +1720,6 @@
           "Travis Kelce",
           "Dak Prescott",
           "Dalton Schultz",
-          "Juwan Johnson",
           "Jauan Jennings",
           "Ja'Marr Chase",
           "Nico Collins",
@@ -1746,6 +1746,7 @@
           "Tre Tucker",
           "Dalton Kincaid",
           "Will Shipley",
+          "Audric Estime",
           "Jordan James",
           "Tory Horton",
           "Elic Ayomanor",
@@ -1753,7 +1754,6 @@
           "Ted Hurst III",
           "Dak Prescott",
           "Dalton Schultz",
-          "Juwan Johnson",
           "Jauan Jennings",
           "Chase Brown",
           "Kendre Miller"
@@ -1815,10 +1815,10 @@
       ],
       "starters": [
         "1166",
-        "7588",
+        "12527",
         "4034",
         "11628",
-        "8135",
+        "8146",
         "4217",
         "12506",
         "4199",
@@ -1828,7 +1828,6 @@
         "11834",
         "12483",
         "12508",
-        "12527",
         "13075",
         "1479",
         "4137",
@@ -1836,9 +1835,10 @@
         "5872",
         "6803",
         "6806",
+        "7588",
         "8119",
         "8122",
-        "8146"
+        "8135"
       ],
       "reserve": [
         "11638",
@@ -1880,10 +1880,10 @@
         ],
         "starters": [
           "Kirk Cousins",
-          "Javonte Williams",
+          "Ashton Jeanty",
           "Christian McCaffrey",
           "Marvin Harrison Jr.",
-          "Treylon Burks",
+          "Garrett Wilson",
           "George Kittle",
           "Harold Fannin Jr.",
           "Aaron Jones Sr.",
@@ -1893,7 +1893,6 @@
           "Devaughn Vele",
           "Jack Bech",
           "Jaxson Dart",
-          "Ashton Jeanty",
           "Myles Price",
           "Keenan Allen",
           "James Conner",
@@ -1901,9 +1900,10 @@
           "Deebo Samuel Sr.",
           "Brandon Aiyuk",
           "J.K. Dobbins",
+          "Javonte Williams",
           "Jahan Dotson",
           "Zonovan Knight",
-          "Garrett Wilson"
+          "Treylon Burks"
         ],
         "reserve": [
           "Ricky Pearsall",
@@ -1966,7 +1966,7 @@
         "12474",
         "8167",
         "12526",
-        "9479",
+        "12518",
         "13298",
         "11632",
         "9488"
@@ -1974,7 +1974,6 @@
       "bench": [
         "11559",
         "11637",
-        "12518",
         "12535",
         "12545",
         "12547",
@@ -1985,7 +1984,8 @@
         "13414",
         "13533",
         "4663",
-        "7567"
+        "7567",
+        "9479"
       ],
       "reserve": [
         "10222",
@@ -2031,7 +2031,7 @@
           "Woody Marks",
           "Christian Watson",
           "Tetairoa McMillan",
-          "Darnell Washington",
+          "Tyler Warren",
           "KC Concepcion Jr.",
           "Malik Nabers",
           "Jaxon Smith-Njigba"
@@ -2039,7 +2039,6 @@
         "bench": [
           "Michael Penix Jr.",
           "Keon Coleman",
-          "Tyler Warren",
           "Isaac TeSlaa",
           "Tyler Shough",
           "Kyle Williams",
@@ -2050,7 +2049,8 @@
           "Kaelon Black",
           "Barion Brown",
           "Austin Ekeler",
-          "Kenny Gainwell"
+          "Kenny Gainwell",
+          "Darnell Washington"
         ],
         "reserve": [
           "Jayden Reed",
@@ -2258,19 +2258,18 @@
       ],
       "starters": [
         "11557",
-        "10219",
+        "12489",
         "12507",
-        "8137",
+        "8144",
         "10229",
         "7553",
-        "8144",
+        "10219",
         "13285",
-        "6130"
+        "8172"
       ],
       "bench": [
         "11565",
         "11583",
-        "12489",
         "12493",
         "12634",
         "13272",
@@ -2279,8 +2278,9 @@
         "3257",
         "3321",
         "3634",
-        "8154",
-        "8172"
+        "6130",
+        "8137",
+        "8154"
       ],
       "reserve": [
         "8188",
@@ -2321,19 +2321,18 @@
         ],
         "starters": [
           "Joe Milton",
-          "Chris Rodriguez Jr.",
+          "RJ Harvey",
           "Omarion Hampton",
-          "George Pickens",
+          "Chris Olave",
           "Rashee Rice",
           "Kyle Pitts Sr.",
-          "Chris Olave",
+          "Chris Rodriguez Jr.",
           "Malachi Fields",
-          "Devin Singletary"
+          "Greg Dulcich"
         ],
         "bench": [
           "J.J. McCarthy",
           "Jonathon Brooks",
-          "RJ Harvey",
           "Oronde Gadsden",
           "Jordan Watkins",
           "Carson Beck",
@@ -2342,8 +2341,9 @@
           "Jacoby Brissett",
           "Tyreek Hill",
           "Kalif Raymond",
-          "Brian Robinson Jr.",
-          "Greg Dulcich"
+          "Devin Singletary",
+          "George Pickens",
+          "Brian Robinson Jr."
         ],
         "reserve": [
           "Tyquan Thornton",
@@ -2675,6 +2675,7 @@
         "11647",
         "12487",
         "12512",
+        "12520",
         "13274",
         "13278",
         "13287",
@@ -2694,7 +2695,7 @@
         "9997"
       ],
       "starters": [
-        "6770",
+        "3163",
         "12512",
         "4866",
         "4983",
@@ -2705,29 +2706,30 @@
         "13274"
       ],
       "bench": [
-        "10232",
         "11237",
         "11618",
         "11647",
         "12487",
+        "12520",
         "13278",
-        "3163",
         "421",
         "4454",
         "5012",
         "5022",
         "5906",
+        "6770",
         "7812",
         "9508"
       ],
       "reserve": [
+        "10232",
         "13287"
       ],
       "taxi": [],
-      "player_count": 24,
+      "player_count": 25,
       "starter_count": 9,
       "bench_count": 14,
-      "reserve_count": 1,
+      "reserve_count": 2,
       "taxi_count": 0,
       "display": {
         "players": [
@@ -2738,6 +2740,7 @@
           "Kimani Vidal",
           "Terrance Ferguson",
           "Quinshon Judkins",
+          "Xavier Restrepo",
           "Germie Bernard",
           "Max Klare",
           "Jeremiyah Love",
@@ -2757,7 +2760,7 @@
           "Zay Flowers"
         ],
         "starters": [
-          "Joe Burrow",
+          "Jared Goff",
           "Quinshon Judkins",
           "Saquon Barkley",
           "DJ Moore",
@@ -2768,22 +2771,23 @@
           "Germie Bernard"
         ],
         "bench": [
-          "Michael Wilson",
           "Jacob Saylors",
           "Jalen McMillan",
           "Kimani Vidal",
           "Terrance Ferguson",
+          "Xavier Restrepo",
           "Max Klare",
-          "Jared Goff",
           "Matthew Stafford",
           "Kendrick Bourne",
           "Mark Andrews",
           "Dallas Goedert",
           "Dawson Knox",
+          "Joe Burrow",
           "Simi Fehoko",
           "Tyjae Spears"
         ],
         "reserve": [
+          "Michael Wilson",
           "Jeremiyah Love"
         ],
         "taxi": []
@@ -3024,8 +3028,8 @@
         "fantasy_positions": [
           "QB"
         ],
-        "status": "Active",
-        "injury_status": "Out",
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 2,
         "age": 26,
         "depth_chart_position": "QB",
@@ -3042,7 +3046,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "QB",
@@ -3110,7 +3114,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "QB",
@@ -3167,6 +3171,23 @@
         "depth_chart_position": "RB",
         "search_rank": 686
       },
+      "11579": {
+        "player_id": "11579",
+        "name": "Audric Estime",
+        "first_name": "Audric",
+        "last_name": "Estime",
+        "team": "NO",
+        "position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 2,
+        "age": 23,
+        "depth_chart_position": "RB",
+        "search_rank": 190
+      },
       "11581": {
         "player_id": "11581",
         "name": "MarShawn Lloyd",
@@ -3178,7 +3199,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3263,7 +3284,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 23,
         "depth_chart_position": "TE",
@@ -3433,7 +3454,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 23,
         "depth_chart_position": "LWR",
@@ -3467,7 +3488,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 2,
         "age": 23,
         "depth_chart_position": "LWR",
@@ -3535,7 +3556,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Doubtful",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3722,7 +3743,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "RB",
@@ -3807,7 +3828,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RB",
@@ -3843,7 +3864,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 1,
-        "age": 23,
+        "age": 24,
         "depth_chart_position": "SWR",
         "search_rank": 172
       },
@@ -4011,7 +4032,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "TE",
@@ -4062,7 +4083,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -4152,6 +4173,23 @@
         "age": 22,
         "depth_chart_position": "RWR",
         "search_rank": 40
+      },
+      "12520": {
+        "player_id": "12520",
+        "name": "Xavier Restrepo",
+        "first_name": "Xavier",
+        "last_name": "Restrepo",
+        "team": "TEN",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 1,
+        "age": 24,
+        "depth_chart_position": "SWR",
+        "search_rank": 633
       },
       "12521": {
         "player_id": "12521",
@@ -4573,7 +4611,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "QB",
@@ -4590,7 +4628,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
@@ -4708,8 +4746,8 @@
         "fantasy_positions": [
           "RB"
         ],
-        "status": "Active",
-        "injury_status": "Out",
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "RB",
@@ -4760,7 +4798,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "QB",
@@ -4845,7 +4883,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
@@ -4879,7 +4917,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "RB",
@@ -4947,7 +4985,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
@@ -5049,7 +5087,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "LWR",
@@ -5253,7 +5291,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 25,
         "depth_chart_position": "RB",
@@ -5270,7 +5308,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Doubtful",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
@@ -5321,7 +5359,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 13,
         "age": 34,
         "depth_chart_position": "RWR",
@@ -5355,7 +5393,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 12,
         "age": 33,
         "depth_chart_position": "LWR",
@@ -5389,7 +5427,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 11,
         "age": 34,
         "depth_chart_position": "TE",
@@ -5508,7 +5546,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Sus",
         "years_exp": 10,
         "age": 31,
         "depth_chart_position": null,
@@ -5542,7 +5580,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 9,
         "age": 30,
         "depth_chart_position": "TE",
@@ -5712,7 +5750,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 17,
         "age": 38,
         "depth_chart_position": "QB",
@@ -5950,7 +5988,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 8,
         "age": 31,
         "depth_chart_position": "TE",
@@ -6035,7 +6073,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 7,
         "age": 28,
         "depth_chart_position": "RB",
@@ -6103,7 +6141,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 7,
         "age": 30,
         "depth_chart_position": "SWR",
@@ -6119,8 +6157,8 @@
         "fantasy_positions": [
           "RB"
         ],
-        "status": "Active",
-        "injury_status": null,
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 7,
         "age": 29,
         "depth_chart_position": "RB",
@@ -6256,9 +6294,9 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 6,
-        "age": 29,
+        "age": 30,
         "depth_chart_position": "QB",
         "search_rank": 15
       },
@@ -6273,7 +6311,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -6290,7 +6328,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 27,
         "depth_chart_position": "LWR",
@@ -6307,7 +6345,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 27,
         "depth_chart_position": "RB",
@@ -6358,7 +6396,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -6466,23 +6504,6 @@
         "depth_chart_position": "QB",
         "search_rank": 27
       },
-      "7002": {
-        "player_id": "7002",
-        "name": "Juwan Johnson",
-        "first_name": "Juwan",
-        "last_name": "Johnson",
-        "team": "NO",
-        "position": "TE",
-        "fantasy_positions": [
-          "TE"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 6,
-        "age": 30,
-        "depth_chart_position": "TE",
-        "search_rank": 103
-      },
       "7021": {
         "player_id": "7021",
         "name": "Rico Dowdle",
@@ -6494,7 +6515,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 28,
         "depth_chart_position": "RB",
@@ -6545,7 +6566,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 28,
         "depth_chart_position": "LWR",
@@ -6613,7 +6634,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 26,
         "depth_chart_position": "TE",
@@ -6698,7 +6719,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 26,
         "depth_chart_position": "RB",
@@ -6817,7 +6838,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 25,
         "depth_chart_position": "LWR",
@@ -6834,7 +6855,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RWR",
@@ -7106,7 +7127,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 25,
         "depth_chart_position": "RWR",
@@ -7191,7 +7212,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "LWR",
@@ -7480,7 +7501,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "TE",
@@ -7548,7 +7569,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -7616,7 +7637,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "SWR",
@@ -7650,7 +7671,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -7769,7 +7790,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -7905,7 +7926,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "RB",
@@ -7944,23 +7965,6 @@
         "age": 24,
         "depth_chart_position": "RB",
         "search_rank": 518
-      },
-      "11579": {
-        "player_id": "11579",
-        "name": "Audric Estime",
-        "first_name": "Audric",
-        "last_name": "Estime",
-        "team": "NO",
-        "position": "RB",
-        "fantasy_positions": [
-          "RB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 2,
-        "age": 23,
-        "depth_chart_position": "RB",
-        "search_rank": 190
       },
       "11589": {
         "player_id": "11589",
@@ -8007,7 +8011,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "TE",
@@ -8024,7 +8028,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 2,
         "age": 23,
         "depth_chart_position": "TE",
@@ -8262,7 +8266,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "LWR",
@@ -8316,7 +8320,7 @@
         "injury_status": null,
         "years_exp": 0,
         "age": 24,
-        "depth_chart_position": "SWR",
+        "depth_chart_position": "RWR",
         "search_rank": 502
       },
       "13333": {
@@ -8381,7 +8385,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 24,
         "depth_chart_position": "QB",
@@ -8415,7 +8419,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "RB",
@@ -8517,7 +8521,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 10,
         "age": 33,
         "depth_chart_position": "QB",
@@ -8579,7 +8583,7 @@
         "name": "Joe Mixon",
         "first_name": "Joe",
         "last_name": "Mixon",
-        "team": null,
+        "team": "SEA",
         "position": "RB",
         "fantasy_positions": [
           "RB"
@@ -8880,6 +8884,23 @@
         "depth_chart_position": "RB",
         "search_rank": 677
       },
+      "7002": {
+        "player_id": "7002",
+        "name": "Juwan Johnson",
+        "first_name": "Juwan",
+        "last_name": "Johnson",
+        "team": "NO",
+        "position": "TE",
+        "fantasy_positions": [
+          "TE"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 6,
+        "age": 30,
+        "depth_chart_position": "TE",
+        "search_rank": 103
+      },
       "7039": {
         "player_id": "7039",
         "name": "Cody White",
@@ -8942,7 +8963,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -8995,7 +9016,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 4,
-        "age": 27,
+        "age": 28,
         "depth_chart_position": null,
         "search_rank": 631
       },
@@ -34985,6 +35006,7 @@
               "10236",
               "11560",
               "11577",
+              "11579",
               "11586",
               "11620",
               "12467",
@@ -34995,7 +35017,6 @@
               "1466",
               "3294",
               "5001",
-              "7002",
               "7049",
               "7564",
               "7569",
@@ -35022,6 +35043,7 @@
               "10213",
               "10236",
               "11577",
+              "11579",
               "12467",
               "12497",
               "12499",
@@ -35029,7 +35051,6 @@
               "13317",
               "3294",
               "5001",
-              "7002",
               "7049",
               "9224",
               "9225",
@@ -35041,6 +35062,7 @@
               "10236": 0.0,
               "11560": 0.0,
               "11577": 0.0,
+              "11579": 0.0,
               "11586": 0.0,
               "11620": 0.0,
               "12467": 0.0,
@@ -35051,7 +35073,6 @@
               "1466": 0.0,
               "3294": 0.0,
               "5001": 0.0,
-              "7002": 0.0,
               "7049": 0.0,
               "7564": 0.0,
               "7569": 0.0,
@@ -35070,6 +35091,7 @@
                 "Dalton Kincaid",
                 "Caleb Williams",
                 "Will Shipley",
+                "Audric Estime",
                 "Blake Corum",
                 "Rome Odunze",
                 "Jordan James",
@@ -35080,7 +35102,6 @@
                 "Travis Kelce",
                 "Dak Prescott",
                 "Dalton Schultz",
-                "Juwan Johnson",
                 "Jauan Jennings",
                 "Ja'Marr Chase",
                 "Nico Collins",
@@ -35107,6 +35128,7 @@
                 "Tre Tucker",
                 "Dalton Kincaid",
                 "Will Shipley",
+                "Audric Estime",
                 "Jordan James",
                 "Tory Horton",
                 "Elic Ayomanor",
@@ -35114,7 +35136,6 @@
                 "Ted Hurst III",
                 "Dak Prescott",
                 "Dalton Schultz",
-                "Juwan Johnson",
                 "Jauan Jennings",
                 "Chase Brown",
                 "Tank Bigsby",
@@ -35159,10 +35180,10 @@
             ],
             "starters": [
               "1166",
-              "7588",
+              "12527",
               "4034",
               "11628",
-              "8135",
+              "8146",
               "4217",
               "12506",
               "4199",
@@ -35173,7 +35194,6 @@
               "11834",
               "12483",
               "12508",
-              "12527",
               "13075",
               "13353",
               "1479",
@@ -35182,9 +35202,10 @@
               "5872",
               "6803",
               "6806",
+              "7588",
               "8119",
               "8122",
-              "8146"
+              "8135"
             ],
             "players_points": {
               "11628": 0.0,
@@ -35244,10 +35265,10 @@
               ],
               "starters": [
                 "Kirk Cousins",
-                "Javonte Williams",
+                "Ashton Jeanty",
                 "Christian McCaffrey",
                 "Marvin Harrison Jr.",
-                "Treylon Burks",
+                "Garrett Wilson",
                 "George Kittle",
                 "Harold Fannin Jr.",
                 "Aaron Jones Sr.",
@@ -35258,7 +35279,6 @@
                 "Devaughn Vele",
                 "Jack Bech",
                 "Jaxson Dart",
-                "Ashton Jeanty",
                 "Myles Price",
                 "Chris Brazzell II",
                 "Keenan Allen",
@@ -35267,9 +35287,10 @@
                 "Deebo Samuel Sr.",
                 "Brandon Aiyuk",
                 "J.K. Dobbins",
+                "Javonte Williams",
                 "Jahan Dotson",
                 "Zonovan Knight",
-                "Garrett Wilson"
+                "Treylon Burks"
               ]
             }
           },
@@ -35313,7 +35334,7 @@
               "12474",
               "8167",
               "12526",
-              "9479",
+              "12518",
               "13298",
               "11632",
               "9488"
@@ -35322,7 +35343,6 @@
               "10222",
               "11559",
               "11637",
-              "12518",
               "12535",
               "12545",
               "12547",
@@ -35334,7 +35354,8 @@
               "13533",
               "4663",
               "7567",
-              "8205"
+              "8205",
+              "9479"
             ],
             "players_points": {
               "10222": 0.0,
@@ -35398,7 +35419,7 @@
                 "Woody Marks",
                 "Christian Watson",
                 "Tetairoa McMillan",
-                "Darnell Washington",
+                "Tyler Warren",
                 "KC Concepcion Jr.",
                 "Malik Nabers",
                 "Jaxon Smith-Njigba"
@@ -35407,7 +35428,6 @@
                 "Jayden Reed",
                 "Michael Penix Jr.",
                 "Keon Coleman",
-                "Tyler Warren",
                 "Isaac TeSlaa",
                 "Tyler Shough",
                 "Kyle Williams",
@@ -35419,7 +35439,8 @@
                 "Barion Brown",
                 "Austin Ekeler",
                 "Kenny Gainwell",
-                "Isiah Pacheco"
+                "Isiah Pacheco",
+                "Darnell Washington"
               ]
             }
           },
@@ -35608,12 +35629,12 @@
             ],
             "starters": [
               "11557",
-              "10219",
+              "12489",
               "12507",
               "8144",
               "10229",
               "7553",
-              "12489",
+              "10219",
               "13285",
               "8172"
             ],
@@ -35690,12 +35711,12 @@
               ],
               "starters": [
                 "Joe Milton",
-                "Chris Rodriguez Jr.",
+                "RJ Harvey",
                 "Omarion Hampton",
                 "Chris Olave",
                 "Rashee Rice",
                 "Kyle Pitts Sr.",
-                "RJ Harvey",
+                "Chris Rodriguez Jr.",
                 "Malachi Fields",
                 "Greg Dulcich"
               ],
@@ -36028,6 +36049,7 @@
               "11647",
               "12487",
               "12512",
+              "12520",
               "13274",
               "13278",
               "13287",
@@ -36047,7 +36069,7 @@
               "9997"
             ],
             "starters": [
-              "6770",
+              "3163",
               "12512",
               "4866",
               "4983",
@@ -36063,14 +36085,15 @@
               "11618",
               "11647",
               "12487",
+              "12520",
               "13278",
               "13287",
-              "3163",
               "421",
               "4454",
               "5012",
               "5022",
               "5906",
+              "6770",
               "7812",
               "9508"
             ],
@@ -36082,6 +36105,7 @@
               "11647": 0.0,
               "12487": 0.0,
               "12512": 0.0,
+              "12520": 0.0,
               "13274": 0.0,
               "13278": 0.0,
               "13287": 0.0,
@@ -36110,6 +36134,7 @@
                 "Kimani Vidal",
                 "Terrance Ferguson",
                 "Quinshon Judkins",
+                "Xavier Restrepo",
                 "Germie Bernard",
                 "Max Klare",
                 "Jeremiyah Love",
@@ -36129,7 +36154,7 @@
                 "Zay Flowers"
               ],
               "starters": [
-                "Joe Burrow",
+                "Jared Goff",
                 "Quinshon Judkins",
                 "Saquon Barkley",
                 "DJ Moore",
@@ -36145,14 +36170,15 @@
                 "Jalen McMillan",
                 "Kimani Vidal",
                 "Terrance Ferguson",
+                "Xavier Restrepo",
                 "Max Klare",
                 "Jeremiyah Love",
-                "Jared Goff",
                 "Matthew Stafford",
                 "Kendrick Bourne",
                 "Mark Andrews",
                 "Dallas Goedert",
                 "Dawson Knox",
+                "Joe Burrow",
                 "Simi Fehoko",
                 "Tyjae Spears"
               ]
@@ -45388,12 +45414,92 @@
       },
       "14": {
         "week": 14,
-        "transactions": [],
+        "transactions": [
+          {
+            "week": 14,
+            "transaction_id": "1436421535035318272",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1796832090675,
+            "created_at": "2026-12-09T16:01:30.675000Z",
+            "status_updated": 1796832090675,
+            "status_updated_at": "2026-12-09T16:01:30.675000Z",
+            "creator_user_id": "471424563457028096",
+            "roster_ids": [
+              5
+            ],
+            "team_labels": [
+              "White Ice"
+            ],
+            "consenter_ids": [
+              5
+            ],
+            "consenter_team_labels": [
+              "White Ice"
+            ],
+            "adds": [
+              {
+                "player_id": "11579",
+                "player_name": "Audric Estime",
+                "roster_id": 5,
+                "team_label": "White Ice"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "7002",
+                "player_name": "Juwan Johnson",
+                "roster_id": 5,
+                "team_label": "White Ice"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          },
+          {
+            "week": 14,
+            "transaction_id": "1436428306357424128",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1796833705085,
+            "created_at": "2026-12-09T16:28:25.085000Z",
+            "status_updated": 1796833705085,
+            "status_updated_at": "2026-12-09T16:28:25.085000Z",
+            "creator_user_id": "471744678006353920",
+            "roster_ids": [
+              12
+            ],
+            "team_labels": [
+              "gullickson"
+            ],
+            "consenter_ids": [
+              12
+            ],
+            "consenter_team_labels": [
+              "gullickson"
+            ],
+            "adds": [
+              {
+                "player_id": "12520",
+                "player_name": "Xavier Restrepo",
+                "roster_id": 12,
+                "team_label": "gullickson"
+              }
+            ],
+            "drops": [],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          }
+        ],
         "counts": {
-          "transactions": 0,
+          "transactions": 2,
           "trades": 0,
           "waivers": 0,
-          "free_agent_moves": 0
+          "free_agent_moves": 2
         }
       }
     },
@@ -54467,6 +54573,85 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436421535035318272",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796832090675,
+        "created_at": "2026-12-09T16:01:30.675000Z",
+        "status_updated": 1796832090675,
+        "status_updated_at": "2026-12-09T16:01:30.675000Z",
+        "creator_user_id": "471424563457028096",
+        "roster_ids": [
+          5
+        ],
+        "team_labels": [
+          "White Ice"
+        ],
+        "consenter_ids": [
+          5
+        ],
+        "consenter_team_labels": [
+          "White Ice"
+        ],
+        "adds": [
+          {
+            "player_id": "11579",
+            "player_name": "Audric Estime",
+            "roster_id": 5,
+            "team_label": "White Ice"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "7002",
+            "player_name": "Juwan Johnson",
+            "roster_id": 5,
+            "team_label": "White Ice"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436428306357424128",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796833705085,
+        "created_at": "2026-12-09T16:28:25.085000Z",
+        "status_updated": 1796833705085,
+        "status_updated_at": "2026-12-09T16:28:25.085000Z",
+        "creator_user_id": "471744678006353920",
+        "roster_ids": [
+          12
+        ],
+        "team_labels": [
+          "gullickson"
+        ],
+        "consenter_ids": [
+          12
+        ],
+        "consenter_team_labels": [
+          "gullickson"
+        ],
+        "adds": [
+          {
+            "player_id": "12520",
+            "player_name": "Xavier Restrepo",
+            "roster_id": 12,
+            "team_label": "gullickson"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "trades": [
@@ -63511,22 +63696,101 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436421535035318272",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796832090675,
+        "created_at": "2026-12-09T16:01:30.675000Z",
+        "status_updated": 1796832090675,
+        "status_updated_at": "2026-12-09T16:01:30.675000Z",
+        "creator_user_id": "471424563457028096",
+        "roster_ids": [
+          5
+        ],
+        "team_labels": [
+          "White Ice"
+        ],
+        "consenter_ids": [
+          5
+        ],
+        "consenter_team_labels": [
+          "White Ice"
+        ],
+        "adds": [
+          {
+            "player_id": "11579",
+            "player_name": "Audric Estime",
+            "roster_id": 5,
+            "team_label": "White Ice"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "7002",
+            "player_name": "Juwan Johnson",
+            "roster_id": 5,
+            "team_label": "White Ice"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436428306357424128",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796833705085,
+        "created_at": "2026-12-09T16:28:25.085000Z",
+        "status_updated": 1796833705085,
+        "status_updated_at": "2026-12-09T16:28:25.085000Z",
+        "creator_user_id": "471744678006353920",
+        "roster_ids": [
+          12
+        ],
+        "team_labels": [
+          "gullickson"
+        ],
+        "consenter_ids": [
+          12
+        ],
+        "consenter_team_labels": [
+          "gullickson"
+        ],
+        "adds": [
+          {
+            "player_id": "12520",
+            "player_name": "Xavier Restrepo",
+            "roster_id": 12,
+            "team_label": "gullickson"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "counts": {
       "weeks": 14,
-      "transactions": 208,
+      "transactions": 210,
       "trades": 19,
       "waivers": 48,
-      "free_agent_moves": 140,
+      "free_agent_moves": 142,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 140,
+        "free_agent": 142,
         "trade": 19,
         "waiver": 48
       },
       "by_status": {
-        "complete": 191,
+        "complete": 193,
         "failed": 17
       }
     }
@@ -67470,6 +67734,7 @@
       "anthony richardson sr.": "9229",
       "antonio williams": "13301",
       "ashton jeanty": "12527",
+      "audric estime": "11579",
       "austin ekeler": "4663",
       "baker mayfield": "4892",
       "barion brown": "13533",
@@ -67622,7 +67887,6 @@
       "justice hill": "5995",
       "justin herbert": "6797",
       "justin jefferson": "6794",
-      "juwan johnson": "7002",
       "kaelon black": "13414",
       "kaleb johnson": "12504",
       "kalif raymond": "3634",
@@ -67748,6 +68012,7 @@
       "woody marks": "12474",
       "xavier hutchinson": "10218",
       "xavier legette": "11626",
+      "xavier restrepo": "12520",
       "xavier worthy": "11624",
       "zach charbonnet": "9753",
       "zachariah branch": "13320",

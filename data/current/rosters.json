@@ -591,6 +591,7 @@
       "10236",
       "11560",
       "11577",
+      "11579",
       "11586",
       "11620",
       "12467",
@@ -601,7 +602,6 @@
       "1466",
       "3294",
       "5001",
-      "7002",
       "7049",
       "7564",
       "7569",
@@ -628,6 +628,7 @@
       "10213",
       "10236",
       "11577",
+      "11579",
       "12467",
       "12497",
       "12499",
@@ -635,7 +636,6 @@
       "13317",
       "3294",
       "5001",
-      "7002",
       "7049",
       "9224",
       "9757"
@@ -656,6 +656,7 @@
         "Dalton Kincaid",
         "Caleb Williams",
         "Will Shipley",
+        "Audric Estime",
         "Blake Corum",
         "Rome Odunze",
         "Jordan James",
@@ -666,7 +667,6 @@
         "Travis Kelce",
         "Dak Prescott",
         "Dalton Schultz",
-        "Juwan Johnson",
         "Jauan Jennings",
         "Ja'Marr Chase",
         "Nico Collins",
@@ -693,6 +693,7 @@
         "Tre Tucker",
         "Dalton Kincaid",
         "Will Shipley",
+        "Audric Estime",
         "Jordan James",
         "Tory Horton",
         "Elic Ayomanor",
@@ -700,7 +701,6 @@
         "Ted Hurst III",
         "Dak Prescott",
         "Dalton Schultz",
-        "Juwan Johnson",
         "Jauan Jennings",
         "Chase Brown",
         "Kendre Miller"
@@ -762,10 +762,10 @@
     ],
     "starters": [
       "1166",
-      "7588",
+      "12527",
       "4034",
       "11628",
-      "8135",
+      "8146",
       "4217",
       "12506",
       "4199",
@@ -775,7 +775,6 @@
       "11834",
       "12483",
       "12508",
-      "12527",
       "13075",
       "1479",
       "4137",
@@ -783,9 +782,10 @@
       "5872",
       "6803",
       "6806",
+      "7588",
       "8119",
       "8122",
-      "8146"
+      "8135"
     ],
     "reserve": [
       "11638",
@@ -827,10 +827,10 @@
       ],
       "starters": [
         "Kirk Cousins",
-        "Javonte Williams",
+        "Ashton Jeanty",
         "Christian McCaffrey",
         "Marvin Harrison Jr.",
-        "Treylon Burks",
+        "Garrett Wilson",
         "George Kittle",
         "Harold Fannin Jr.",
         "Aaron Jones Sr.",
@@ -840,7 +840,6 @@
         "Devaughn Vele",
         "Jack Bech",
         "Jaxson Dart",
-        "Ashton Jeanty",
         "Myles Price",
         "Keenan Allen",
         "James Conner",
@@ -848,9 +847,10 @@
         "Deebo Samuel Sr.",
         "Brandon Aiyuk",
         "J.K. Dobbins",
+        "Javonte Williams",
         "Jahan Dotson",
         "Zonovan Knight",
-        "Garrett Wilson"
+        "Treylon Burks"
       ],
       "reserve": [
         "Ricky Pearsall",
@@ -913,7 +913,7 @@
       "12474",
       "8167",
       "12526",
-      "9479",
+      "12518",
       "13298",
       "11632",
       "9488"
@@ -921,7 +921,6 @@
     "bench": [
       "11559",
       "11637",
-      "12518",
       "12535",
       "12545",
       "12547",
@@ -932,7 +931,8 @@
       "13414",
       "13533",
       "4663",
-      "7567"
+      "7567",
+      "9479"
     ],
     "reserve": [
       "10222",
@@ -978,7 +978,7 @@
         "Woody Marks",
         "Christian Watson",
         "Tetairoa McMillan",
-        "Darnell Washington",
+        "Tyler Warren",
         "KC Concepcion Jr.",
         "Malik Nabers",
         "Jaxon Smith-Njigba"
@@ -986,7 +986,6 @@
       "bench": [
         "Michael Penix Jr.",
         "Keon Coleman",
-        "Tyler Warren",
         "Isaac TeSlaa",
         "Tyler Shough",
         "Kyle Williams",
@@ -997,7 +996,8 @@
         "Kaelon Black",
         "Barion Brown",
         "Austin Ekeler",
-        "Kenny Gainwell"
+        "Kenny Gainwell",
+        "Darnell Washington"
       ],
       "reserve": [
         "Jayden Reed",
@@ -1205,19 +1205,18 @@
     ],
     "starters": [
       "11557",
-      "10219",
+      "12489",
       "12507",
-      "8137",
+      "8144",
       "10229",
       "7553",
-      "8144",
+      "10219",
       "13285",
-      "6130"
+      "8172"
     ],
     "bench": [
       "11565",
       "11583",
-      "12489",
       "12493",
       "12634",
       "13272",
@@ -1226,8 +1225,9 @@
       "3257",
       "3321",
       "3634",
-      "8154",
-      "8172"
+      "6130",
+      "8137",
+      "8154"
     ],
     "reserve": [
       "8188",
@@ -1268,19 +1268,18 @@
       ],
       "starters": [
         "Joe Milton",
-        "Chris Rodriguez Jr.",
+        "RJ Harvey",
         "Omarion Hampton",
-        "George Pickens",
+        "Chris Olave",
         "Rashee Rice",
         "Kyle Pitts Sr.",
-        "Chris Olave",
+        "Chris Rodriguez Jr.",
         "Malachi Fields",
-        "Devin Singletary"
+        "Greg Dulcich"
       ],
       "bench": [
         "J.J. McCarthy",
         "Jonathon Brooks",
-        "RJ Harvey",
         "Oronde Gadsden",
         "Jordan Watkins",
         "Carson Beck",
@@ -1289,8 +1288,9 @@
         "Jacoby Brissett",
         "Tyreek Hill",
         "Kalif Raymond",
-        "Brian Robinson Jr.",
-        "Greg Dulcich"
+        "Devin Singletary",
+        "George Pickens",
+        "Brian Robinson Jr."
       ],
       "reserve": [
         "Tyquan Thornton",
@@ -1622,6 +1622,7 @@
       "11647",
       "12487",
       "12512",
+      "12520",
       "13274",
       "13278",
       "13287",
@@ -1641,7 +1642,7 @@
       "9997"
     ],
     "starters": [
-      "6770",
+      "3163",
       "12512",
       "4866",
       "4983",
@@ -1652,29 +1653,30 @@
       "13274"
     ],
     "bench": [
-      "10232",
       "11237",
       "11618",
       "11647",
       "12487",
+      "12520",
       "13278",
-      "3163",
       "421",
       "4454",
       "5012",
       "5022",
       "5906",
+      "6770",
       "7812",
       "9508"
     ],
     "reserve": [
+      "10232",
       "13287"
     ],
     "taxi": [],
-    "player_count": 24,
+    "player_count": 25,
     "starter_count": 9,
     "bench_count": 14,
-    "reserve_count": 1,
+    "reserve_count": 2,
     "taxi_count": 0,
     "display": {
       "players": [
@@ -1685,6 +1687,7 @@
         "Kimani Vidal",
         "Terrance Ferguson",
         "Quinshon Judkins",
+        "Xavier Restrepo",
         "Germie Bernard",
         "Max Klare",
         "Jeremiyah Love",
@@ -1704,7 +1707,7 @@
         "Zay Flowers"
       ],
       "starters": [
-        "Joe Burrow",
+        "Jared Goff",
         "Quinshon Judkins",
         "Saquon Barkley",
         "DJ Moore",
@@ -1715,22 +1718,23 @@
         "Germie Bernard"
       ],
       "bench": [
-        "Michael Wilson",
         "Jacob Saylors",
         "Jalen McMillan",
         "Kimani Vidal",
         "Terrance Ferguson",
+        "Xavier Restrepo",
         "Max Klare",
-        "Jared Goff",
         "Matthew Stafford",
         "Kendrick Bourne",
         "Mark Andrews",
         "Dallas Goedert",
         "Dawson Knox",
+        "Joe Burrow",
         "Simi Fehoko",
         "Tyjae Spears"
       ],
       "reserve": [
+        "Michael Wilson",
         "Jeremiyah Love"
       ],
       "taxi": []
