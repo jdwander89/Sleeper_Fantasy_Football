@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-10T01:33:17.771442Z",
+    "generated_at": "2026-12-11T04:28:42.944684Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -1061,12 +1061,12 @@
         "11624",
         "11625",
         "11643",
+        "12482",
         "12495",
         "12498",
         "12501",
         "12529",
         "12533",
-        "12542",
         "13281",
         "13296",
         "13302",
@@ -1097,8 +1097,8 @@
         "11624",
         "11625",
         "11643",
+        "12482",
         "12498",
-        "12542",
         "13302",
         "13305",
         "13349",
@@ -1126,12 +1126,12 @@
           "Xavier Worthy",
           "Adonai Mitchell",
           "Jaylen Wright",
+          "Savion Williams",
           "Ollie Gordon II",
           "Mason Taylor",
           "Matthew Golden",
           "TreVeyon Henderson",
           "Jacory Croskey-Merritt",
-          "Efton Chism III",
           "Jordyn Tyson",
           "Caleb Douglas",
           "Adam Randall",
@@ -1162,8 +1162,8 @@
           "Xavier Worthy",
           "Adonai Mitchell",
           "Jaylen Wright",
+          "Savion Williams",
           "Mason Taylor",
-          "Efton Chism III",
           "Adam Randall",
           "Mike Washington Jr.",
           "Eli Stowers",
@@ -1524,9 +1524,9 @@
         "13279",
         "12519",
         "11603",
-        "4037",
+        "9480",
         "13345",
-        "8132"
+        "8155"
       ],
       "bench": [
         "11610",
@@ -1537,12 +1537,12 @@
         "1373",
         "4033",
         "4035",
+        "4037",
         "4039",
         "5870",
         "7571",
         "8111",
-        "8155",
-        "9480"
+        "8132"
       ],
       "reserve": [
         "8698",
@@ -1589,9 +1589,9 @@
           "Carnell Tate",
           "Luther Burden III",
           "AJ Barner",
-          "Chris Godwin Jr.",
+          "Brenton Strange",
           "Jonah Coleman",
-          "Tyler Allgeier"
+          "Breece Hall"
         ],
         "bench": [
           "Malik Washington",
@@ -1602,12 +1602,12 @@
           "Geno Smith",
           "David Njoku",
           "Alvin Kamara",
+          "Chris Godwin Jr.",
           "Cooper Kupp",
           "Daniel Jones",
           "Rashod Bateman",
           "Cade Otton",
-          "Breece Hall",
-          "Brenton Strange"
+          "Tyler Allgeier"
         ],
         "reserve": [
           "Jake Tonges",
@@ -2111,29 +2111,29 @@
       "starters": [
         "12524",
         "8151",
-        "8150",
-        "6786",
+        "7611",
         "6794",
-        "8130",
+        "11646",
+        "8131",
         "9753",
         "12514",
-        "7611"
+        "9500"
       ],
       "bench": [
         "11435",
         "11564",
         "11581",
         "11630",
-        "11646",
         "12521",
         "12531",
         "13270",
         "13301",
         "13346",
+        "6786",
         "6797",
-        "8131",
+        "8130",
         "8142",
-        "9500"
+        "8150"
       ],
       "reserve": [
         "12484",
@@ -2176,29 +2176,29 @@
         "starters": [
           "Shedeur Sanders",
           "Kenneth Walker III",
-          "Kyren Williams",
-          "CeeDee Lamb",
+          "Rhamondre Stevenson",
           "Justin Jefferson",
-          "Trey McBride",
+          "Jalen Coker",
+          "Isaiah Likely",
           "Zach Charbonnet",
           "Emeka Egbuka",
-          "Rhamondre Stevenson"
+          "Josh Downs"
         ],
         "bench": [
           "Emanuel Wilson",
           "Drake Maye",
           "MarShawn Lloyd",
           "Roman Wilson",
-          "Jalen Coker",
           "Elijah Arroyo",
           "Trevor Etienne",
           "CJ Daniels",
           "Antonio Williams",
           "Denzel Boston",
+          "CeeDee Lamb",
           "Justin Herbert",
-          "Isaiah Likely",
+          "Trey McBride",
           "Alec Pierce",
-          "Josh Downs"
+          "Kyren Williams"
         ],
         "reserve": [
           "Jayden Higgins",
@@ -2529,6 +2529,8 @@
         "12481",
         "12502",
         "13320",
+        "13403",
+        "13670",
         "2133",
         "3214",
         "4177",
@@ -2536,9 +2538,7 @@
         "5045",
         "5850",
         "5859",
-        "5892",
         "6039",
-        "6783",
         "6801",
         "7021",
         "7526",
@@ -2551,26 +2551,26 @@
         "4984",
         "5850",
         "8138",
-        "10226",
+        "6801",
         "7526",
-        "3214",
+        "11604",
         "8228",
-        "7021",
-        "5892"
+        "12469",
+        "3214"
       ],
       "bench": [
+        "10226",
         "11563",
         "11575",
-        "11604",
-        "12469",
         "12481",
         "12502",
         "13320",
+        "13403",
+        "13670",
         "4177",
         "5045",
         "6039",
-        "6783",
-        "6801",
+        "7021",
         "9228",
         "9482"
       ],
@@ -2594,6 +2594,8 @@
           "Cam Skattebo",
           "Gunnar Helm",
           "Zachariah Branch",
+          "Jam Miller",
+          "Harrison Wallace III",
           "Davante Adams",
           "Hunter Henry",
           "Mack Hollins",
@@ -2601,9 +2603,7 @@
           "Courtland Sutton",
           "Josh Jacobs",
           "A.J. Brown",
-          "David Montgomery",
           "Ty Johnson",
-          "Jerry Jeudy",
           "Tee Higgins",
           "Rico Dowdle",
           "Jaylen Waddle",
@@ -2616,26 +2616,26 @@
           "Josh Allen",
           "Josh Jacobs",
           "James Cook III",
-          "Andrei Iosivas",
+          "Tee Higgins",
           "Jaylen Waddle",
-          "Hunter Henry",
+          "Brock Bowers",
           "Jaylen Warren",
-          "Rico Dowdle",
-          "David Montgomery"
+          "Dylan Sampson",
+          "Hunter Henry"
         ],
         "bench": [
+          "Andrei Iosivas",
           "Bo Nix",
           "Ray Davis",
-          "Brock Bowers",
-          "Dylan Sampson",
           "Cam Skattebo",
           "Gunnar Helm",
           "Zachariah Branch",
+          "Jam Miller",
+          "Harrison Wallace III",
           "Mack Hollins",
           "Courtland Sutton",
           "Ty Johnson",
-          "Jerry Jeudy",
-          "Tee Higgins",
+          "Rico Dowdle",
           "Bryce Young",
           "Michael Mayer"
         ],
@@ -2703,7 +2703,7 @@
         "2505",
         "7543",
         "11635",
-        "13274"
+        "5012"
       ],
       "bench": [
         "11237",
@@ -2711,10 +2711,10 @@
         "11647",
         "12487",
         "12520",
+        "13274",
         "13278",
         "421",
         "4454",
-        "5012",
         "5022",
         "5906",
         "6770",
@@ -2768,7 +2768,7 @@
           "Darren Waller",
           "Travis Etienne Jr.",
           "Ladd McConkey",
-          "Germie Bernard"
+          "Mark Andrews"
         ],
         "bench": [
           "Jacob Saylors",
@@ -2776,10 +2776,10 @@
           "Kimani Vidal",
           "Terrance Ferguson",
           "Xavier Restrepo",
+          "Germie Bernard",
           "Max Klare",
           "Matthew Stafford",
           "Kendrick Bourne",
-          "Mark Andrews",
           "Dallas Goedert",
           "Dawson Knox",
           "Joe Burrow",
@@ -2995,7 +2995,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RB",
@@ -3114,7 +3114,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "QB",
@@ -3748,6 +3748,23 @@
         "age": 24,
         "depth_chart_position": "RB",
         "search_rank": 37
+      },
+      "12482": {
+        "player_id": "12482",
+        "name": "Savion Williams",
+        "first_name": "Savion",
+        "last_name": "Williams",
+        "team": "GB",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 1,
+        "age": 25,
+        "depth_chart_position": "SWR",
+        "search_rank": 679
       },
       "12483": {
         "player_id": "12483",
@@ -4396,23 +4413,6 @@
         "depth_chart_position": null,
         "search_rank": 190
       },
-      "12542": {
-        "player_id": "12542",
-        "name": "Efton Chism III",
-        "first_name": "Efton",
-        "last_name": "Chism III",
-        "team": "NE",
-        "position": "WR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 1,
-        "age": 25,
-        "depth_chart_position": "SWR",
-        "search_rank": 572
-      },
       "12545": {
         "player_id": "12545",
         "name": "Tyler Shough",
@@ -4441,7 +4441,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -5178,6 +5178,23 @@
         "depth_chart_position": "SWR",
         "search_rank": 392
       },
+      "13403": {
+        "player_id": "13403",
+        "name": "Jam Miller",
+        "first_name": "Jam",
+        "last_name": "Miller",
+        "team": "ATL",
+        "position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 0,
+        "age": 22,
+        "depth_chart_position": "RB",
+        "search_rank": 679
+      },
       "13405": {
         "player_id": "13405",
         "name": "Kaytron Allen",
@@ -5308,11 +5325,28 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
         "search_rank": 452
+      },
+      "13670": {
+        "player_id": "13670",
+        "name": "Harrison Wallace III",
+        "first_name": "Harrison",
+        "last_name": "Wallace III",
+        "team": "ARI",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 0,
+        "age": 23,
+        "depth_chart_position": "LWR",
+        "search_rank": 615
       },
       "1373": {
         "player_id": "1373",
@@ -5497,7 +5531,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 10,
-        "age": 33,
+        "age": 34,
         "depth_chart_position": "QB",
         "search_rank": 203
       },
@@ -6147,23 +6181,6 @@
         "depth_chart_position": "SWR",
         "search_rank": 130
       },
-      "5892": {
-        "player_id": "5892",
-        "name": "David Montgomery",
-        "first_name": "David",
-        "last_name": "Montgomery",
-        "team": "HOU",
-        "position": "RB",
-        "fantasy_positions": [
-          "RB"
-        ],
-        "status": "Inactive",
-        "injury_status": "IR",
-        "years_exp": 7,
-        "age": 29,
-        "depth_chart_position": "RB",
-        "search_rank": 42
-      },
       "5906": {
         "player_id": "5906",
         "name": "Dawson Knox",
@@ -6209,7 +6226,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 7,
         "age": 30,
         "depth_chart_position": "RWR",
@@ -6294,28 +6311,11 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 6,
         "age": 30,
         "depth_chart_position": "QB",
         "search_rank": 15
-      },
-      "6783": {
-        "player_id": "6783",
-        "name": "Jerry Jeudy",
-        "first_name": "Jerry",
-        "last_name": "Jeudy",
-        "team": "CLE",
-        "position": "WR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "status": "Active",
-        "injury_status": "Questionable",
-        "years_exp": 6,
-        "age": 27,
-        "depth_chart_position": "RWR",
-        "search_rank": 160
       },
       "6786": {
         "player_id": "6786",
@@ -6396,7 +6396,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 6,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -7484,7 +7484,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "TE",
@@ -7501,7 +7501,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "TE",
@@ -8136,23 +8136,6 @@
         "depth_chart_position": null,
         "search_rank": 169
       },
-      "12482": {
-        "player_id": "12482",
-        "name": "Savion Williams",
-        "first_name": "Savion",
-        "last_name": "Williams",
-        "team": "GB",
-        "position": "WR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 1,
-        "age": 25,
-        "depth_chart_position": "SWR",
-        "search_rank": 679
-      },
       "12485": {
         "player_id": "12485",
         "name": "Tez Johnson",
@@ -8220,6 +8203,23 @@
         "age": 24,
         "depth_chart_position": null,
         "search_rank": 175
+      },
+      "12542": {
+        "player_id": "12542",
+        "name": "Efton Chism III",
+        "first_name": "Efton",
+        "last_name": "Chism III",
+        "team": "NE",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 1,
+        "age": 25,
+        "depth_chart_position": "SWR",
+        "search_rank": 572
       },
       "12543": {
         "player_id": "12543",
@@ -8473,7 +8473,7 @@
         "injury_status": null,
         "years_exp": 12,
         "age": 33,
-        "depth_chart_position": null,
+        "depth_chart_position": "SWR",
         "search_rank": 587
       },
       "2306": {
@@ -8521,7 +8521,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Out",
         "years_exp": 10,
         "age": 33,
         "depth_chart_position": "QB",
@@ -8748,6 +8748,23 @@
         "depth_chart_position": "QB",
         "search_rank": 89
       },
+      "5892": {
+        "player_id": "5892",
+        "name": "David Montgomery",
+        "first_name": "David",
+        "last_name": "Montgomery",
+        "team": "HOU",
+        "position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "status": "Inactive",
+        "injury_status": "IR",
+        "years_exp": 7,
+        "age": 29,
+        "depth_chart_position": "RB",
+        "search_rank": 42
+      },
       "5970": {
         "player_id": "5970",
         "name": "Greg Dortch",
@@ -8832,6 +8849,23 @@
         "age": 29,
         "depth_chart_position": "SWR",
         "search_rank": 697
+      },
+      "6783": {
+        "player_id": "6783",
+        "name": "Jerry Jeudy",
+        "first_name": "Jerry",
+        "last_name": "Jeudy",
+        "team": "CLE",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": "Questionable",
+        "years_exp": 6,
+        "age": 27,
+        "depth_chart_position": "RWR",
+        "search_rank": 160
       },
       "6828": {
         "player_id": "6828",
@@ -8963,7 +8997,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 5,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -34295,7 +34329,7 @@
               {
                 "roster_id": 1,
                 "team_label": "It’s Herbie Hancock",
-                "points": 0.0,
+                "points": 10.0,
                 "custom_points": null
               },
               {
@@ -34305,7 +34339,11 @@
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 1,
+              "team_label": "It’s Herbie Hancock",
+              "points": 10.0
+            }
           },
           {
             "week": 14,
@@ -34314,7 +34352,7 @@
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 0.0,
+                "points": 7.3,
                 "custom_points": null
               },
               {
@@ -34324,7 +34362,11 @@
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 11,
+              "team_label": "MOJO",
+              "points": 7.3
+            }
           },
           {
             "week": 14,
@@ -34339,11 +34381,15 @@
               {
                 "roster_id": 6,
                 "team_label": "andrewwelle",
-                "points": 0.0,
+                "points": 13.24,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 6,
+              "team_label": "andrewwelle",
+              "points": 13.24
+            }
           },
           {
             "week": 14,
@@ -34352,17 +34398,21 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 0.0,
+                "points": 1.1,
                 "custom_points": null
               },
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 0.0,
+                "points": 9.8,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 10,
+              "team_label": "Goin in Ra",
+              "points": 9.8
+            }
           },
           {
             "week": 14,
@@ -34390,17 +34440,21 @@
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 0.0,
+                "points": 11.0,
                 "custom_points": null
               },
               {
                 "roster_id": 8,
                 "team_label": "Shedeur? Hardly know her!",
-                "points": 0.0,
+                "points": 22.8,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 8,
+              "team_label": "Shedeur? Hardly know her!",
+              "points": 22.8
+            }
           }
         ],
         "roster_results": [
@@ -34409,7 +34463,7 @@
             "matchup_id": 1,
             "roster_id": 1,
             "team_label": "It’s Herbie Hancock",
-            "points": 0.0,
+            "points": 10.0,
             "custom_points": null,
             "players": [
               "11566",
@@ -34417,12 +34471,12 @@
               "11624",
               "11625",
               "11643",
+              "12482",
               "12495",
               "12498",
               "12501",
               "12529",
               "12533",
-              "12542",
               "13281",
               "13296",
               "13302",
@@ -34453,9 +34507,9 @@
               "11624",
               "11625",
               "11643",
+              "12482",
               "12498",
               "12529",
-              "12542",
               "13302",
               "13305",
               "13347",
@@ -34473,12 +34527,12 @@
               "11624": 0.0,
               "11625": 0.0,
               "11643": 0.0,
+              "12482": 0.0,
               "12495": 0.0,
               "12498": 0.0,
               "12501": 0.0,
               "12529": 0.0,
               "12533": 0.0,
-              "12542": 0.0,
               "13281": 0.0,
               "13296": 0.0,
               "13302": 0.0,
@@ -34491,7 +34545,7 @@
               "13421": 0.0,
               "8136": 0.0,
               "9229": 0.0,
-              "9756": 0.0,
+              "9756": 10.0,
               "9758": 0.0
             },
             "starters_points": {},
@@ -34502,12 +34556,12 @@
                 "Xavier Worthy",
                 "Adonai Mitchell",
                 "Jaylen Wright",
+                "Savion Williams",
                 "Ollie Gordon II",
                 "Mason Taylor",
                 "Matthew Golden",
                 "TreVeyon Henderson",
                 "Jacory Croskey-Merritt",
-                "Efton Chism III",
                 "Jordyn Tyson",
                 "Caleb Douglas",
                 "Adam Randall",
@@ -34538,9 +34592,9 @@
                 "Xavier Worthy",
                 "Adonai Mitchell",
                 "Jaylen Wright",
+                "Savion Williams",
                 "Mason Taylor",
                 "TreVeyon Henderson",
-                "Efton Chism III",
                 "Adam Randall",
                 "Mike Washington Jr.",
                 "Demond Claiborne",
@@ -34559,7 +34613,7 @@
             "matchup_id": 4,
             "roster_id": 2,
             "team_label": "Washington Monument",
-            "points": 0.0,
+            "points": 1.1,
             "custom_points": null,
             "players": [
               "12472",
@@ -34619,9 +34673,9 @@
             ],
             "players_points": {
               "12472": 0.0,
-              "12491": 0.0,
+              "12491": 1.1,
               "12492": 0.0,
-              "12496": 0.0,
+              "12496": -1.0,
               "12504": 0.0,
               "12509": 0.0,
               "12517": 0.0,
@@ -34782,8 +34836,8 @@
               "7525": 0.0,
               "8110": 0.0,
               "8112": 0.0,
-              "8121": 0.0,
-              "9501": 0.0,
+              "8121": 9.4,
+              "9501": 8.1,
               "9502": 0.0,
               "9506": 0.0,
               "9509": 0.0
@@ -34885,9 +34939,9 @@
               "13279",
               "12519",
               "11603",
-              "4037",
+              "9480",
               "13345",
-              "8132"
+              "8155"
             ],
             "bench": [
               "11610",
@@ -34898,13 +34952,13 @@
               "1373",
               "4033",
               "4035",
+              "4037",
               "4039",
               "5870",
               "7571",
               "8111",
-              "8155",
+              "8132",
               "8698",
-              "9480",
               "9493"
             ],
             "players_points": {
@@ -34970,9 +35024,9 @@
                 "Carnell Tate",
                 "Luther Burden III",
                 "AJ Barner",
-                "Chris Godwin Jr.",
+                "Brenton Strange",
                 "Jonah Coleman",
-                "Tyler Allgeier"
+                "Breece Hall"
               ],
               "bench": [
                 "Malik Washington",
@@ -34983,13 +35037,13 @@
                 "Geno Smith",
                 "David Njoku",
                 "Alvin Kamara",
+                "Chris Godwin Jr.",
                 "Cooper Kupp",
                 "Daniel Jones",
                 "Rashod Bateman",
                 "Cade Otton",
-                "Breece Hall",
+                "Tyler Allgeier",
                 "Jake Tonges",
-                "Brenton Strange",
                 "Puka Nacua"
               ]
             }
@@ -35149,7 +35203,7 @@
             "matchup_id": 3,
             "roster_id": 6,
             "team_label": "andrewwelle",
-            "points": 0.0,
+            "points": 13.24,
             "custom_points": null,
             "players": [
               "11628",
@@ -35210,7 +35264,7 @@
             "players_points": {
               "11628": 0.0,
               "11638": 0.0,
-              "1166": 0.0,
+              "1166": 3.54,
               "11834": 0.0,
               "12483": 0.0,
               "12506": 0.0,
@@ -35222,7 +35276,7 @@
               "1479": 0.0,
               "4034": 0.0,
               "4137": 0.0,
-              "4199": 0.0,
+              "4199": 9.7,
               "4217": 0.0,
               "5854": 0.0,
               "5872": 0.0,
@@ -35299,7 +35353,7 @@
             "matchup_id": 6,
             "roster_id": 7,
             "team_label": "Commish is a bitch",
-            "points": 0.0,
+            "points": 11.0,
             "custom_points": null,
             "players": [
               "10222",
@@ -35380,7 +35434,7 @@
               "7567": 0.0,
               "8167": 0.0,
               "8205": 0.0,
-              "8408": 0.0,
+              "8408": 11.0,
               "9479": 0.0,
               "9488": 0.0
             },
@@ -35449,7 +35503,7 @@
             "matchup_id": 6,
             "roster_id": 8,
             "team_label": "Shedeur? Hardly know her!",
-            "points": 0.0,
+            "points": 22.8,
             "custom_points": null,
             "players": [
               "11435",
@@ -35487,7 +35541,7 @@
               "8131",
               "9753",
               "12514",
-              "13346"
+              "9500"
             ],
             "bench": [
               "11435",
@@ -35499,13 +35553,13 @@
               "12531",
               "13270",
               "13301",
+              "13346",
               "6786",
               "6797",
               "8125",
               "8130",
               "8142",
-              "8150",
-              "9500"
+              "8150"
             ],
             "players_points": {
               "11435": 0.0,
@@ -35522,9 +35576,9 @@
               "13301": 0.0,
               "13346": 0.0,
               "6786": 0.0,
-              "6794": 0.0,
+              "6794": 15.3,
               "6797": 0.0,
-              "7611": 0.0,
+              "7611": 7.5,
               "8125": 0.0,
               "8130": 0.0,
               "8131": 0.0,
@@ -35572,7 +35626,7 @@
                 "Isaiah Likely",
                 "Zach Charbonnet",
                 "Emeka Egbuka",
-                "Denzel Boston"
+                "Josh Downs"
               ],
               "bench": [
                 "Emanuel Wilson",
@@ -35584,13 +35638,13 @@
                 "Trevor Etienne",
                 "CJ Daniels",
                 "Antonio Williams",
+                "Denzel Boston",
                 "CeeDee Lamb",
                 "Justin Herbert",
                 "Calvin Austin III",
                 "Trey McBride",
                 "Alec Pierce",
-                "Kyren Williams",
-                "Josh Downs"
+                "Kyren Williams"
               ]
             }
           },
@@ -35744,7 +35798,7 @@
             "matchup_id": 4,
             "roster_id": 10,
             "team_label": "Goin in Ra",
-            "points": 0.0,
+            "points": 9.8,
             "custom_points": null,
             "players": [
               "11626",
@@ -35814,7 +35868,7 @@
               "4881": 0.0,
               "4943": 0.0,
               "4950": 0.0,
-              "5844": 0.0,
+              "5844": 9.8,
               "5846": 0.0,
               "5848": 0.0,
               "5927": 0.0,
@@ -35889,7 +35943,7 @@
             "matchup_id": 2,
             "roster_id": 11,
             "team_label": "MOJO",
-            "points": 0.0,
+            "points": 7.3,
             "custom_points": null,
             "players": [
               "10226",
@@ -35900,6 +35954,8 @@
               "12481",
               "12502",
               "13320",
+              "13403",
+              "13670",
               "2133",
               "3214",
               "4177",
@@ -35907,9 +35963,7 @@
               "5045",
               "5850",
               "5859",
-              "5892",
               "6039",
-              "6783",
               "6801",
               "7021",
               "7526",
@@ -35927,7 +35981,7 @@
               "11604",
               "8228",
               "12469",
-              "5892"
+              "3214"
             ],
             "bench": [
               "10226",
@@ -35936,13 +35990,13 @@
               "12481",
               "12502",
               "13320",
+              "13403",
+              "13670",
               "2133",
-              "3214",
               "4177",
               "5045",
               "5859",
               "6039",
-              "6783",
               "7021",
               "9228",
               "9482"
@@ -35956,16 +36010,16 @@
               "12481": 0.0,
               "12502": 0.0,
               "13320": 0.0,
+              "13403": 0.0,
+              "13670": 0.0,
               "2133": 0.0,
-              "3214": 0.0,
-              "4177": 0.0,
+              "3214": 7.3,
+              "4177": 3.4,
               "4984": 0.0,
               "5045": 0.0,
               "5850": 0.0,
               "5859": 0.0,
-              "5892": 0.0,
               "6039": 0.0,
-              "6783": 0.0,
               "6801": 0.0,
               "7021": 0.0,
               "7526": 0.0,
@@ -35985,6 +36039,8 @@
                 "Cam Skattebo",
                 "Gunnar Helm",
                 "Zachariah Branch",
+                "Jam Miller",
+                "Harrison Wallace III",
                 "Davante Adams",
                 "Hunter Henry",
                 "Mack Hollins",
@@ -35992,9 +36048,7 @@
                 "Courtland Sutton",
                 "Josh Jacobs",
                 "A.J. Brown",
-                "David Montgomery",
                 "Ty Johnson",
-                "Jerry Jeudy",
                 "Tee Higgins",
                 "Rico Dowdle",
                 "Jaylen Waddle",
@@ -36012,7 +36066,7 @@
                 "Brock Bowers",
                 "Jaylen Warren",
                 "Dylan Sampson",
-                "David Montgomery"
+                "Hunter Henry"
               ],
               "bench": [
                 "Andrei Iosivas",
@@ -36021,13 +36075,13 @@
                 "Cam Skattebo",
                 "Gunnar Helm",
                 "Zachariah Branch",
+                "Jam Miller",
+                "Harrison Wallace III",
                 "Davante Adams",
-                "Hunter Henry",
                 "Mack Hollins",
                 "Courtland Sutton",
                 "A.J. Brown",
                 "Ty Johnson",
-                "Jerry Jeudy",
                 "Rico Dowdle",
                 "Bryce Young",
                 "Michael Mayer"
@@ -36077,7 +36131,7 @@
               "2505",
               "7543",
               "11635",
-              "13274"
+              "5012"
             ],
             "bench": [
               "10232",
@@ -36086,11 +36140,11 @@
               "11647",
               "12487",
               "12520",
+              "13274",
               "13278",
               "13287",
               "421",
               "4454",
-              "5012",
               "5022",
               "5906",
               "6770",
@@ -36162,7 +36216,7 @@
                 "Darren Waller",
                 "Travis Etienne Jr.",
                 "Ladd McConkey",
-                "Germie Bernard"
+                "Mark Andrews"
               ],
               "bench": [
                 "Michael Wilson",
@@ -36171,11 +36225,11 @@
                 "Kimani Vidal",
                 "Terrance Ferguson",
                 "Xavier Restrepo",
+                "Germie Bernard",
                 "Max Klare",
                 "Jeremiyah Love",
                 "Matthew Stafford",
                 "Kendrick Bourne",
-                "Mark Andrews",
                 "Dallas Goedert",
                 "Dawson Knox",
                 "Joe Burrow",
@@ -45493,13 +45547,142 @@
             "waiver_budget": [],
             "settings": {},
             "metadata": {}
+          },
+          {
+            "week": 14,
+            "transaction_id": "1436614328852713472",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1796878056303,
+            "created_at": "2026-12-10T04:47:36.303000Z",
+            "status_updated": 1796878056303,
+            "status_updated_at": "2026-12-10T04:47:36.303000Z",
+            "creator_user_id": "471724614532198400",
+            "roster_ids": [
+              11
+            ],
+            "team_labels": [
+              "MOJO"
+            ],
+            "consenter_ids": [
+              11
+            ],
+            "consenter_team_labels": [
+              "MOJO"
+            ],
+            "adds": [
+              {
+                "player_id": "13403",
+                "player_name": "Jam Miller",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "5892",
+                "player_name": "David Montgomery",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          },
+          {
+            "week": 14,
+            "transaction_id": "1436858482786586624",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1796936267138,
+            "created_at": "2026-12-10T20:57:47.138000Z",
+            "status_updated": 1796936267138,
+            "status_updated_at": "2026-12-10T20:57:47.138000Z",
+            "creator_user_id": "471724614532198400",
+            "roster_ids": [
+              11
+            ],
+            "team_labels": [
+              "MOJO"
+            ],
+            "consenter_ids": [
+              11
+            ],
+            "consenter_team_labels": [
+              "MOJO"
+            ],
+            "adds": [
+              {
+                "player_id": "13670",
+                "player_name": "Harrison Wallace III",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "6783",
+                "player_name": "Jerry Jeudy",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          },
+          {
+            "week": 14,
+            "transaction_id": "1436884818603307008",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1796942546086,
+            "created_at": "2026-12-10T22:42:26.086000Z",
+            "status_updated": 1796942546086,
+            "status_updated_at": "2026-12-10T22:42:26.086000Z",
+            "creator_user_id": "464915162038530048",
+            "roster_ids": [
+              1
+            ],
+            "team_labels": [
+              "It’s Herbie Hancock"
+            ],
+            "consenter_ids": [
+              1
+            ],
+            "consenter_team_labels": [
+              "It’s Herbie Hancock"
+            ],
+            "adds": [
+              {
+                "player_id": "12482",
+                "player_name": "Savion Williams",
+                "roster_id": 1,
+                "team_label": "It’s Herbie Hancock"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "12542",
+                "player_name": "Efton Chism III",
+                "roster_id": 1,
+                "team_label": "It’s Herbie Hancock"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
           }
         ],
         "counts": {
-          "transactions": 2,
+          "transactions": 5,
           "trades": 0,
           "waivers": 0,
-          "free_agent_moves": 2
+          "free_agent_moves": 5
         }
       }
     },
@@ -54652,6 +54835,135 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436614328852713472",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796878056303,
+        "created_at": "2026-12-10T04:47:36.303000Z",
+        "status_updated": 1796878056303,
+        "status_updated_at": "2026-12-10T04:47:36.303000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13403",
+            "player_name": "Jam Miller",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "5892",
+            "player_name": "David Montgomery",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436858482786586624",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796936267138,
+        "created_at": "2026-12-10T20:57:47.138000Z",
+        "status_updated": 1796936267138,
+        "status_updated_at": "2026-12-10T20:57:47.138000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13670",
+            "player_name": "Harrison Wallace III",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "6783",
+            "player_name": "Jerry Jeudy",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436884818603307008",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796942546086,
+        "created_at": "2026-12-10T22:42:26.086000Z",
+        "status_updated": 1796942546086,
+        "status_updated_at": "2026-12-10T22:42:26.086000Z",
+        "creator_user_id": "464915162038530048",
+        "roster_ids": [
+          1
+        ],
+        "team_labels": [
+          "It’s Herbie Hancock"
+        ],
+        "consenter_ids": [
+          1
+        ],
+        "consenter_team_labels": [
+          "It’s Herbie Hancock"
+        ],
+        "adds": [
+          {
+            "player_id": "12482",
+            "player_name": "Savion Williams",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12542",
+            "player_name": "Efton Chism III",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "trades": [
@@ -63775,22 +64087,151 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436614328852713472",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796878056303,
+        "created_at": "2026-12-10T04:47:36.303000Z",
+        "status_updated": 1796878056303,
+        "status_updated_at": "2026-12-10T04:47:36.303000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13403",
+            "player_name": "Jam Miller",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "5892",
+            "player_name": "David Montgomery",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436858482786586624",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796936267138,
+        "created_at": "2026-12-10T20:57:47.138000Z",
+        "status_updated": 1796936267138,
+        "status_updated_at": "2026-12-10T20:57:47.138000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13670",
+            "player_name": "Harrison Wallace III",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "6783",
+            "player_name": "Jerry Jeudy",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436884818603307008",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1796942546086,
+        "created_at": "2026-12-10T22:42:26.086000Z",
+        "status_updated": 1796942546086,
+        "status_updated_at": "2026-12-10T22:42:26.086000Z",
+        "creator_user_id": "464915162038530048",
+        "roster_ids": [
+          1
+        ],
+        "team_labels": [
+          "It’s Herbie Hancock"
+        ],
+        "consenter_ids": [
+          1
+        ],
+        "consenter_team_labels": [
+          "It’s Herbie Hancock"
+        ],
+        "adds": [
+          {
+            "player_id": "12482",
+            "player_name": "Savion Williams",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12542",
+            "player_name": "Efton Chism III",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "counts": {
       "weeks": 14,
-      "transactions": 210,
+      "transactions": 213,
       "trades": 19,
       "waivers": 48,
-      "free_agent_moves": 142,
+      "free_agent_moves": 145,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 142,
+        "free_agent": 145,
         "trade": 19,
         "waiver": 48
       },
       "by_status": {
-        "complete": 193,
+        "complete": 196,
         "failed": 17
       }
     }
@@ -67790,7 +68231,6 @@
       "darnell washington": "9479",
       "darren waller": "2505",
       "davante adams": "2133",
-      "david montgomery": "5892",
       "david njoku": "4033",
       "dawson knox": "5906",
       "de'von achane": "9226",
@@ -67812,7 +68252,6 @@
       "drew allar": "13289",
       "drew lock": "5854",
       "dylan sampson": "12469",
-      "efton chism iii": "12542",
       "eli raridon": "13421",
       "eli stowers": "13349",
       "elic ayomanor": "12499",
@@ -67829,6 +68268,7 @@
       "greg dulcich": "8172",
       "gunnar helm": "12502",
       "harold fannin jr.": "12506",
+      "harrison wallace iii": "13670",
       "hunter henry": "3214",
       "isaac teslaa": "12535",
       "isaiah likely": "8131",
@@ -67851,6 +68291,7 @@
       "jalen coker": "11646",
       "jalen hurts": "6904",
       "jalen mcmillan": "11618",
+      "jam miller": "13403",
       "james conner": "4137",
       "james cook iii": "8138",
       "jameson williams": "8148",
@@ -67868,7 +68309,6 @@
       "jaylen wright": "11643",
       "jaylin noel": "12536",
       "jeremiyah love": "13287",
-      "jerry jeudy": "6783",
       "joe burrow": "6770",
       "joe milton": "11557",
       "jonah coleman": "13345",
@@ -67968,6 +68408,7 @@
       "sam roush": "13322",
       "samaje perine": "4147",
       "saquon barkley": "4866",
+      "savion williams": "12482",
       "sean tucker": "9506",
       "seth mcgowan": "13424",
       "shedeur sanders": "12524",

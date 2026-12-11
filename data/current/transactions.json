@@ -9294,13 +9294,142 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 14,
+          "transaction_id": "1436614328852713472",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796878056303,
+          "created_at": "2026-12-10T04:47:36.303000Z",
+          "status_updated": 1796878056303,
+          "status_updated_at": "2026-12-10T04:47:36.303000Z",
+          "creator_user_id": "471724614532198400",
+          "roster_ids": [
+            11
+          ],
+          "team_labels": [
+            "MOJO"
+          ],
+          "consenter_ids": [
+            11
+          ],
+          "consenter_team_labels": [
+            "MOJO"
+          ],
+          "adds": [
+            {
+              "player_id": "13403",
+              "player_name": "Jam Miller",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "5892",
+              "player_name": "David Montgomery",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
+        },
+        {
+          "week": 14,
+          "transaction_id": "1436858482786586624",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796936267138,
+          "created_at": "2026-12-10T20:57:47.138000Z",
+          "status_updated": 1796936267138,
+          "status_updated_at": "2026-12-10T20:57:47.138000Z",
+          "creator_user_id": "471724614532198400",
+          "roster_ids": [
+            11
+          ],
+          "team_labels": [
+            "MOJO"
+          ],
+          "consenter_ids": [
+            11
+          ],
+          "consenter_team_labels": [
+            "MOJO"
+          ],
+          "adds": [
+            {
+              "player_id": "13670",
+              "player_name": "Harrison Wallace III",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "6783",
+              "player_name": "Jerry Jeudy",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
+        },
+        {
+          "week": 14,
+          "transaction_id": "1436884818603307008",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1796942546086,
+          "created_at": "2026-12-10T22:42:26.086000Z",
+          "status_updated": 1796942546086,
+          "status_updated_at": "2026-12-10T22:42:26.086000Z",
+          "creator_user_id": "464915162038530048",
+          "roster_ids": [
+            1
+          ],
+          "team_labels": [
+            "It’s Herbie Hancock"
+          ],
+          "consenter_ids": [
+            1
+          ],
+          "consenter_team_labels": [
+            "It’s Herbie Hancock"
+          ],
+          "adds": [
+            {
+              "player_id": "12482",
+              "player_name": "Savion Williams",
+              "roster_id": 1,
+              "team_label": "It’s Herbie Hancock"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "12542",
+              "player_name": "Efton Chism III",
+              "roster_id": 1,
+              "team_label": "It’s Herbie Hancock"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
         }
       ],
       "counts": {
-        "transactions": 2,
+        "transactions": 5,
         "trades": 0,
         "waivers": 0,
-        "free_agent_moves": 2
+        "free_agent_moves": 5
       }
     }
   },
@@ -18453,6 +18582,135 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1436614328852713472",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796878056303,
+      "created_at": "2026-12-10T04:47:36.303000Z",
+      "status_updated": 1796878056303,
+      "status_updated_at": "2026-12-10T04:47:36.303000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "13403",
+          "player_name": "Jam Miller",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "5892",
+          "player_name": "David Montgomery",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1436858482786586624",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796936267138,
+      "created_at": "2026-12-10T20:57:47.138000Z",
+      "status_updated": 1796936267138,
+      "status_updated_at": "2026-12-10T20:57:47.138000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "13670",
+          "player_name": "Harrison Wallace III",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "6783",
+          "player_name": "Jerry Jeudy",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1436884818603307008",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796942546086,
+      "created_at": "2026-12-10T22:42:26.086000Z",
+      "status_updated": 1796942546086,
+      "status_updated_at": "2026-12-10T22:42:26.086000Z",
+      "creator_user_id": "464915162038530048",
+      "roster_ids": [
+        1
+      ],
+      "team_labels": [
+        "It’s Herbie Hancock"
+      ],
+      "consenter_ids": [
+        1
+      ],
+      "consenter_team_labels": [
+        "It’s Herbie Hancock"
+      ],
+      "adds": [
+        {
+          "player_id": "12482",
+          "player_name": "Savion Williams",
+          "roster_id": 1,
+          "team_label": "It’s Herbie Hancock"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12542",
+          "player_name": "Efton Chism III",
+          "roster_id": 1,
+          "team_label": "It’s Herbie Hancock"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -27576,22 +27834,151 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1436614328852713472",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796878056303,
+      "created_at": "2026-12-10T04:47:36.303000Z",
+      "status_updated": 1796878056303,
+      "status_updated_at": "2026-12-10T04:47:36.303000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "13403",
+          "player_name": "Jam Miller",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "5892",
+          "player_name": "David Montgomery",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1436858482786586624",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796936267138,
+      "created_at": "2026-12-10T20:57:47.138000Z",
+      "status_updated": 1796936267138,
+      "status_updated_at": "2026-12-10T20:57:47.138000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "13670",
+          "player_name": "Harrison Wallace III",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "6783",
+          "player_name": "Jerry Jeudy",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1436884818603307008",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1796942546086,
+      "created_at": "2026-12-10T22:42:26.086000Z",
+      "status_updated": 1796942546086,
+      "status_updated_at": "2026-12-10T22:42:26.086000Z",
+      "creator_user_id": "464915162038530048",
+      "roster_ids": [
+        1
+      ],
+      "team_labels": [
+        "It’s Herbie Hancock"
+      ],
+      "consenter_ids": [
+        1
+      ],
+      "consenter_team_labels": [
+        "It’s Herbie Hancock"
+      ],
+      "adds": [
+        {
+          "player_id": "12482",
+          "player_name": "Savion Williams",
+          "roster_id": 1,
+          "team_label": "It’s Herbie Hancock"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12542",
+          "player_name": "Efton Chism III",
+          "roster_id": 1,
+          "team_label": "It’s Herbie Hancock"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 14,
-    "transactions": 210,
+    "transactions": 213,
     "trades": 19,
     "waivers": 48,
-    "free_agent_moves": 142,
+    "free_agent_moves": 145,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 142,
+      "free_agent": 145,
       "trade": 19,
       "waiver": 48
     },
     "by_status": {
-      "complete": 193,
+      "complete": 196,
       "failed": 17
     }
   }

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-10T01:33:21.041312Z",
-    "source_snapshot_generated_at": "2026-12-10T01:33:17.819569Z",
+    "generated_at": "2026-12-11T04:28:46.053502Z",
+    "source_snapshot_generated_at": "2026-12-11T04:28:42.971828Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -52,13 +52,13 @@
     "included_weeks": 14,
     "matchups": 84,
     "matchup_roster_results": 168,
-    "required_player_ids": 376,
-    "compact_player_lookup": 376,
+    "required_player_ids": 378,
+    "compact_player_lookup": 378,
     "missing_player_ids": 0,
-    "transactions": 210,
+    "transactions": 213,
     "trades": 19,
     "waivers": 48,
-    "free_agent_moves": 142,
+    "free_agent_moves": 145,
     "drafts": 1,
     "draft_picks": 60,
     "draft_traded_picks": 8,
@@ -105,7 +105,7 @@
           "name": "Jayden Daniels",
           "team": "WAS",
           "position": "QB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12495",
@@ -462,11 +462,11 @@
           "injury_status": null
         },
         {
-          "player_id": "4037",
-          "name": "Chris Godwin Jr.",
-          "team": "TB",
-          "position": "WR",
-          "injury_status": "Questionable"
+          "player_id": "9480",
+          "name": "Brenton Strange",
+          "team": "JAX",
+          "position": "TE",
+          "injury_status": null
         },
         {
           "player_id": "13345",
@@ -476,9 +476,9 @@
           "injury_status": null
         },
         {
-          "player_id": "8132",
-          "name": "Tyler Allgeier",
-          "team": "ARI",
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "team": "NYJ",
           "position": "RB",
           "injury_status": null
         }
@@ -878,18 +878,11 @@
           "injury_status": null
         },
         {
-          "player_id": "8150",
-          "name": "Kyren Williams",
-          "team": "LAR",
+          "player_id": "7611",
+          "name": "Rhamondre Stevenson",
+          "team": "NE",
           "position": "RB",
-          "injury_status": "Questionable"
-        },
-        {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
-          "team": "DAL",
-          "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6794",
@@ -899,9 +892,16 @@
           "injury_status": null
         },
         {
-          "player_id": "8130",
-          "name": "Trey McBride",
-          "team": "ARI",
+          "player_id": "11646",
+          "name": "Jalen Coker",
+          "team": "CAR",
+          "position": "WR",
+          "injury_status": null
+        },
+        {
+          "player_id": "8131",
+          "name": "Isaiah Likely",
+          "team": "NYG",
           "position": "TE",
           "injury_status": null
         },
@@ -920,10 +920,10 @@
           "injury_status": null
         },
         {
-          "player_id": "7611",
-          "name": "Rhamondre Stevenson",
-          "team": "NE",
-          "position": "RB",
+          "player_id": "9500",
+          "name": "Josh Downs",
+          "team": "KC",
+          "position": "WR",
           "injury_status": null
         }
       ],
@@ -1118,7 +1118,7 @@
           "name": "Jakobi Meyers",
           "team": "JAX",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9484",
@@ -1218,8 +1218,8 @@
           "injury_status": null
         },
         {
-          "player_id": "10226",
-          "name": "Andrei Iosivas",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "team": "CIN",
           "position": "WR",
           "injury_status": null
@@ -1232,11 +1232,11 @@
           "injury_status": null
         },
         {
-          "player_id": "3214",
-          "name": "Hunter Henry",
-          "team": "NE",
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "team": "LV",
           "position": "TE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8228",
@@ -1246,18 +1246,18 @@
           "injury_status": null
         },
         {
-          "player_id": "7021",
-          "name": "Rico Dowdle",
-          "team": "PIT",
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "team": "CLE",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
-          "team": "HOU",
-          "position": "RB",
-          "injury_status": "IR"
+          "player_id": "3214",
+          "name": "Hunter Henry",
+          "team": "NE",
+          "position": "TE",
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -1364,10 +1364,10 @@
           "injury_status": null
         },
         {
-          "player_id": "13274",
-          "name": "Germie Bernard",
-          "team": "PIT",
-          "position": "WR",
+          "player_id": "5012",
+          "name": "Mark Andrews",
+          "team": "BAL",
+          "position": "TE",
           "injury_status": null
         }
       ],
@@ -3245,7 +3245,7 @@
               {
                 "roster_id": 1,
                 "team_label": "It’s Herbie Hancock",
-                "points": 0.0,
+                "points": 10.0,
                 "custom_points": null
               },
               {
@@ -3255,7 +3255,11 @@
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 1,
+              "team_label": "It’s Herbie Hancock",
+              "points": 10.0
+            }
           },
           {
             "matchup_id": "2",
@@ -3263,7 +3267,7 @@
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 0.0,
+                "points": 7.3,
                 "custom_points": null
               },
               {
@@ -3273,7 +3277,11 @@
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 11,
+              "team_label": "MOJO",
+              "points": 7.3
+            }
           },
           {
             "matchup_id": "3",
@@ -3287,11 +3295,15 @@
               {
                 "roster_id": 6,
                 "team_label": "andrewwelle",
-                "points": 0.0,
+                "points": 13.24,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 6,
+              "team_label": "andrewwelle",
+              "points": 13.24
+            }
           },
           {
             "matchup_id": "4",
@@ -3299,17 +3311,21 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 0.0,
+                "points": 1.1,
                 "custom_points": null
               },
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 0.0,
+                "points": 9.8,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 10,
+              "team_label": "Goin in Ra",
+              "points": 9.8
+            }
           },
           {
             "matchup_id": "5",
@@ -3335,17 +3351,21 @@
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 0.0,
+                "points": 11.0,
                 "custom_points": null
               },
               {
                 "roster_id": 8,
                 "team_label": "Shedeur? Hardly know her!",
-                "points": 0.0,
+                "points": 22.8,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 8,
+              "team_label": "Shedeur? Hardly know her!",
+              "points": 22.8
+            }
           }
         ],
         "counts": {
@@ -3363,18 +3383,18 @@
   "transactions": {
     "counts": {
       "weeks": 14,
-      "transactions": 210,
+      "transactions": 213,
       "trades": 19,
       "waivers": 48,
-      "free_agent_moves": 142,
+      "free_agent_moves": 145,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 142,
+        "free_agent": 145,
         "trade": 19,
         "waiver": 48
       },
       "by_status": {
-        "complete": 193,
+        "complete": 196,
         "failed": 17
       }
     },
@@ -3398,16 +3418,16 @@
         "free_agent_moves": 9
       },
       "1": {
-        "transactions": 26,
+        "transactions": 27,
         "trades": 7,
         "waivers": 3,
-        "free_agent_moves": 16
+        "free_agent_moves": 17
       },
       "11": {
-        "transactions": 40,
+        "transactions": 42,
         "trades": 6,
         "waivers": 5,
-        "free_agent_moves": 29
+        "free_agent_moves": 31
       },
       "2": {
         "transactions": 46,
@@ -3453,6 +3473,87 @@
       }
     },
     "recent_transactions": [
+      {
+        "week": 14,
+        "transaction_id": "1436884818603307008",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-10T22:42:26.086000Z",
+        "team_labels": [
+          "It’s Herbie Hancock"
+        ],
+        "adds": [
+          {
+            "player_id": "12482",
+            "player_name": "Savion Williams",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12542",
+            "player_name": "Efton Chism III",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "draft_picks": []
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436858482786586624",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-10T20:57:47.138000Z",
+        "team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13670",
+            "player_name": "Harrison Wallace III",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "6783",
+            "player_name": "Jerry Jeudy",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": []
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436614328852713472",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-10T04:47:36.303000Z",
+        "team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "13403",
+            "player_name": "Jam Miller",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "5892",
+            "player_name": "David Montgomery",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": []
+      },
       {
         "week": 14,
         "transaction_id": "1436428306357424128",
@@ -3973,87 +4074,6 @@
             "player_name": "Dare Ogunbowale",
             "roster_id": 2,
             "team_label": "Washington Monument"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 11,
-        "transaction_id": "1430996394730086400",
-        "type": "waiver",
-        "status": "complete",
-        "created_at": "2026-11-24T16:43:56.433000Z",
-        "team_labels": [
-          "Washington Monument"
-        ],
-        "adds": [
-          {
-            "player_id": "12496",
-            "player_name": "Tai Felton",
-            "roster_id": 2,
-            "team_label": "Washington Monument"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "96",
-            "player_name": "Aaron Rodgers",
-            "roster_id": 2,
-            "team_label": "Washington Monument"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 11,
-        "transaction_id": "1430937438947139584",
-        "type": "waiver",
-        "status": "complete",
-        "created_at": "2026-11-24T12:49:40.278000Z",
-        "team_labels": [
-          "Shedeur? Hardly know her!"
-        ],
-        "adds": [
-          {
-            "player_id": "4017",
-            "player_name": "Deshaun Watson",
-            "roster_id": 8,
-            "team_label": "Shedeur? Hardly know her!"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "11199",
-            "player_name": "Emari Demercado",
-            "roster_id": 8,
-            "team_label": "Shedeur? Hardly know her!"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 11,
-        "transaction_id": "1430809602856861696",
-        "type": "waiver",
-        "status": "complete",
-        "created_at": "2026-11-24T04:21:41.780000Z",
-        "team_labels": [
-          "MOJO"
-        ],
-        "adds": [
-          {
-            "player_id": "4066",
-            "player_name": "Evan Engram",
-            "roster_id": 11,
-            "team_label": "MOJO"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "11593",
-            "player_name": "Brevyn Spann-Ford",
-            "roster_id": 11,
-            "team_label": "MOJO"
           }
         ],
         "draft_picks": []
