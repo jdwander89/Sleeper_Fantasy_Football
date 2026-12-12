@@ -180,7 +180,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RB",
@@ -639,7 +639,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 2,
     "age": 23,
     "depth_chart_position": "LWR",
@@ -741,7 +741,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -828,7 +828,7 @@
     "status": "Active",
     "injury_status": null,
     "years_exp": 2,
-    "age": 28,
+    "age": 29,
     "depth_chart_position": "SWR",
     "search_rank": 209
   },
@@ -928,7 +928,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "RB",
@@ -1098,7 +1098,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Doubtful",
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "RB",
@@ -1183,7 +1183,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "RWR",
@@ -1234,7 +1234,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "TE",
@@ -1302,7 +1302,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "RB",
@@ -1372,7 +1372,7 @@
     "status": "Active",
     "injury_status": null,
     "years_exp": 1,
-    "age": 22,
+    "age": 23,
     "depth_chart_position": "RWR",
     "search_rank": 40
   },
@@ -1829,8 +1829,8 @@
     "fantasy_positions": [
       "RB"
     ],
-    "status": "Active",
-    "injury_status": "Questionable",
+    "status": "Inactive",
+    "injury_status": "IR",
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "RB",
@@ -1972,23 +1972,6 @@
     "depth_chart_position": "RB",
     "search_rank": 167
   },
-  "13289": {
-    "player_id": "13289",
-    "name": "Drew Allar",
-    "first_name": "Drew",
-    "last_name": "Allar",
-    "team": "PIT",
-    "position": "QB",
-    "fantasy_positions": [
-      "QB"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 0,
-    "age": 22,
-    "depth_chart_position": "QB",
-    "search_rank": 362
-  },
   "13293": {
     "player_id": "13293",
     "name": "Ja'Kobi Lane",
@@ -2068,7 +2051,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "SWR",
@@ -2170,7 +2153,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "SWR",
@@ -2272,7 +2255,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "LWR",
@@ -2512,7 +2495,7 @@
     "status": "Active",
     "injury_status": "Out",
     "years_exp": 0,
-    "age": 22,
+    "age": 23,
     "depth_chart_position": "SWR",
     "search_rank": 452
   },
@@ -2799,7 +2782,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "TE",
@@ -3207,7 +3190,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 8,
     "age": 31,
     "depth_chart_position": "TE",
@@ -3365,6 +3348,23 @@
     "age": 30,
     "depth_chart_position": "SWR",
     "search_rank": 130
+  },
+  "5892": {
+    "player_id": "5892",
+    "name": "David Montgomery",
+    "first_name": "David",
+    "last_name": "Montgomery",
+    "team": "HOU",
+    "position": "RB",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "status": "Inactive",
+    "injury_status": "IR",
+    "years_exp": 7,
+    "age": 29,
+    "depth_chart_position": "RB",
+    "search_rank": 42
   },
   "5906": {
     "player_id": "5906",
@@ -3751,7 +3751,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 5,
     "age": 28,
     "depth_chart_position": "LWR",
@@ -3887,7 +3887,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Doubtful",
     "years_exp": 5,
     "age": 27,
     "depth_chart_position": "LWR",
@@ -4040,7 +4040,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "RWR",
@@ -4329,7 +4329,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "RB",
@@ -4397,7 +4397,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "LWR",
@@ -4669,7 +4669,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 25,
     "depth_chart_position": "TE",
@@ -4856,7 +4856,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "RWR",
@@ -5063,7 +5063,7 @@
     "injury_status": null,
     "years_exp": 3,
     "age": 26,
-    "depth_chart_position": null,
+    "depth_chart_position": "LWR",
     "search_rank": 667
   },
   "11199": {
@@ -5456,6 +5456,23 @@
     "age": 23,
     "depth_chart_position": "LWR",
     "search_rank": 201
+  },
+  "13289": {
+    "player_id": "13289",
+    "name": "Drew Allar",
+    "first_name": "Drew",
+    "last_name": "Allar",
+    "team": "PIT",
+    "position": "QB",
+    "fantasy_positions": [
+      "QB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 0,
+    "age": 22,
+    "depth_chart_position": "QB",
+    "search_rank": 362
   },
   "13299": {
     "player_id": "13299",
@@ -5933,23 +5950,6 @@
     "depth_chart_position": "QB",
     "search_rank": 89
   },
-  "5892": {
-    "player_id": "5892",
-    "name": "David Montgomery",
-    "first_name": "David",
-    "last_name": "Montgomery",
-    "team": "HOU",
-    "position": "RB",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "status": "Inactive",
-    "injury_status": "IR",
-    "years_exp": 7,
-    "age": 29,
-    "depth_chart_position": "RB",
-    "search_rank": 42
-  },
   "5970": {
     "player_id": "5970",
     "name": "Greg Dortch",
@@ -6046,7 +6046,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 6,
     "age": 27,
     "depth_chart_position": "RWR",

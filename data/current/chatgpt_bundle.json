@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-11T04:28:42.944684Z",
+    "generated_at": "2026-12-12T04:18:29.352417Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -1084,20 +1084,20 @@
       ],
       "starters": [
         "11566",
-        "12495",
+        "11576",
         "12533",
         "12501",
         "13296",
         "13421",
         "9756",
         "13281",
-        "11576"
+        "11625"
       ],
       "bench": [
         "11624",
-        "11625",
         "11643",
         "12482",
+        "12495",
         "12498",
         "13302",
         "13305",
@@ -1149,20 +1149,20 @@
         ],
         "starters": [
           "Jayden Daniels",
-          "Ollie Gordon II",
+          "Braelon Allen",
           "Jacory Croskey-Merritt",
           "Matthew Golden",
           "Caleb Douglas",
           "Eli Raridon",
           "Jordan Addison",
           "Jordyn Tyson",
-          "Braelon Allen"
+          "Adonai Mitchell"
         ],
         "bench": [
           "Xavier Worthy",
-          "Adonai Mitchell",
           "Jaylen Wright",
           "Savion Williams",
+          "Ollie Gordon II",
           "Mason Taylor",
           "Adam Randall",
           "Mike Washington Jr.",
@@ -1217,7 +1217,6 @@
         "12718",
         "13276",
         "13282",
-        "13289",
         "13294",
         "13297",
         "13322",
@@ -1225,6 +1224,7 @@
         "13413",
         "13417",
         "13424",
+        "5892",
         "6904",
         "7523",
         "8210",
@@ -1249,13 +1249,13 @@
         "12496",
         "12517",
         "13282",
-        "13289",
         "13294",
         "13297",
         "13322",
         "13338",
         "13413",
         "13424",
+        "5892",
         "8676",
         "9504",
         "9754"
@@ -1282,7 +1282,6 @@
           "Konata Mumpfield",
           "Omar Cooper Jr.",
           "Jack Endries",
-          "Drew Allar",
           "Makai Lemon",
           "Reggie Virgil",
           "Sam Roush",
@@ -1290,6 +1289,7 @@
           "Cyrus Allen",
           "De'Zhaun Stribling",
           "Seth McGowan",
+          "David Montgomery",
           "Jalen Hurts",
           "Trevor Lawrence",
           "Chig Okonkwo",
@@ -1314,13 +1314,13 @@
           "Tai Felton",
           "Colston Loveland",
           "Jack Endries",
-          "Drew Allar",
           "Makai Lemon",
           "Reggie Virgil",
           "Sam Roush",
           "Kevin Coleman Jr.",
           "Cyrus Allen",
           "Seth McGowan",
+          "David Montgomery",
           "Rashid Shaheed",
           "Kayshon Boutte",
           "Quentin Johnston"
@@ -2995,7 +2995,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RB",
@@ -3454,7 +3454,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 2,
         "age": 23,
         "depth_chart_position": "LWR",
@@ -3556,7 +3556,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3643,7 +3643,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 2,
-        "age": 28,
+        "age": 29,
         "depth_chart_position": "SWR",
         "search_rank": 209
       },
@@ -3743,7 +3743,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "RB",
@@ -3913,7 +3913,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Doubtful",
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "RB",
@@ -3998,7 +3998,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RWR",
@@ -4049,7 +4049,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "TE",
@@ -4117,7 +4117,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RB",
@@ -4187,7 +4187,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 1,
-        "age": 22,
+        "age": 23,
         "depth_chart_position": "RWR",
         "search_rank": 40
       },
@@ -4644,8 +4644,8 @@
         "fantasy_positions": [
           "RB"
         ],
-        "status": "Active",
-        "injury_status": "Questionable",
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "RB",
@@ -4787,23 +4787,6 @@
         "depth_chart_position": "RB",
         "search_rank": 167
       },
-      "13289": {
-        "player_id": "13289",
-        "name": "Drew Allar",
-        "first_name": "Drew",
-        "last_name": "Allar",
-        "team": "PIT",
-        "position": "QB",
-        "fantasy_positions": [
-          "QB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 0,
-        "age": 22,
-        "depth_chart_position": "QB",
-        "search_rank": 362
-      },
       "13293": {
         "player_id": "13293",
         "name": "Ja'Kobi Lane",
@@ -4883,7 +4866,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
@@ -4985,7 +4968,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
@@ -5087,7 +5070,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "LWR",
@@ -5327,7 +5310,7 @@
         "status": "Active",
         "injury_status": "Out",
         "years_exp": 0,
-        "age": 22,
+        "age": 23,
         "depth_chart_position": "SWR",
         "search_rank": 452
       },
@@ -5614,7 +5597,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 9,
         "age": 30,
         "depth_chart_position": "TE",
@@ -6022,7 +6005,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 8,
         "age": 31,
         "depth_chart_position": "TE",
@@ -6180,6 +6163,23 @@
         "age": 30,
         "depth_chart_position": "SWR",
         "search_rank": 130
+      },
+      "5892": {
+        "player_id": "5892",
+        "name": "David Montgomery",
+        "first_name": "David",
+        "last_name": "Montgomery",
+        "team": "HOU",
+        "position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "status": "Inactive",
+        "injury_status": "IR",
+        "years_exp": 7,
+        "age": 29,
+        "depth_chart_position": "RB",
+        "search_rank": 42
       },
       "5906": {
         "player_id": "5906",
@@ -6566,7 +6566,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 5,
         "age": 28,
         "depth_chart_position": "LWR",
@@ -6702,7 +6702,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Doubtful",
         "years_exp": 5,
         "age": 27,
         "depth_chart_position": "LWR",
@@ -6855,7 +6855,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RWR",
@@ -7144,7 +7144,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RB",
@@ -7212,7 +7212,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "LWR",
@@ -7484,7 +7484,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "TE",
@@ -7671,7 +7671,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -7878,7 +7878,7 @@
         "injury_status": null,
         "years_exp": 3,
         "age": 26,
-        "depth_chart_position": null,
+        "depth_chart_position": "LWR",
         "search_rank": 667
       },
       "11199": {
@@ -8271,6 +8271,23 @@
         "age": 23,
         "depth_chart_position": "LWR",
         "search_rank": 201
+      },
+      "13289": {
+        "player_id": "13289",
+        "name": "Drew Allar",
+        "first_name": "Drew",
+        "last_name": "Allar",
+        "team": "PIT",
+        "position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 0,
+        "age": 22,
+        "depth_chart_position": "QB",
+        "search_rank": 362
       },
       "13299": {
         "player_id": "13299",
@@ -8748,23 +8765,6 @@
         "depth_chart_position": "QB",
         "search_rank": 89
       },
-      "5892": {
-        "player_id": "5892",
-        "name": "David Montgomery",
-        "first_name": "David",
-        "last_name": "Montgomery",
-        "team": "HOU",
-        "position": "RB",
-        "fantasy_positions": [
-          "RB"
-        ],
-        "status": "Inactive",
-        "injury_status": "IR",
-        "years_exp": 7,
-        "age": 29,
-        "depth_chart_position": "RB",
-        "search_rank": 42
-      },
       "5970": {
         "player_id": "5970",
         "name": "Greg Dortch",
@@ -8861,7 +8861,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 6,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -34494,20 +34494,20 @@
             ],
             "starters": [
               "11566",
-              "12495",
+              "11576",
               "12533",
               "12501",
               "13296",
               "13421",
               "9756",
               "13281",
-              "11576"
+              "11625"
             ],
             "bench": [
               "11624",
-              "11625",
               "11643",
               "12482",
+              "12495",
               "12498",
               "12529",
               "13302",
@@ -34579,20 +34579,20 @@
               ],
               "starters": [
                 "Jayden Daniels",
-                "Ollie Gordon II",
+                "Braelon Allen",
                 "Jacory Croskey-Merritt",
                 "Matthew Golden",
                 "Caleb Douglas",
                 "Eli Raridon",
                 "Jordan Addison",
                 "Jordyn Tyson",
-                "Braelon Allen"
+                "Adonai Mitchell"
               ],
               "bench": [
                 "Xavier Worthy",
-                "Adonai Mitchell",
                 "Jaylen Wright",
                 "Savion Williams",
+                "Ollie Gordon II",
                 "Mason Taylor",
                 "TreVeyon Henderson",
                 "Adam Randall",
@@ -34626,7 +34626,6 @@
               "12718",
               "13276",
               "13282",
-              "13289",
               "13294",
               "13297",
               "13322",
@@ -34634,6 +34633,7 @@
               "13413",
               "13417",
               "13424",
+              "5892",
               "6904",
               "7523",
               "8210",
@@ -34658,7 +34658,6 @@
               "12496",
               "12517",
               "13282",
-              "13289",
               "13294",
               "13297",
               "13322",
@@ -34666,6 +34665,7 @@
               "13413",
               "13417",
               "13424",
+              "5892",
               "6904",
               "8676",
               "9504",
@@ -34682,7 +34682,6 @@
               "12718": 0.0,
               "13276": 0.0,
               "13282": 0.0,
-              "13289": 0.0,
               "13294": 0.0,
               "13297": 0.0,
               "13322": 0.0,
@@ -34690,6 +34689,7 @@
               "13413": 0.0,
               "13417": 0.0,
               "13424": 0.0,
+              "5892": 0.0,
               "6904": 0.0,
               "7523": 0.0,
               "8210": 0.0,
@@ -34711,7 +34711,6 @@
                 "Konata Mumpfield",
                 "Omar Cooper Jr.",
                 "Jack Endries",
-                "Drew Allar",
                 "Makai Lemon",
                 "Reggie Virgil",
                 "Sam Roush",
@@ -34719,6 +34718,7 @@
                 "Cyrus Allen",
                 "De'Zhaun Stribling",
                 "Seth McGowan",
+                "David Montgomery",
                 "Jalen Hurts",
                 "Trevor Lawrence",
                 "Chig Okonkwo",
@@ -34743,7 +34743,6 @@
                 "Tai Felton",
                 "Colston Loveland",
                 "Jack Endries",
-                "Drew Allar",
                 "Makai Lemon",
                 "Reggie Virgil",
                 "Sam Roush",
@@ -34751,6 +34750,7 @@
                 "Cyrus Allen",
                 "De'Zhaun Stribling",
                 "Seth McGowan",
+                "David Montgomery",
                 "Jalen Hurts",
                 "Rashid Shaheed",
                 "Kayshon Boutte",
@@ -45593,6 +45593,54 @@
           },
           {
             "week": 14,
+            "transaction_id": "1436854625276817408",
+            "type": "waiver",
+            "status": "complete",
+            "created": 1796935347436,
+            "created_at": "2026-12-10T20:42:27.436000Z",
+            "status_updated": 1797047780430,
+            "status_updated_at": "2026-12-12T03:56:20.430000Z",
+            "creator_user_id": "471403228244733952",
+            "roster_ids": [
+              2
+            ],
+            "team_labels": [
+              "Washington Monument"
+            ],
+            "consenter_ids": [
+              2
+            ],
+            "consenter_team_labels": [
+              "Washington Monument"
+            ],
+            "adds": [
+              {
+                "player_id": "5892",
+                "player_name": "David Montgomery",
+                "roster_id": 2,
+                "team_label": "Washington Monument"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "13289",
+                "player_name": "Drew Allar",
+                "roster_id": 2,
+                "team_label": "Washington Monument"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {
+              "seq": 0,
+              "waiver_bid": 0
+            },
+            "metadata": {
+              "notes": "Your waiver claim was processed successfully!"
+            }
+          },
+          {
+            "week": 14,
             "transaction_id": "1436858482786586624",
             "type": "free_agent",
             "status": "complete",
@@ -45679,9 +45727,9 @@
           }
         ],
         "counts": {
-          "transactions": 5,
+          "transactions": 6,
           "trades": 0,
-          "waivers": 0,
+          "waivers": 1,
           "free_agent_moves": 5
         }
       }
@@ -54881,6 +54929,54 @@
       },
       {
         "week": 14,
+        "transaction_id": "1436854625276817408",
+        "type": "waiver",
+        "status": "complete",
+        "created": 1796935347436,
+        "created_at": "2026-12-10T20:42:27.436000Z",
+        "status_updated": 1797047780430,
+        "status_updated_at": "2026-12-12T03:56:20.430000Z",
+        "creator_user_id": "471403228244733952",
+        "roster_ids": [
+          2
+        ],
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "consenter_ids": [
+          2
+        ],
+        "consenter_team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "5892",
+            "player_name": "David Montgomery",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13289",
+            "player_name": "Drew Allar",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 0,
+          "waiver_bid": 0
+        },
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        }
+      },
+      {
+        "week": 14,
         "transaction_id": "1436858482786586624",
         "type": "free_agent",
         "status": "complete",
@@ -58496,6 +58592,54 @@
         },
         "metadata": {
           "notes": "This player was claimed by another owner."
+        }
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436854625276817408",
+        "type": "waiver",
+        "status": "complete",
+        "created": 1796935347436,
+        "created_at": "2026-12-10T20:42:27.436000Z",
+        "status_updated": 1797047780430,
+        "status_updated_at": "2026-12-12T03:56:20.430000Z",
+        "creator_user_id": "471403228244733952",
+        "roster_ids": [
+          2
+        ],
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "consenter_ids": [
+          2
+        ],
+        "consenter_team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "5892",
+            "player_name": "David Montgomery",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13289",
+            "player_name": "Drew Allar",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 0,
+          "waiver_bid": 0
+        },
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
         }
       }
     ],
@@ -64220,18 +64364,18 @@
     ],
     "counts": {
       "weeks": 14,
-      "transactions": 213,
+      "transactions": 214,
       "trades": 19,
-      "waivers": 48,
+      "waivers": 49,
       "free_agent_moves": 145,
       "by_type": {
         "commissioner": 1,
         "free_agent": 145,
         "trade": 19,
-        "waiver": 48
+        "waiver": 49
       },
       "by_status": {
-        "complete": 196,
+        "complete": 197,
         "failed": 17
       }
     }
@@ -68231,6 +68375,7 @@
       "darnell washington": "9479",
       "darren waller": "2505",
       "davante adams": "2133",
+      "david montgomery": "5892",
       "david njoku": "4033",
       "dawson knox": "5906",
       "de'von achane": "9226",
@@ -68249,7 +68394,6 @@
       "dontayvion wicks": "9486",
       "drake london": "8112",
       "drake maye": "11564",
-      "drew allar": "13289",
       "drew lock": "5854",
       "dylan sampson": "12469",
       "eli raridon": "13421",

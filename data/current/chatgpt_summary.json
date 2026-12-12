@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-11T04:28:46.053502Z",
-    "source_snapshot_generated_at": "2026-12-11T04:28:42.971828Z",
+    "generated_at": "2026-12-12T04:18:31.585710Z",
+    "source_snapshot_generated_at": "2026-12-12T04:18:29.391415Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -55,9 +55,9 @@
     "required_player_ids": 378,
     "compact_player_lookup": 378,
     "missing_player_ids": 0,
-    "transactions": 213,
+    "transactions": 214,
     "trades": 19,
-    "waivers": 48,
+    "waivers": 49,
     "free_agent_moves": 145,
     "drafts": 1,
     "draft_picks": 60,
@@ -108,11 +108,11 @@
           "injury_status": null
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon II",
-          "team": "MIA",
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "team": "NYJ",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12533",
@@ -126,7 +126,7 @@
           "name": "Matthew Golden",
           "team": "GB",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13296",
@@ -157,10 +157,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
           "team": "NYJ",
-          "position": "RB",
+          "position": "WR",
           "injury_status": null
         }
       ],
@@ -205,8 +205,8 @@
         "reserve": 2
       },
       "position_counts": {
-        "QB": 3,
-        "RB": 4,
+        "QB": 2,
+        "RB": 5,
         "TE": 4,
         "WR": 14
       },
@@ -348,7 +348,7 @@
           "name": "DeVonta Smith",
           "team": "PHI",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "2449",
@@ -688,7 +688,7 @@
           "name": "Harold Fannin Jr.",
           "team": "CLE",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4199",
@@ -778,7 +778,7 @@
           "name": "Christian Watson",
           "team": "GB",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12526",
@@ -799,14 +799,14 @@
           "name": "KC Concepcion Jr.",
           "team": "CLE",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11632",
           "name": "Malik Nabers",
           "team": "NYG",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9488",
@@ -1319,7 +1319,7 @@
           "name": "Quinshon Judkins",
           "team": "CLE",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "4866",
@@ -3383,18 +3383,18 @@
   "transactions": {
     "counts": {
       "weeks": 14,
-      "transactions": 213,
+      "transactions": 214,
       "trades": 19,
-      "waivers": 48,
+      "waivers": 49,
       "free_agent_moves": 145,
       "by_type": {
         "commissioner": 1,
         "free_agent": 145,
         "trade": 19,
-        "waiver": 48
+        "waiver": 49
       },
       "by_status": {
-        "complete": 196,
+        "complete": 197,
         "failed": 17
       }
     },
@@ -3430,9 +3430,9 @@
         "free_agent_moves": 31
       },
       "2": {
-        "transactions": 46,
+        "transactions": 47,
         "trades": 13,
-        "waivers": 10,
+        "waivers": 11,
         "free_agent_moves": 22
       },
       "10": {
@@ -3523,6 +3523,33 @@
             "player_name": "Jerry Jeudy",
             "roster_id": 11,
             "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": []
+      },
+      {
+        "week": 14,
+        "transaction_id": "1436854625276817408",
+        "type": "waiver",
+        "status": "complete",
+        "created_at": "2026-12-10T20:42:27.436000Z",
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "5892",
+            "player_name": "David Montgomery",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13289",
+            "player_name": "Drew Allar",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
           }
         ],
         "draft_picks": []
@@ -4049,33 +4076,6 @@
           }
         ],
         "drops": [],
-        "draft_picks": []
-      },
-      {
-        "week": 12,
-        "transaction_id": "1431405255756619776",
-        "type": "free_agent",
-        "status": "complete",
-        "created_at": "2026-11-25T19:48:36.497000Z",
-        "team_labels": [
-          "Washington Monument"
-        ],
-        "adds": [
-          {
-            "player_id": "4972",
-            "player_name": "Mason Rudolph",
-            "roster_id": 2,
-            "team_label": "Washington Monument"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "4718",
-            "player_name": "Dare Ogunbowale",
-            "roster_id": 2,
-            "team_label": "Washington Monument"
-          }
-        ],
         "draft_picks": []
       }
     ]
