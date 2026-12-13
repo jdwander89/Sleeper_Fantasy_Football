@@ -9471,13 +9471,99 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 14,
+          "transaction_id": "1437515441235832832",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797092898237,
+          "created_at": "2026-12-12T16:28:18.237000Z",
+          "status_updated": 1797092898237,
+          "status_updated_at": "2026-12-12T16:28:18.237000Z",
+          "creator_user_id": "471724614532198400",
+          "roster_ids": [
+            11
+          ],
+          "team_labels": [
+            "MOJO"
+          ],
+          "consenter_ids": [
+            11
+          ],
+          "consenter_team_labels": [
+            "MOJO"
+          ],
+          "adds": [
+            {
+              "player_id": "11199",
+              "player_name": "Emari Demercado",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "13403",
+              "player_name": "Jam Miller",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
+        },
+        {
+          "week": 14,
+          "transaction_id": "1437515908049309696",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797093009534,
+          "created_at": "2026-12-12T16:30:09.534000Z",
+          "status_updated": 1797093009534,
+          "status_updated_at": "2026-12-12T16:30:09.534000Z",
+          "creator_user_id": "471724614532198400",
+          "roster_ids": [
+            11
+          ],
+          "team_labels": [
+            "MOJO"
+          ],
+          "consenter_ids": [
+            11
+          ],
+          "consenter_team_labels": [
+            "MOJO"
+          ],
+          "adds": [
+            {
+              "player_id": "2359",
+              "player_name": "Ameer Abdullah",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "12502",
+              "player_name": "Gunnar Helm",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
         }
       ],
       "counts": {
-        "transactions": 6,
+        "transactions": 8,
         "trades": 0,
         "waivers": 1,
-        "free_agent_moves": 5
+        "free_agent_moves": 7
       }
     }
   },
@@ -18807,6 +18893,92 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1437515441235832832",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797092898237,
+      "created_at": "2026-12-12T16:28:18.237000Z",
+      "status_updated": 1797092898237,
+      "status_updated_at": "2026-12-12T16:28:18.237000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "11199",
+          "player_name": "Emari Demercado",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13403",
+          "player_name": "Jam Miller",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1437515908049309696",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797093009534,
+      "created_at": "2026-12-12T16:30:09.534000Z",
+      "status_updated": 1797093009534,
+      "status_updated_at": "2026-12-12T16:30:09.534000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "2359",
+          "player_name": "Ameer Abdullah",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12502",
+          "player_name": "Gunnar Helm",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -28107,22 +28279,108 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1437515441235832832",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797092898237,
+      "created_at": "2026-12-12T16:28:18.237000Z",
+      "status_updated": 1797092898237,
+      "status_updated_at": "2026-12-12T16:28:18.237000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "11199",
+          "player_name": "Emari Demercado",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13403",
+          "player_name": "Jam Miller",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1437515908049309696",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797093009534,
+      "created_at": "2026-12-12T16:30:09.534000Z",
+      "status_updated": 1797093009534,
+      "status_updated_at": "2026-12-12T16:30:09.534000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "2359",
+          "player_name": "Ameer Abdullah",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12502",
+          "player_name": "Gunnar Helm",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 14,
-    "transactions": 214,
+    "transactions": 216,
     "trades": 19,
     "waivers": 49,
-    "free_agent_moves": 145,
+    "free_agent_moves": 147,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 145,
+      "free_agent": 147,
       "trade": 19,
       "waiver": 49
     },
     "by_status": {
-      "complete": 197,
+      "complete": 199,
       "failed": 17
     }
   }

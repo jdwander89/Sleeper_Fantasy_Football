@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-12T04:18:29.352417Z",
+    "generated_at": "2026-12-13T03:00:11.979297Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -1083,7 +1083,7 @@
         "9758"
       ],
       "starters": [
-        "11566",
+        "9758",
         "11576",
         "12533",
         "12501",
@@ -1094,6 +1094,7 @@
         "11625"
       ],
       "bench": [
+        "11566",
         "11624",
         "11643",
         "12482",
@@ -1106,8 +1107,7 @@
         "13402",
         "13411",
         "8136",
-        "9229",
-        "9758"
+        "9229"
       ],
       "reserve": [
         "12529",
@@ -1148,7 +1148,7 @@
           "C.J. Stroud"
         ],
         "starters": [
-          "Jayden Daniels",
+          "C.J. Stroud",
           "Braelon Allen",
           "Jacory Croskey-Merritt",
           "Matthew Golden",
@@ -1159,6 +1159,7 @@
           "Adonai Mitchell"
         ],
         "bench": [
+          "Jayden Daniels",
           "Xavier Worthy",
           "Jaylen Wright",
           "Savion Williams",
@@ -1171,8 +1172,7 @@
           "Skyler Bell",
           "Zavion Thomas",
           "Rachaad White",
-          "Anthony Richardson Sr.",
-          "C.J. Stroud"
+          "Anthony Richardson Sr."
         ],
         "reserve": [
           "TreVeyon Henderson",
@@ -1241,7 +1241,7 @@
         "12492",
         "8210",
         "12718",
-        "9487",
+        "13294",
         "13276"
       ],
       "bench": [
@@ -1249,7 +1249,6 @@
         "12496",
         "12517",
         "13282",
-        "13294",
         "13297",
         "13322",
         "13338",
@@ -1257,6 +1256,7 @@
         "13424",
         "5892",
         "8676",
+        "9487",
         "9504",
         "9754"
       ],
@@ -1306,7 +1306,7 @@
           "Pat Bryant",
           "Chig Okonkwo",
           "Konata Mumpfield",
-          "Parker Washington",
+          "Makai Lemon",
           "Omar Cooper Jr."
         ],
         "bench": [
@@ -1314,7 +1314,6 @@
           "Tai Felton",
           "Colston Loveland",
           "Jack Endries",
-          "Makai Lemon",
           "Reggie Virgil",
           "Sam Roush",
           "Kevin Coleman Jr.",
@@ -1322,6 +1321,7 @@
           "Seth McGowan",
           "David Montgomery",
           "Rashid Shaheed",
+          "Parker Washington",
           "Kayshon Boutte",
           "Quentin Johnston"
         ],
@@ -2522,16 +2522,16 @@
       "owner_user_id": "471724614532198400",
       "players": [
         "10226",
+        "11199",
         "11563",
         "11575",
         "11604",
         "12469",
         "12481",
-        "12502",
         "13320",
-        "13403",
         "13670",
         "2133",
+        "2359",
         "3214",
         "4177",
         "4984",
@@ -2560,13 +2560,13 @@
       ],
       "bench": [
         "10226",
+        "11199",
         "11563",
         "11575",
         "12481",
-        "12502",
         "13320",
-        "13403",
         "13670",
+        "2359",
         "4177",
         "5045",
         "6039",
@@ -2587,16 +2587,16 @@
       "display": {
         "players": [
           "Andrei Iosivas",
+          "Emari Demercado",
           "Bo Nix",
           "Ray Davis",
           "Brock Bowers",
           "Dylan Sampson",
           "Cam Skattebo",
-          "Gunnar Helm",
           "Zachariah Branch",
-          "Jam Miller",
           "Harrison Wallace III",
           "Davante Adams",
+          "Ameer Abdullah",
           "Hunter Henry",
           "Mack Hollins",
           "Josh Allen",
@@ -2625,13 +2625,13 @@
         ],
         "bench": [
           "Andrei Iosivas",
+          "Emari Demercado",
           "Bo Nix",
           "Ray Davis",
           "Cam Skattebo",
-          "Gunnar Helm",
           "Zachariah Branch",
-          "Jam Miller",
           "Harrison Wallace III",
+          "Ameer Abdullah",
           "Mack Hollins",
           "Courtland Sutton",
           "Ty Johnson",
@@ -2696,12 +2696,12 @@
       ],
       "starters": [
         "3163",
-        "12512",
+        "7543",
         "4866",
         "4983",
         "9997",
         "2505",
-        "7543",
+        "12520",
         "11635",
         "5012"
       ],
@@ -2710,7 +2710,7 @@
         "11618",
         "11647",
         "12487",
-        "12520",
+        "12512",
         "13274",
         "13278",
         "421",
@@ -2761,12 +2761,12 @@
         ],
         "starters": [
           "Jared Goff",
-          "Quinshon Judkins",
+          "Travis Etienne Jr.",
           "Saquon Barkley",
           "DJ Moore",
           "Zay Flowers",
           "Darren Waller",
-          "Travis Etienne Jr.",
+          "Xavier Restrepo",
           "Ladd McConkey",
           "Mark Andrews"
         ],
@@ -2775,7 +2775,7 @@
           "Jalen McMillan",
           "Kimani Vidal",
           "Terrance Ferguson",
-          "Xavier Restrepo",
+          "Quinshon Judkins",
           "Germie Bernard",
           "Max Klare",
           "Matthew Stafford",
@@ -2966,6 +2966,23 @@
         "age": 25,
         "depth_chart_position": "TE",
         "search_rank": 58
+      },
+      "11199": {
+        "player_id": "11199",
+        "name": "Emari Demercado",
+        "first_name": "Emari",
+        "last_name": "Demercado",
+        "team": "HOU",
+        "position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 3,
+        "age": 27,
+        "depth_chart_position": "RB",
+        "search_rank": 502
       },
       "11237": {
         "player_id": "11237",
@@ -3286,7 +3303,7 @@
         "status": "Active",
         "injury_status": "Questionable",
         "years_exp": 2,
-        "age": 23,
+        "age": 24,
         "depth_chart_position": "TE",
         "search_rank": 19
       },
@@ -3572,8 +3589,8 @@
         "fantasy_positions": [
           "RB"
         ],
-        "status": "Inactive",
-        "injury_status": "IR",
+        "status": "Active",
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 27,
         "depth_chart_position": "RB",
@@ -4003,23 +4020,6 @@
         "age": 23,
         "depth_chart_position": "RWR",
         "search_rank": 118
-      },
-      "12502": {
-        "player_id": "12502",
-        "name": "Gunnar Helm",
-        "first_name": "Gunnar",
-        "last_name": "Helm",
-        "team": "TEN",
-        "position": "TE",
-        "fantasy_positions": [
-          "TE"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 1,
-        "age": 24,
-        "depth_chart_position": "TE",
-        "search_rank": 153
       },
       "12504": {
         "player_id": "12504",
@@ -5161,23 +5161,6 @@
         "depth_chart_position": "SWR",
         "search_rank": 392
       },
-      "13403": {
-        "player_id": "13403",
-        "name": "Jam Miller",
-        "first_name": "Jam",
-        "last_name": "Miller",
-        "team": "ATL",
-        "position": "RB",
-        "fantasy_positions": [
-          "RB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 0,
-        "age": 22,
-        "depth_chart_position": "RB",
-        "search_rank": 679
-      },
       "13405": {
         "player_id": "13405",
         "name": "Kaytron Allen",
@@ -5291,7 +5274,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 0,
         "age": 25,
         "depth_chart_position": "RB",
@@ -5415,6 +5398,23 @@
         "age": 33,
         "depth_chart_position": "LWR",
         "search_rank": 60
+      },
+      "2359": {
+        "player_id": "2359",
+        "name": "Ameer Abdullah",
+        "first_name": "Ameer",
+        "last_name": "Abdullah",
+        "team": "JAX",
+        "position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 11,
+        "age": 33,
+        "depth_chart_position": "RB",
+        "search_rank": 599
       },
       "2449": {
         "player_id": "2449",
@@ -6144,7 +6144,7 @@
         "injury_status": null,
         "years_exp": 7,
         "age": 29,
-        "depth_chart_position": null,
+        "depth_chart_position": "QB",
         "search_rank": 132
       },
       "5872": {
@@ -6226,7 +6226,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 7,
         "age": 30,
         "depth_chart_position": "RWR",
@@ -7279,8 +7279,8 @@
         "fantasy_positions": [
           "RB"
         ],
-        "status": "Inactive",
-        "injury_status": "IR",
+        "status": "Active",
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "RB",
@@ -7415,8 +7415,8 @@
         "fantasy_positions": [
           "RB"
         ],
-        "status": "Inactive",
-        "injury_status": "IR",
+        "status": "Active",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RB",
@@ -7569,7 +7569,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -7881,23 +7881,6 @@
         "depth_chart_position": "LWR",
         "search_rank": 667
       },
-      "11199": {
-        "player_id": "11199",
-        "name": "Emari Demercado",
-        "first_name": "Emari",
-        "last_name": "Demercado",
-        "team": "HOU",
-        "position": "RB",
-        "fantasy_positions": [
-          "RB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 3,
-        "age": 27,
-        "depth_chart_position": "RB",
-        "search_rank": 502
-      },
       "11370": {
         "player_id": "11370",
         "name": "Chris Brooks",
@@ -8153,6 +8136,23 @@
         "depth_chart_position": "SWR",
         "search_rank": 674
       },
+      "12502": {
+        "player_id": "12502",
+        "name": "Gunnar Helm",
+        "first_name": "Gunnar",
+        "last_name": "Helm",
+        "team": "TEN",
+        "position": "TE",
+        "fantasy_positions": [
+          "TE"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 1,
+        "age": 24,
+        "depth_chart_position": "TE",
+        "search_rank": 153
+      },
       "12503": {
         "player_id": "12503",
         "name": "Isaiah Bond",
@@ -8390,6 +8390,23 @@
         "age": 23,
         "depth_chart_position": "RWR",
         "search_rank": 508
+      },
+      "13403": {
+        "player_id": "13403",
+        "name": "Jam Miller",
+        "first_name": "Jam",
+        "last_name": "Miller",
+        "team": "ATL",
+        "position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 0,
+        "age": 22,
+        "depth_chart_position": "RB",
+        "search_rank": 679
       },
       "13404": {
         "player_id": "13404",
@@ -34493,7 +34510,7 @@
               "9758"
             ],
             "starters": [
-              "11566",
+              "9758",
               "11576",
               "12533",
               "12501",
@@ -34504,6 +34521,7 @@
               "11625"
             ],
             "bench": [
+              "11566",
               "11624",
               "11643",
               "12482",
@@ -34518,8 +34536,7 @@
               "13402",
               "13411",
               "8136",
-              "9229",
-              "9758"
+              "9229"
             ],
             "players_points": {
               "11566": 0.0,
@@ -34578,7 +34595,7 @@
                 "C.J. Stroud"
               ],
               "starters": [
-                "Jayden Daniels",
+                "C.J. Stroud",
                 "Braelon Allen",
                 "Jacory Croskey-Merritt",
                 "Matthew Golden",
@@ -34589,6 +34606,7 @@
                 "Adonai Mitchell"
               ],
               "bench": [
+                "Jayden Daniels",
                 "Xavier Worthy",
                 "Jaylen Wright",
                 "Savion Williams",
@@ -34603,8 +34621,7 @@
                 "Skyler Bell",
                 "Zavion Thomas",
                 "Rachaad White",
-                "Anthony Richardson Sr.",
-                "C.J. Stroud"
+                "Anthony Richardson Sr."
               ]
             }
           },
@@ -34650,7 +34667,7 @@
               "12492",
               "8210",
               "12718",
-              "9487",
+              "13294",
               "13276"
             ],
             "bench": [
@@ -34658,7 +34675,6 @@
               "12496",
               "12517",
               "13282",
-              "13294",
               "13297",
               "13322",
               "13338",
@@ -34668,6 +34684,7 @@
               "5892",
               "6904",
               "8676",
+              "9487",
               "9504",
               "9754"
             ],
@@ -34735,7 +34752,7 @@
                 "Pat Bryant",
                 "Chig Okonkwo",
                 "Konata Mumpfield",
-                "Parker Washington",
+                "Makai Lemon",
                 "Omar Cooper Jr."
               ],
               "bench": [
@@ -34743,7 +34760,6 @@
                 "Tai Felton",
                 "Colston Loveland",
                 "Jack Endries",
-                "Makai Lemon",
                 "Reggie Virgil",
                 "Sam Roush",
                 "Kevin Coleman Jr.",
@@ -34753,6 +34769,7 @@
                 "David Montgomery",
                 "Jalen Hurts",
                 "Rashid Shaheed",
+                "Parker Washington",
                 "Kayshon Boutte",
                 "Quentin Johnston"
               ]
@@ -35947,16 +35964,16 @@
             "custom_points": null,
             "players": [
               "10226",
+              "11199",
               "11563",
               "11575",
               "11604",
               "12469",
               "12481",
-              "12502",
               "13320",
-              "13403",
               "13670",
               "2133",
+              "2359",
               "3214",
               "4177",
               "4984",
@@ -35985,14 +36002,14 @@
             ],
             "bench": [
               "10226",
+              "11199",
               "11563",
               "11575",
               "12481",
-              "12502",
               "13320",
-              "13403",
               "13670",
               "2133",
+              "2359",
               "4177",
               "5045",
               "5859",
@@ -36003,16 +36020,16 @@
             ],
             "players_points": {
               "10226": 0.0,
+              "11199": 0.0,
               "11563": 0.0,
               "11575": 0.0,
               "11604": 0.0,
               "12469": 0.0,
               "12481": 0.0,
-              "12502": 0.0,
               "13320": 0.0,
-              "13403": 0.0,
               "13670": 0.0,
               "2133": 0.0,
+              "2359": 0.0,
               "3214": 7.3,
               "4177": 3.4,
               "4984": 0.0,
@@ -36032,16 +36049,16 @@
             "display": {
               "players": [
                 "Andrei Iosivas",
+                "Emari Demercado",
                 "Bo Nix",
                 "Ray Davis",
                 "Brock Bowers",
                 "Dylan Sampson",
                 "Cam Skattebo",
-                "Gunnar Helm",
                 "Zachariah Branch",
-                "Jam Miller",
                 "Harrison Wallace III",
                 "Davante Adams",
+                "Ameer Abdullah",
                 "Hunter Henry",
                 "Mack Hollins",
                 "Josh Allen",
@@ -36070,14 +36087,14 @@
               ],
               "bench": [
                 "Andrei Iosivas",
+                "Emari Demercado",
                 "Bo Nix",
                 "Ray Davis",
                 "Cam Skattebo",
-                "Gunnar Helm",
                 "Zachariah Branch",
-                "Jam Miller",
                 "Harrison Wallace III",
                 "Davante Adams",
+                "Ameer Abdullah",
                 "Mack Hollins",
                 "Courtland Sutton",
                 "A.J. Brown",
@@ -36124,12 +36141,12 @@
             ],
             "starters": [
               "3163",
-              "12512",
+              "7543",
               "4866",
               "4983",
               "9997",
               "2505",
-              "7543",
+              "12520",
               "11635",
               "5012"
             ],
@@ -36139,7 +36156,7 @@
               "11618",
               "11647",
               "12487",
-              "12520",
+              "12512",
               "13274",
               "13278",
               "13287",
@@ -36209,12 +36226,12 @@
               ],
               "starters": [
                 "Jared Goff",
-                "Quinshon Judkins",
+                "Travis Etienne Jr.",
                 "Saquon Barkley",
                 "DJ Moore",
                 "Zay Flowers",
                 "Darren Waller",
-                "Travis Etienne Jr.",
+                "Xavier Restrepo",
                 "Ladd McConkey",
                 "Mark Andrews"
               ],
@@ -36224,7 +36241,7 @@
                 "Jalen McMillan",
                 "Kimani Vidal",
                 "Terrance Ferguson",
-                "Xavier Restrepo",
+                "Quinshon Judkins",
                 "Germie Bernard",
                 "Max Klare",
                 "Jeremiyah Love",
@@ -45724,13 +45741,99 @@
             "waiver_budget": [],
             "settings": {},
             "metadata": {}
+          },
+          {
+            "week": 14,
+            "transaction_id": "1437515441235832832",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1797092898237,
+            "created_at": "2026-12-12T16:28:18.237000Z",
+            "status_updated": 1797092898237,
+            "status_updated_at": "2026-12-12T16:28:18.237000Z",
+            "creator_user_id": "471724614532198400",
+            "roster_ids": [
+              11
+            ],
+            "team_labels": [
+              "MOJO"
+            ],
+            "consenter_ids": [
+              11
+            ],
+            "consenter_team_labels": [
+              "MOJO"
+            ],
+            "adds": [
+              {
+                "player_id": "11199",
+                "player_name": "Emari Demercado",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "13403",
+                "player_name": "Jam Miller",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          },
+          {
+            "week": 14,
+            "transaction_id": "1437515908049309696",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1797093009534,
+            "created_at": "2026-12-12T16:30:09.534000Z",
+            "status_updated": 1797093009534,
+            "status_updated_at": "2026-12-12T16:30:09.534000Z",
+            "creator_user_id": "471724614532198400",
+            "roster_ids": [
+              11
+            ],
+            "team_labels": [
+              "MOJO"
+            ],
+            "consenter_ids": [
+              11
+            ],
+            "consenter_team_labels": [
+              "MOJO"
+            ],
+            "adds": [
+              {
+                "player_id": "2359",
+                "player_name": "Ameer Abdullah",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "12502",
+                "player_name": "Gunnar Helm",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
           }
         ],
         "counts": {
-          "transactions": 6,
+          "transactions": 8,
           "trades": 0,
           "waivers": 1,
-          "free_agent_moves": 5
+          "free_agent_moves": 7
         }
       }
     },
@@ -55060,6 +55163,92 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1437515441235832832",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1797092898237,
+        "created_at": "2026-12-12T16:28:18.237000Z",
+        "status_updated": 1797092898237,
+        "status_updated_at": "2026-12-12T16:28:18.237000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "11199",
+            "player_name": "Emari Demercado",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13403",
+            "player_name": "Jam Miller",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1437515908049309696",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1797093009534,
+        "created_at": "2026-12-12T16:30:09.534000Z",
+        "status_updated": 1797093009534,
+        "status_updated_at": "2026-12-12T16:30:09.534000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "2359",
+            "player_name": "Ameer Abdullah",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12502",
+            "player_name": "Gunnar Helm",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "trades": [
@@ -64360,22 +64549,108 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1437515441235832832",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1797092898237,
+        "created_at": "2026-12-12T16:28:18.237000Z",
+        "status_updated": 1797092898237,
+        "status_updated_at": "2026-12-12T16:28:18.237000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "11199",
+            "player_name": "Emari Demercado",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13403",
+            "player_name": "Jam Miller",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 14,
+        "transaction_id": "1437515908049309696",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1797093009534,
+        "created_at": "2026-12-12T16:30:09.534000Z",
+        "status_updated": 1797093009534,
+        "status_updated_at": "2026-12-12T16:30:09.534000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "2359",
+            "player_name": "Ameer Abdullah",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12502",
+            "player_name": "Gunnar Helm",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "counts": {
       "weeks": 14,
-      "transactions": 214,
+      "transactions": 216,
       "trades": 19,
       "waivers": 49,
-      "free_agent_moves": 145,
+      "free_agent_moves": 147,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 145,
+        "free_agent": 147,
         "trade": 19,
         "waiver": 49
       },
       "by_status": {
-        "complete": 197,
+        "complete": 199,
         "failed": 17
       }
     }
@@ -68314,6 +68589,7 @@
       "aj barner": "11603",
       "alec pierce": "8142",
       "alvin kamara": "4035",
+      "ameer abdullah": "2359",
       "amon-ra st. brown": "7547",
       "andrei iosivas": "10226",
       "anthony richardson sr.": "9229",
@@ -68401,6 +68677,7 @@
       "elic ayomanor": "12499",
       "elijah arroyo": "12521",
       "emanuel wilson": "11435",
+      "emari demercado": "11199",
       "emeka egbuka": "12514",
       "emmett johnson": "13337",
       "fernando mendoza": "13269",
@@ -68410,7 +68687,6 @@
       "george pickens": "8137",
       "germie bernard": "13274",
       "greg dulcich": "8172",
-      "gunnar helm": "12502",
       "harold fannin jr.": "12506",
       "harrison wallace iii": "13670",
       "hunter henry": "3214",
@@ -68435,7 +68711,6 @@
       "jalen coker": "11646",
       "jalen hurts": "6904",
       "jalen mcmillan": "11618",
-      "jam miller": "13403",
       "james conner": "4137",
       "james cook iii": "8138",
       "jameson williams": "8148",

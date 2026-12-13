@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-12T04:18:29.391415Z",
+  "generated_at": "2026-12-13T03:00:12.029597Z",
   "league_id": "1312581067286282240",
   "sport": "nfl",
   "season": "2026",
@@ -54,17 +54,17 @@
     {
       "path": "data/current/rosters.json",
       "exists": true,
-      "size_bytes": 34010
+      "size_bytes": 34024
     },
     {
       "path": "data/current/matchups.json",
       "exists": true,
-      "size_bytes": 674243
+      "size_bytes": 674256
     },
     {
       "path": "data/current/transactions.json",
       "exists": true,
-      "size_bytes": 720576
+      "size_bytes": 726923
     },
     {
       "path": "data/current/drafts.json",
@@ -79,22 +79,22 @@
     {
       "path": "data/current/player_lookup_compact.json",
       "exists": true,
-      "size_bytes": 134944
+      "size_bytes": 135298
     },
     {
       "path": "data/current/player_id_index.json",
       "exists": true,
-      "size_bytes": 25367
+      "size_bytes": 25431
     },
     {
       "path": "data/current/chatgpt_summary.json",
       "exists": true,
-      "size_bytes": 106202
+      "size_bytes": 106315
     },
     {
       "path": "data/current/chatgpt_bundle.json",
       "exists": true,
-      "size_bytes": 1860832
+      "size_bytes": 1868151
     }
   ],
   "counts": {
@@ -103,13 +103,13 @@
     "included_weeks": 14,
     "matchups": 84,
     "matchup_roster_results": 168,
-    "required_player_ids": 378,
-    "compact_player_lookup": 378,
+    "required_player_ids": 379,
+    "compact_player_lookup": 379,
     "missing_player_ids": 0,
-    "transactions": 214,
+    "transactions": 216,
     "trades": 19,
     "waivers": 49,
-    "free_agent_moves": 145,
+    "free_agent_moves": 147,
     "drafts": 1,
     "draft_picks": 60,
     "draft_traded_picks": 8,
@@ -121,5 +121,5 @@
     "errors": [],
     "missing_player_ids": []
   },
-  "summary_generated_at": "2026-12-12T04:18:31.585710Z"
+  "summary_generated_at": "2026-12-13T03:00:15.413883Z"
 }
