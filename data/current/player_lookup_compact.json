@@ -152,23 +152,6 @@
     "depth_chart_position": "TE",
     "search_rank": 58
   },
-  "11199": {
-    "player_id": "11199",
-    "name": "Emari Demercado",
-    "first_name": "Emari",
-    "last_name": "Demercado",
-    "team": "HOU",
-    "position": "RB",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 3,
-    "age": 27,
-    "depth_chart_position": "RB",
-    "search_rank": 502
-  },
   "11237": {
     "player_id": "11237",
     "name": "Jacob Saylors",
@@ -401,7 +384,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -486,7 +469,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "TE",
@@ -775,7 +758,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 2,
     "age": 27,
     "depth_chart_position": "RB",
@@ -809,7 +792,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -979,7 +962,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "SWR",
@@ -1115,7 +1098,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "RB",
@@ -1285,7 +1268,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "RWR",
@@ -1796,7 +1779,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "QB",
@@ -1815,7 +1798,7 @@
     "status": "Active",
     "injury_status": null,
     "years_exp": 0,
-    "age": 22,
+    "age": 23,
     "depth_chart_position": "SWR",
     "search_rank": 151
   },
@@ -2017,7 +2000,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "RWR",
@@ -2085,7 +2068,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "RB",
@@ -2255,7 +2238,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "LWR",
@@ -2340,7 +2323,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "SWR",
@@ -2578,28 +2561,11 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 12,
     "age": 33,
     "depth_chart_position": "LWR",
     "search_rank": 60
-  },
-  "2359": {
-    "player_id": "2359",
-    "name": "Ameer Abdullah",
-    "first_name": "Ameer",
-    "last_name": "Abdullah",
-    "team": "JAX",
-    "position": "RB",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 11,
-    "age": 33,
-    "depth_chart_position": "RB",
-    "search_rank": 599
   },
   "2449": {
     "player_id": "2449",
@@ -2629,7 +2595,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 11,
     "age": 34,
     "depth_chart_position": "TE",
@@ -2833,7 +2799,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "SWR",
@@ -2867,7 +2833,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 9,
     "age": 31,
     "depth_chart_position": "QB",
@@ -3243,7 +3209,7 @@
     "status": "Active",
     "injury_status": null,
     "years_exp": 7,
-    "age": 28,
+    "age": 29,
     "depth_chart_position": "LWR",
     "search_rank": 73
   },
@@ -3275,7 +3241,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 7,
     "age": 28,
     "depth_chart_position": "RB",
@@ -3343,7 +3309,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 7,
     "age": 30,
     "depth_chart_position": "SWR",
@@ -3530,7 +3496,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 6,
     "age": 27,
     "depth_chart_position": "RB",
@@ -3672,6 +3638,23 @@
     "depth_chart_position": "RWR",
     "search_rank": 107
   },
+  "6865": {
+    "player_id": "6865",
+    "name": "Colby Parkinson",
+    "first_name": "Colby",
+    "last_name": "Parkinson",
+    "team": "LAR",
+    "position": "TE",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 6,
+    "age": 27,
+    "depth_chart_position": "TE",
+    "search_rank": 136
+  },
   "6904": {
     "player_id": "6904",
     "name": "Jalen Hurts",
@@ -3688,6 +3671,23 @@
     "age": 28,
     "depth_chart_position": "QB",
     "search_rank": 27
+  },
+  "7002": {
+    "player_id": "7002",
+    "name": "Juwan Johnson",
+    "first_name": "Juwan",
+    "last_name": "Johnson",
+    "team": "NO",
+    "position": "TE",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 6,
+    "age": 30,
+    "depth_chart_position": "TE",
+    "search_rank": 103
   },
   "7021": {
     "player_id": "7021",
@@ -3819,7 +3819,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 5,
     "age": 26,
     "depth_chart_position": "TE",
@@ -3887,7 +3887,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "years_exp": 5,
     "age": 27,
     "depth_chart_position": "LWR",
@@ -4465,7 +4465,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "RB",
@@ -4567,7 +4567,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "RB",
@@ -4601,7 +4601,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "RB",
@@ -4720,7 +4720,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "TE",
@@ -4839,7 +4839,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RWR",
@@ -5066,6 +5066,23 @@
     "depth_chart_position": "LWR",
     "search_rank": 667
   },
+  "11199": {
+    "player_id": "11199",
+    "name": "Emari Demercado",
+    "first_name": "Emari",
+    "last_name": "Demercado",
+    "team": "HOU",
+    "position": "RB",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 3,
+    "age": 27,
+    "depth_chart_position": "RB",
+    "search_rank": 502
+  },
   "11370": {
     "player_id": "11370",
     "name": "Chris Brooks",
@@ -5094,7 +5111,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "RB",
@@ -5179,7 +5196,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "TE",
@@ -5349,7 +5366,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "SWR",
@@ -5385,7 +5402,7 @@
     "status": "Inactive",
     "injury_status": "IR",
     "years_exp": 1,
-    "age": 24,
+    "age": 25,
     "depth_chart_position": null,
     "search_rank": 175
   },
@@ -5519,7 +5536,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "RWR",
@@ -5604,7 +5621,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "QB",
@@ -5621,7 +5638,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "SWR",
@@ -5689,7 +5706,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 12,
     "age": 33,
     "depth_chart_position": "SWR",
@@ -5711,6 +5728,23 @@
     "age": 32,
     "depth_chart_position": "QB",
     "search_rank": 468
+  },
+  "2359": {
+    "player_id": "2359",
+    "name": "Ameer Abdullah",
+    "first_name": "Ameer",
+    "last_name": "Abdullah",
+    "team": "JAX",
+    "position": "RB",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 11,
+    "age": 33,
+    "depth_chart_position": "RB",
+    "search_rank": 599
   },
   "2374": {
     "player_id": "2374",
@@ -6046,7 +6080,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 7,
     "age": 29,
     "depth_chart_position": "SWR",
@@ -6086,23 +6120,6 @@
     "depth_chart_position": null,
     "search_rank": 688
   },
-  "6865": {
-    "player_id": "6865",
-    "name": "Colby Parkinson",
-    "first_name": "Colby",
-    "last_name": "Parkinson",
-    "team": "LAR",
-    "position": "TE",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 6,
-    "age": 27,
-    "depth_chart_position": "TE",
-    "search_rank": 136
-  },
   "6931": {
     "player_id": "6931",
     "name": "DeeJay Dallas",
@@ -6119,23 +6136,6 @@
     "age": 28,
     "depth_chart_position": "RB",
     "search_rank": 677
-  },
-  "7002": {
-    "player_id": "7002",
-    "name": "Juwan Johnson",
-    "first_name": "Juwan",
-    "last_name": "Johnson",
-    "team": "NO",
-    "position": "TE",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 6,
-    "age": 30,
-    "depth_chart_position": "TE",
-    "search_rank": 103
   },
   "7039": {
     "player_id": "7039",
@@ -6165,7 +6165,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 6,
     "age": 29,
     "depth_chart_position": "SWR",

@@ -9557,13 +9557,99 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 14,
+          "transaction_id": "1437882545936019456",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797180422818,
+          "created_at": "2026-12-13T16:47:02.818000Z",
+          "status_updated": 1797180422818,
+          "status_updated_at": "2026-12-13T16:47:02.818000Z",
+          "creator_user_id": "471724614532198400",
+          "roster_ids": [
+            11
+          ],
+          "team_labels": [
+            "MOJO"
+          ],
+          "consenter_ids": [
+            11
+          ],
+          "consenter_team_labels": [
+            "MOJO"
+          ],
+          "adds": [
+            {
+              "player_id": "7002",
+              "player_name": "Juwan Johnson",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "11199",
+              "player_name": "Emari Demercado",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
+        },
+        {
+          "week": 14,
+          "transaction_id": "1437882586494959616",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797180432488,
+          "created_at": "2026-12-13T16:47:12.488000Z",
+          "status_updated": 1797180432488,
+          "status_updated_at": "2026-12-13T16:47:12.488000Z",
+          "creator_user_id": "471724614532198400",
+          "roster_ids": [
+            11
+          ],
+          "team_labels": [
+            "MOJO"
+          ],
+          "consenter_ids": [
+            11
+          ],
+          "consenter_team_labels": [
+            "MOJO"
+          ],
+          "adds": [
+            {
+              "player_id": "6865",
+              "player_name": "Colby Parkinson",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "2359",
+              "player_name": "Ameer Abdullah",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
         }
       ],
       "counts": {
-        "transactions": 8,
+        "transactions": 10,
         "trades": 0,
         "waivers": 1,
-        "free_agent_moves": 7
+        "free_agent_moves": 9
       }
     }
   },
@@ -18979,6 +19065,92 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1437882545936019456",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797180422818,
+      "created_at": "2026-12-13T16:47:02.818000Z",
+      "status_updated": 1797180422818,
+      "status_updated_at": "2026-12-13T16:47:02.818000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "7002",
+          "player_name": "Juwan Johnson",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11199",
+          "player_name": "Emari Demercado",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1437882586494959616",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797180432488,
+      "created_at": "2026-12-13T16:47:12.488000Z",
+      "status_updated": 1797180432488,
+      "status_updated_at": "2026-12-13T16:47:12.488000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "6865",
+          "player_name": "Colby Parkinson",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "2359",
+          "player_name": "Ameer Abdullah",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -28365,22 +28537,108 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1437882545936019456",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797180422818,
+      "created_at": "2026-12-13T16:47:02.818000Z",
+      "status_updated": 1797180422818,
+      "status_updated_at": "2026-12-13T16:47:02.818000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "7002",
+          "player_name": "Juwan Johnson",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11199",
+          "player_name": "Emari Demercado",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1437882586494959616",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797180432488,
+      "created_at": "2026-12-13T16:47:12.488000Z",
+      "status_updated": 1797180432488,
+      "status_updated_at": "2026-12-13T16:47:12.488000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "6865",
+          "player_name": "Colby Parkinson",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "2359",
+          "player_name": "Ameer Abdullah",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 14,
-    "transactions": 216,
+    "transactions": 218,
     "trades": 19,
     "waivers": 49,
-    "free_agent_moves": 147,
+    "free_agent_moves": 149,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 147,
+      "free_agent": 149,
       "trade": 19,
       "waiver": 49
     },
     "by_status": {
-      "complete": 199,
+      "complete": 201,
       "failed": 17
     }
   }
