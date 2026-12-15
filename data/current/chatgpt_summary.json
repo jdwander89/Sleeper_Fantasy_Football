@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-14T02:30:59.746268Z",
-    "source_snapshot_generated_at": "2026-12-14T02:30:56.225005Z",
+    "generated_at": "2026-12-15T08:44:19.702729Z",
+    "source_snapshot_generated_at": "2026-12-15T08:44:17.581231Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -49,9 +49,9 @@
   "counts": {
     "users": 12,
     "rosters": 12,
-    "included_weeks": 14,
-    "matchups": 84,
-    "matchup_roster_results": 168,
+    "included_weeks": 15,
+    "matchups": 90,
+    "matchup_roster_results": 180,
     "required_player_ids": 379,
     "compact_player_lookup": 379,
     "missing_player_ids": 0,
@@ -76,16 +76,16 @@
       "owner_user_id": "464915162038530048",
       "record": {
         "wins": 5,
-        "losses": 8,
+        "losses": 9,
         "ties": 0
       },
       "points": {
-        "points_for": 1181.6,
-        "points_against": 1346.72,
-        "raw_fpts": 1181,
-        "raw_fpts_decimal": 60,
-        "raw_fpts_against": 1346,
-        "raw_fpts_against_decimal": 72
+        "points_for": 1284.06,
+        "points_against": 1489.3,
+        "raw_fpts": 1284,
+        "raw_fpts_decimal": 6,
+        "raw_fpts_against": 1489,
+        "raw_fpts_against_decimal": 30
       },
       "counts": {
         "players": 25,
@@ -187,16 +187,16 @@
       "owner_user_id": "471403228244733952",
       "record": {
         "wins": 2,
-        "losses": 11,
+        "losses": 12,
         "ties": 0
       },
       "points": {
-        "points_for": 1223.86,
-        "points_against": 1684.1,
-        "raw_fpts": 1223,
-        "raw_fpts_decimal": 86,
-        "raw_fpts_against": 1684,
-        "raw_fpts_against_decimal": 10
+        "points_for": 1301.16,
+        "points_against": 1798.54,
+        "raw_fpts": 1301,
+        "raw_fpts_decimal": 16,
+        "raw_fpts_against": 1798,
+        "raw_fpts_against_decimal": 54
       },
       "counts": {
         "players": 25,
@@ -216,7 +216,7 @@
           "name": "Trevor Lawrence",
           "team": "JAX",
           "position": "QB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12491",
@@ -297,17 +297,17 @@
       "team_label": "Laporta Potty",
       "owner_user_id": "471415197991432192",
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0
       },
       "points": {
-        "points_for": 1709.18,
-        "points_against": 1546.42,
-        "raw_fpts": 1709,
-        "raw_fpts_decimal": 18,
-        "raw_fpts_against": 1546,
-        "raw_fpts_against_decimal": 42
+        "points_for": 1829.16,
+        "points_against": 1653.26,
+        "raw_fpts": 1829,
+        "raw_fpts_decimal": 16,
+        "raw_fpts_against": 1653,
+        "raw_fpts_against_decimal": 26
       },
       "counts": {
         "players": 23,
@@ -369,7 +369,7 @@
           "name": "Mike Evans",
           "team": "SF",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6813",
@@ -393,17 +393,17 @@
       "team_label": "Puka Troopas",
       "owner_user_id": "471415316501491712",
       "record": {
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 1
       },
       "points": {
-        "points_for": 1674.36,
-        "points_against": 1579.72,
-        "raw_fpts": 1674,
-        "raw_fpts_decimal": 36,
-        "raw_fpts_against": 1579,
-        "raw_fpts_against_decimal": 72
+        "points_for": 1816.94,
+        "points_against": 1682.18,
+        "raw_fpts": 1816,
+        "raw_fpts_decimal": 94,
+        "raw_fpts_against": 1682,
+        "raw_fpts_against_decimal": 18
       },
       "counts": {
         "players": 25,
@@ -505,17 +505,17 @@
       "team_label": "White Ice",
       "owner_user_id": "471424563457028096",
       "record": {
-        "wins": 8,
+        "wins": 9,
         "losses": 5,
         "ties": 0
       },
       "points": {
-        "points_for": 1785.16,
-        "points_against": 1534.72,
-        "raw_fpts": 1785,
-        "raw_fpts_decimal": 16,
-        "raw_fpts_against": 1534,
-        "raw_fpts_against_decimal": 72
+        "points_for": 1951.54,
+        "points_against": 1611.98,
+        "raw_fpts": 1951,
+        "raw_fpts_decimal": 54,
+        "raw_fpts_against": 1611,
+        "raw_fpts_against_decimal": 98
       },
       "counts": {
         "players": 25,
@@ -617,16 +617,16 @@
       "owner_user_id": "471451909446692864",
       "record": {
         "wins": 9,
-        "losses": 4,
+        "losses": 5,
         "ties": 0
       },
       "points": {
-        "points_for": 1615.78,
-        "points_against": 1350.22,
-        "raw_fpts": 1615,
-        "raw_fpts_decimal": 78,
-        "raw_fpts_against": 1350,
-        "raw_fpts_against_decimal": 22
+        "points_for": 1722.62,
+        "points_against": 1470.2,
+        "raw_fpts": 1722,
+        "raw_fpts_decimal": 62,
+        "raw_fpts_against": 1470,
+        "raw_fpts_against_decimal": 20
       },
       "counts": {
         "players": 25,
@@ -667,7 +667,7 @@
           "name": "Deebo Samuel Sr.",
           "team": "SF",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8146",
@@ -727,17 +727,17 @@
       "team_label": "Commish is a bitch",
       "owner_user_id": "459751268567478272",
       "record": {
-        "wins": 8,
+        "wins": 9,
         "losses": 4,
         "ties": 1
       },
       "points": {
-        "points_for": 1507.58,
-        "points_against": 1347.18,
-        "raw_fpts": 1507,
-        "raw_fpts_decimal": 58,
-        "raw_fpts_against": 1347,
-        "raw_fpts_against_decimal": 18
+        "points_for": 1669.22,
+        "points_against": 1462.28,
+        "raw_fpts": 1669,
+        "raw_fpts_decimal": 22,
+        "raw_fpts_against": 1462,
+        "raw_fpts_against_decimal": 28
       },
       "counts": {
         "players": 25,
@@ -839,16 +839,16 @@
       "owner_user_id": "471457570825957376",
       "record": {
         "wins": 10,
-        "losses": 3,
+        "losses": 4,
         "ties": 0
       },
       "points": {
-        "points_for": 1798.4,
-        "points_against": 1520.92,
-        "raw_fpts": 1798,
-        "raw_fpts_decimal": 40,
-        "raw_fpts_against": 1520,
-        "raw_fpts_against_decimal": 92
+        "points_for": 1913.5,
+        "points_against": 1682.56,
+        "raw_fpts": 1913,
+        "raw_fpts_decimal": 50,
+        "raw_fpts_against": 1682,
+        "raw_fpts_against_decimal": 56
       },
       "counts": {
         "players": 25,
@@ -950,16 +950,16 @@
       "owner_user_id": "471501409838166016",
       "record": {
         "wins": 2,
-        "losses": 11,
+        "losses": 12,
         "ties": 0
       },
       "points": {
-        "points_for": 1196.34,
-        "points_against": 1538.46,
-        "raw_fpts": 1196,
-        "raw_fpts_decimal": 34,
-        "raw_fpts_against": 1538,
-        "raw_fpts_against_decimal": 46
+        "points_for": 1273.6,
+        "points_against": 1704.84,
+        "raw_fpts": 1273,
+        "raw_fpts_decimal": 60,
+        "raw_fpts_against": 1704,
+        "raw_fpts_against_decimal": 84
       },
       "counts": {
         "players": 24,
@@ -1021,7 +1021,7 @@
           "name": "Chris Rodriguez Jr.",
           "team": "JAX",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Out"
         },
         {
           "player_id": "13285",
@@ -1060,17 +1060,17 @@
       "team_label": "Goin in Ra",
       "owner_user_id": "471717089472671744",
       "record": {
-        "wins": 4,
+        "wins": 5,
         "losses": 9,
         "ties": 0
       },
       "points": {
-        "points_for": 1518.3,
-        "points_against": 1673.52,
-        "raw_fpts": 1518,
-        "raw_fpts_decimal": 30,
-        "raw_fpts_against": 1673,
-        "raw_fpts_against_decimal": 52
+        "points_for": 1632.74,
+        "points_against": 1750.82,
+        "raw_fpts": 1632,
+        "raw_fpts_decimal": 74,
+        "raw_fpts_against": 1750,
+        "raw_fpts_against_decimal": 82
       },
       "counts": {
         "players": 24,
@@ -1125,14 +1125,14 @@
           "name": "Tucker Kraft",
           "team": "GB",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": "Out"
         },
         {
           "player_id": "12490",
           "name": "Bhayshul Tuten",
           "team": "JAX",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5846",
@@ -1171,17 +1171,17 @@
       "team_label": "MOJO",
       "owner_user_id": "471724614532198400",
       "record": {
-        "wins": 8,
+        "wins": 9,
         "losses": 5,
         "ties": 0
       },
       "points": {
-        "points_for": 1594.38,
-        "points_against": 1530.84,
-        "raw_fpts": 1594,
-        "raw_fpts_decimal": 38,
-        "raw_fpts_against": 1530,
-        "raw_fpts_against_decimal": 84
+        "points_for": 1731.92,
+        "points_against": 1643.88,
+        "raw_fpts": 1731,
+        "raw_fpts_decimal": 92,
+        "raw_fpts_against": 1643,
+        "raw_fpts_against_decimal": 88
       },
       "counts": {
         "players": 25,
@@ -1283,16 +1283,16 @@
       "owner_user_id": "471744678006353920",
       "record": {
         "wins": 7,
-        "losses": 6,
+        "losses": 7,
         "ties": 0
       },
       "points": {
-        "points_for": 1301.64,
-        "points_against": 1453.76,
-        "raw_fpts": 1301,
-        "raw_fpts_decimal": 64,
-        "raw_fpts_against": 1453,
-        "raw_fpts_against_decimal": 76
+        "points_for": 1414.68,
+        "points_against": 1591.3,
+        "raw_fpts": 1414,
+        "raw_fpts_decimal": 68,
+        "raw_fpts_against": 1591,
+        "raw_fpts_against_decimal": 30
       },
       "counts": {
         "players": 25,
@@ -1404,7 +1404,8 @@
       11,
       12,
       13,
-      14
+      14,
+      15
     ],
     "by_week": {
       "1": {
@@ -3245,7 +3246,7 @@
               {
                 "roster_id": 1,
                 "team_label": "It’s Herbie Hancock",
-                "points": 80.06,
+                "points": 102.46,
                 "custom_points": null
               },
               {
@@ -3267,20 +3268,20 @@
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 78.02,
+                "points": 137.54,
                 "custom_points": null
               },
               {
                 "roster_id": 12,
                 "team_label": "gullickson",
-                "points": 87.44,
+                "points": 113.04,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 12,
-              "team_label": "gullickson",
-              "points": 87.44
+              "roster_id": 11,
+              "team_label": "MOJO",
+              "points": 137.54
             }
           },
           {
@@ -3289,7 +3290,7 @@
               {
                 "roster_id": 3,
                 "team_label": "Laporta Potty",
-                "points": 94.86,
+                "points": 119.98,
                 "custom_points": null
               },
               {
@@ -3300,9 +3301,9 @@
               }
             ],
             "winner": {
-              "roster_id": 6,
-              "team_label": "andrewwelle",
-              "points": 106.84
+              "roster_id": 3,
+              "team_label": "Laporta Potty",
+              "points": 119.98
             }
           },
           {
@@ -3311,20 +3312,20 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 71.1,
+                "points": 77.3,
                 "custom_points": null
               },
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 64.74,
+                "points": 114.44,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 2,
-              "team_label": "Washington Monument",
-              "points": 71.1
+              "roster_id": 10,
+              "team_label": "Goin in Ra",
+              "points": 114.44
             }
           },
           {
@@ -3333,7 +3334,7 @@
               {
                 "roster_id": 5,
                 "team_label": "White Ice",
-                "points": 147.68,
+                "points": 166.38,
                 "custom_points": null
               },
               {
@@ -3346,7 +3347,7 @@
             "winner": {
               "roster_id": 5,
               "team_label": "White Ice",
-              "points": 147.68
+              "points": 166.38
             }
           },
           {
@@ -3355,7 +3356,7 @@
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 148.14,
+                "points": 161.64,
                 "custom_points": null
               },
               {
@@ -3368,8 +3369,125 @@
             "winner": {
               "roster_id": 7,
               "team_label": "Commish is a bitch",
-              "points": 148.14
+              "points": 161.64
             }
+          }
+        ],
+        "counts": {
+          "matchups": 6,
+          "roster_results": 12
+        }
+      },
+      "15": {
+        "week": 15,
+        "matchups": [
+          {
+            "matchup_id": "1",
+            "teams": [
+              {
+                "roster_id": 1,
+                "team_label": "It’s Herbie Hancock",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 3,
+                "team_label": "Laporta Potty",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": "2",
+            "teams": [
+              {
+                "roster_id": 10,
+                "team_label": "Goin in Ra",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 11,
+                "team_label": "MOJO",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": "3",
+            "teams": [
+              {
+                "roster_id": 9,
+                "team_label": "off",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 12,
+                "team_label": "gullickson",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": "4",
+            "teams": [
+              {
+                "roster_id": 4,
+                "team_label": "Puka Troopas",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 8,
+                "team_label": "Shedeur? Hardly know her!",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": "5",
+            "teams": [
+              {
+                "roster_id": 2,
+                "team_label": "Washington Monument",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 7,
+                "team_label": "Commish is a bitch",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": "6",
+            "teams": [
+              {
+                "roster_id": 5,
+                "team_label": "White Ice",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 6,
+                "team_label": "andrewwelle",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
           }
         ],
         "counts": {
@@ -3379,14 +3497,14 @@
       }
     },
     "counts": {
-      "weeks": 14,
-      "matchups": 84,
-      "roster_results": 168
+      "weeks": 15,
+      "matchups": 90,
+      "roster_results": 180
     }
   },
   "transactions": {
     "counts": {
-      "weeks": 14,
+      "weeks": 15,
       "transactions": 218,
       "trades": 19,
       "waivers": 49,

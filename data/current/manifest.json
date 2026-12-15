@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-14T02:30:56.225005Z",
+  "generated_at": "2026-12-15T08:44:17.581231Z",
   "league_id": "1312581067286282240",
   "sport": "nfl",
   "season": "2026",
   "season_type": "regular",
   "snapshot_mode": "current_only",
   "nfl_state": {
-    "week": 14,
-    "leg": 14,
+    "week": 15,
+    "leg": 15,
     "season": "2026",
     "season_type": "regular",
     "league_season": "2026",
@@ -32,14 +32,15 @@
     11,
     12,
     13,
-    14
+    14,
+    15
   ],
   "phase": "finalized_current_snapshot",
   "files": [
     {
       "path": "data/current/manifest.json",
       "exists": true,
-      "size_bytes": 2407
+      "size_bytes": 2415
     },
     {
       "path": "data/current/league_context.json",
@@ -49,22 +50,22 @@
     {
       "path": "data/current/teams.json",
       "exists": true,
-      "size_bytes": 21800
+      "size_bytes": 21807
     },
     {
       "path": "data/current/rosters.json",
       "exists": true,
-      "size_bytes": 34020
+      "size_bytes": 34029
     },
     {
       "path": "data/current/matchups.json",
       "exists": true,
-      "size_bytes": 674506
+      "size_bytes": 721939
     },
     {
       "path": "data/current/transactions.json",
       "exists": true,
-      "size_bytes": 733286
+      "size_bytes": 733475
     },
     {
       "path": "data/current/drafts.json",
@@ -79,7 +80,7 @@
     {
       "path": "data/current/player_lookup_compact.json",
       "exists": true,
-      "size_bytes": 135226
+      "size_bytes": 135240
     },
     {
       "path": "data/current/player_id_index.json",
@@ -89,20 +90,20 @@
     {
       "path": "data/current/chatgpt_summary.json",
       "exists": true,
-      "size_bytes": 106538
+      "size_bytes": 109609
     },
     {
       "path": "data/current/chatgpt_bundle.json",
       "exists": true,
-      "size_bytes": 1875210
+      "size_bytes": 1926694
     }
   ],
   "counts": {
     "users": 12,
     "rosters": 12,
-    "included_weeks": 14,
-    "matchups": 84,
-    "matchup_roster_results": 168,
+    "included_weeks": 15,
+    "matchups": 90,
+    "matchup_roster_results": 180,
     "required_player_ids": 379,
     "compact_player_lookup": 379,
     "missing_player_ids": 0,
@@ -121,5 +122,5 @@
     "errors": [],
     "missing_player_ids": []
   },
-  "summary_generated_at": "2026-12-14T02:30:59.746268Z"
+  "summary_generated_at": "2026-12-15T08:44:19.702729Z"
 }
