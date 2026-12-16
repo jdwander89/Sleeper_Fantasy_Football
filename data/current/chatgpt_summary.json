@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T05:04:30.829635Z",
-    "source_snapshot_generated_at": "2026-12-16T05:04:27.595462Z",
+    "generated_at": "2026-12-16T20:19:58.711762Z",
+    "source_snapshot_generated_at": "2026-12-16T20:19:56.812798Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -9,7 +9,7 @@
   },
   "league": {
     "name": "Schwieters",
-    "status": "in_season",
+    "status": "post_season",
     "total_rosters": 12,
     "roster_positions": [
       "QB",
@@ -50,15 +50,15 @@
     "users": 12,
     "rosters": 12,
     "included_weeks": 15,
-    "matchups": 90,
+    "matchups": 92,
     "matchup_roster_results": 180,
-    "required_player_ids": 379,
-    "compact_player_lookup": 379,
+    "required_player_ids": 381,
+    "compact_player_lookup": 381,
     "missing_player_ids": 0,
-    "transactions": 218,
+    "transactions": 220,
     "trades": 19,
-    "waivers": 49,
-    "free_agent_moves": 149,
+    "waivers": 50,
+    "free_agent_moves": 150,
     "drafts": 1,
     "draft_picks": 60,
     "draft_traded_picks": 8,
@@ -330,9 +330,9 @@
           "injury_status": null
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
-          "team": "TB",
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "team": "CIN",
           "position": "RB",
           "injury_status": null
         },
@@ -600,7 +600,7 @@
           "name": "Jahmyr Gibbs",
           "team": "DET",
           "position": "RB",
-          "injury_status": "Out"
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9486",
@@ -1097,12 +1097,12 @@
           "name": "D'Andre Swift",
           "team": "CHI",
           "position": "RB",
-          "injury_status": "Out"
+          "injury_status": null
         },
         {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
-          "team": "KC",
+          "player_id": "3198",
+          "name": "Derrick Henry",
+          "team": "BAL",
           "position": "RB",
           "injury_status": null
         },
@@ -1111,6 +1111,27 @@
           "name": "Amon-Ra St. Brown",
           "team": "DET",
           "position": "WR",
+          "injury_status": null
+        },
+        {
+          "player_id": "5846",
+          "name": "DK Metcalf",
+          "team": "PIT",
+          "position": "WR",
+          "injury_status": null
+        },
+        {
+          "player_id": "5844",
+          "name": "T.J. Hockenson",
+          "team": "MIN",
+          "position": "TE",
+          "injury_status": "Questionable"
+        },
+        {
+          "player_id": "12490",
+          "name": "Bhayshul Tuten",
+          "team": "JAX",
+          "position": "RB",
           "injury_status": null
         },
         {
@@ -1126,27 +1147,6 @@
           "team": "GB",
           "position": "TE",
           "injury_status": "Out"
-        },
-        {
-          "player_id": "12490",
-          "name": "Bhayshul Tuten",
-          "team": "JAX",
-          "position": "RB",
-          "injury_status": null
-        },
-        {
-          "player_id": "5846",
-          "name": "DK Metcalf",
-          "team": "PIT",
-          "position": "WR",
-          "injury_status": null
-        },
-        {
-          "player_id": "5844",
-          "name": "T.J. Hockenson",
-          "team": "MIN",
-          "position": "TE",
-          "injury_status": null
         }
       ],
       "reserve": [
@@ -1191,8 +1191,8 @@
       },
       "position_counts": {
         "QB": 3,
-        "RB": 8,
-        "TE": 5,
+        "RB": 9,
+        "TE": 4,
         "WR": 9
       },
       "starters": [
@@ -3385,26 +3385,8 @@
             "matchup_id": "1",
             "teams": [
               {
-                "roster_id": 1,
-                "team_label": "It’s Herbie Hancock",
-                "points": 0.0,
-                "custom_points": null
-              },
-              {
-                "roster_id": 3,
-                "team_label": "Laporta Potty",
-                "points": 0.0,
-                "custom_points": null
-              }
-            ],
-            "winner": null
-          },
-          {
-            "matchup_id": "2",
-            "teams": [
-              {
-                "roster_id": 10,
-                "team_label": "Goin in Ra",
+                "roster_id": 6,
+                "team_label": "andrewwelle",
                 "points": 0.0,
                 "custom_points": null
               },
@@ -3418,17 +3400,17 @@
             "winner": null
           },
           {
-            "matchup_id": "3",
+            "matchup_id": "2",
             "teams": [
               {
-                "roster_id": 9,
-                "team_label": "off",
+                "roster_id": 4,
+                "team_label": "Puka Troopas",
                 "points": 0.0,
                 "custom_points": null
               },
               {
-                "roster_id": 12,
-                "team_label": "gullickson",
+                "roster_id": 5,
+                "team_label": "White Ice",
                 "points": 0.0,
                 "custom_points": null
               }
@@ -3439,14 +3421,14 @@
             "matchup_id": "4",
             "teams": [
               {
-                "roster_id": 4,
-                "team_label": "Puka Troopas",
+                "roster_id": 1,
+                "team_label": "It’s Herbie Hancock",
                 "points": 0.0,
                 "custom_points": null
               },
               {
-                "roster_id": 8,
-                "team_label": "Shedeur? Hardly know her!",
+                "roster_id": 2,
+                "team_label": "Washington Monument",
                 "points": 0.0,
                 "custom_points": null
               }
@@ -3457,11 +3439,47 @@
             "matchup_id": "5",
             "teams": [
               {
-                "roster_id": 2,
-                "team_label": "Washington Monument",
+                "roster_id": 9,
+                "team_label": "off",
                 "points": 0.0,
                 "custom_points": null
               },
+              {
+                "roster_id": 10,
+                "team_label": "Goin in Ra",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 12,
+                "team_label": "gullickson",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 3,
+                "team_label": "Laporta Potty",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
@@ -3472,17 +3490,11 @@
             "winner": null
           },
           {
-            "matchup_id": "6",
+            "matchup_id": null,
             "teams": [
               {
-                "roster_id": 5,
-                "team_label": "White Ice",
-                "points": 0.0,
-                "custom_points": null
-              },
-              {
-                "roster_id": 6,
-                "team_label": "andrewwelle",
+                "roster_id": 8,
+                "team_label": "Shedeur? Hardly know her!",
                 "points": 0.0,
                 "custom_points": null
               }
@@ -3491,40 +3503,40 @@
           }
         ],
         "counts": {
-          "matchups": 6,
+          "matchups": 8,
           "roster_results": 12
         }
       }
     },
     "counts": {
       "weeks": 15,
-      "matchups": 90,
+      "matchups": 92,
       "roster_results": 180
     }
   },
   "transactions": {
     "counts": {
       "weeks": 15,
-      "transactions": 218,
+      "transactions": 220,
       "trades": 19,
-      "waivers": 49,
-      "free_agent_moves": 149,
+      "waivers": 50,
+      "free_agent_moves": 150,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 149,
+        "free_agent": 150,
         "trade": 19,
-        "waiver": 49
+        "waiver": 50
       },
       "by_status": {
-        "complete": 201,
+        "complete": 203,
         "failed": 17
       }
     },
     "activity_by_roster_id": {
       "9": {
-        "transactions": 15,
+        "transactions": 16,
         "trades": 1,
-        "waivers": 2,
+        "waivers": 3,
         "free_agent_moves": 12
       },
       "12": {
@@ -3546,10 +3558,10 @@
         "free_agent_moves": 17
       },
       "11": {
-        "transactions": 46,
+        "transactions": 47,
         "trades": 6,
         "waivers": 5,
-        "free_agent_moves": 35
+        "free_agent_moves": 36
       },
       "2": {
         "transactions": 47,
@@ -3595,6 +3607,60 @@
       }
     },
     "recent_transactions": [
+      {
+        "week": 15,
+        "transaction_id": "1438902951966949376",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-16T12:21:46.575000Z",
+        "team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "11588",
+            "player_name": "Jawhar Jordan",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "7002",
+            "player_name": "Juwan Johnson",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": []
+      },
+      {
+        "week": 14,
+        "transaction_id": "1438763760410959872",
+        "type": "waiver",
+        "status": "complete",
+        "created_at": "2026-12-16T03:08:40.722000Z",
+        "team_labels": [
+          "off"
+        ],
+        "adds": [
+          {
+            "player_id": "12787",
+            "player_name": "Josh Williams",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "6130",
+            "player_name": "Devin Singletary",
+            "roster_id": 9,
+            "team_label": "off"
+          }
+        ],
+        "draft_picks": []
+      },
       {
         "week": 14,
         "transaction_id": "1437882586494959616",
@@ -4156,60 +4222,6 @@
             "player_name": "George Holani",
             "roster_id": 2,
             "team_label": "Washington Monument"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 12,
-        "transaction_id": "1433531428569628672",
-        "type": "waiver",
-        "status": "complete",
-        "created_at": "2026-12-01T16:37:15.598000Z",
-        "team_labels": [
-          "Shedeur? Hardly know her!"
-        ],
-        "adds": [
-          {
-            "player_id": "12524",
-            "player_name": "Shedeur Sanders",
-            "roster_id": 8,
-            "team_label": "Shedeur? Hardly know her!"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "4017",
-            "player_name": "Deshaun Watson",
-            "roster_id": 8,
-            "team_label": "Shedeur? Hardly know her!"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 12,
-        "transaction_id": "1433441295996559360",
-        "type": "waiver",
-        "status": "complete",
-        "created_at": "2026-12-01T10:39:06.318000Z",
-        "team_labels": [
-          "off"
-        ],
-        "adds": [
-          {
-            "player_id": "11557",
-            "player_name": "Joe Milton",
-            "roster_id": 9,
-            "team_label": "off"
-          }
-        ],
-        "drops": [
-          {
-            "player_id": "5849",
-            "player_name": "Kyler Murray",
-            "roster_id": 9,
-            "team_label": "off"
           }
         ],
         "draft_picks": []

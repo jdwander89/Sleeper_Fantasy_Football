@@ -44,7 +44,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RB",
@@ -384,7 +384,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -418,7 +418,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "RB",
@@ -440,6 +440,23 @@
     "age": 26,
     "depth_chart_position": "RB",
     "search_rank": 68
+  },
+  "11588": {
+    "player_id": "11588",
+    "name": "Jawhar Jordan",
+    "first_name": "Jawhar",
+    "last_name": "Jordan",
+    "team": "HOU",
+    "position": "RB",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 2,
+    "age": 27,
+    "depth_chart_position": null,
+    "search_rank": 643
   },
   "11603": {
     "player_id": "11603",
@@ -741,7 +758,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Doubtful",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -792,7 +809,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -837,7 +854,7 @@
     "name": "Jaydon Blue",
     "first_name": "Jaydon",
     "last_name": "Blue",
-    "team": null,
+    "team": "NO",
     "position": "RB",
     "fantasy_positions": [
       "RB"
@@ -1098,7 +1115,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "RB",
@@ -1268,7 +1285,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "RWR",
@@ -1285,7 +1302,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "RB",
@@ -1609,7 +1626,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "SWR",
@@ -1649,6 +1666,23 @@
     "depth_chart_position": "SWR",
     "search_rank": 678
   },
+  "12787": {
+    "player_id": "12787",
+    "name": "Josh Williams",
+    "first_name": "Josh",
+    "last_name": "Williams",
+    "team": "TB",
+    "position": "RB",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 1,
+    "age": 25,
+    "depth_chart_position": "RB",
+    "search_rank": 655
+  },
   "13075": {
     "player_id": "13075",
     "name": "Myles Price",
@@ -1660,7 +1694,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 25,
     "depth_chart_position": "SWR",
@@ -1745,7 +1779,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "QB",
@@ -1779,7 +1813,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "QB",
@@ -2051,7 +2085,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "LWR",
@@ -2068,7 +2102,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "RB",
@@ -2238,7 +2272,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "LWR",
@@ -2323,7 +2357,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "SWR",
@@ -2442,7 +2476,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 25,
     "depth_chart_position": "RB",
@@ -2595,7 +2629,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 11,
     "age": 34,
     "depth_chart_position": "TE",
@@ -2799,7 +2833,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "SWR",
@@ -3156,7 +3190,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 8,
     "age": 31,
     "depth_chart_position": "TE",
@@ -3190,7 +3224,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 7,
     "age": 29,
     "depth_chart_position": "TE",
@@ -3434,23 +3468,6 @@
     "depth_chart_position": "RB",
     "search_rank": 534
   },
-  "6130": {
-    "player_id": "6130",
-    "name": "Devin Singletary",
-    "first_name": "Devin",
-    "last_name": "Singletary",
-    "team": "NYG",
-    "position": "RB",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 7,
-    "age": 29,
-    "depth_chart_position": "RB",
-    "search_rank": 660
-  },
   "6770": {
     "player_id": "6770",
     "name": "Joe Burrow",
@@ -3496,7 +3513,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 6,
     "age": 27,
     "depth_chart_position": "RB",
@@ -3671,23 +3688,6 @@
     "age": 28,
     "depth_chart_position": "QB",
     "search_rank": 27
-  },
-  "7002": {
-    "player_id": "7002",
-    "name": "Juwan Johnson",
-    "first_name": "Juwan",
-    "last_name": "Johnson",
-    "team": "NO",
-    "position": "TE",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 6,
-    "age": 30,
-    "depth_chart_position": "TE",
-    "search_rank": 103
   },
   "7021": {
     "player_id": "7021",
@@ -3887,7 +3887,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 5,
     "age": 27,
     "depth_chart_position": "LWR",
@@ -3989,7 +3989,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "TE",
@@ -4074,7 +4074,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 25,
     "depth_chart_position": "RB",
@@ -4567,7 +4567,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "RB",
@@ -4754,7 +4754,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "SWR",
@@ -4856,7 +4856,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "RWR",
@@ -5111,7 +5111,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "RB",
@@ -5196,7 +5196,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "TE",
@@ -5366,7 +5366,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "SWR",
@@ -5485,7 +5485,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "QB",
@@ -5536,7 +5536,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "RWR",
@@ -5621,7 +5621,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "QB",
@@ -5638,7 +5638,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "SWR",
@@ -5655,7 +5655,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "RB",
@@ -5706,7 +5706,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 12,
     "age": 33,
     "depth_chart_position": "SWR",
@@ -5774,7 +5774,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Out",
+    "injury_status": null,
     "years_exp": 10,
     "age": 33,
     "depth_chart_position": "QB",
@@ -5921,7 +5921,7 @@
     "name": "Dare Ogunbowale",
     "first_name": "Dare",
     "last_name": "Ogunbowale",
-    "team": "HOU",
+    "team": null,
     "position": "RB",
     "fantasy_positions": [
       "RB"
@@ -6035,6 +6035,23 @@
     "depth_chart_position": "QB",
     "search_rank": 650
   },
+  "6130": {
+    "player_id": "6130",
+    "name": "Devin Singletary",
+    "first_name": "Devin",
+    "last_name": "Singletary",
+    "team": "NYG",
+    "position": "RB",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 7,
+    "age": 29,
+    "depth_chart_position": "RB",
+    "search_rank": 660
+  },
   "6149": {
     "player_id": "6149",
     "name": "Darius Slayton",
@@ -6136,6 +6153,23 @@
     "age": 28,
     "depth_chart_position": "RB",
     "search_rank": 677
+  },
+  "7002": {
+    "player_id": "7002",
+    "name": "Juwan Johnson",
+    "first_name": "Juwan",
+    "last_name": "Johnson",
+    "team": "NO",
+    "position": "TE",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 6,
+    "age": 30,
+    "depth_chart_position": "TE",
+    "search_rank": 103
   },
   "7039": {
     "player_id": "7039",
@@ -6244,7 +6278,7 @@
     "name": "Pierre Strong Jr.",
     "first_name": "Pierre",
     "last_name": "Strong Jr.",
-    "team": "GB",
+    "team": null,
     "position": "RB",
     "fantasy_positions": [
       "RB"

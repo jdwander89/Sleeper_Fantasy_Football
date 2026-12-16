@@ -9643,23 +9643,115 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 14,
+          "transaction_id": "1438763760410959872",
+          "type": "waiver",
+          "status": "complete",
+          "created": 1797390520722,
+          "created_at": "2026-12-16T03:08:40.722000Z",
+          "status_updated": 1797408939572,
+          "status_updated_at": "2026-12-16T08:15:39.572000Z",
+          "creator_user_id": "471501409838166016",
+          "roster_ids": [
+            9
+          ],
+          "team_labels": [
+            "off"
+          ],
+          "consenter_ids": [
+            9
+          ],
+          "consenter_team_labels": [
+            "off"
+          ],
+          "adds": [
+            {
+              "player_id": "12787",
+              "player_name": "Josh Williams",
+              "roster_id": 9,
+              "team_label": "off"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "6130",
+              "player_name": "Devin Singletary",
+              "roster_id": 9,
+              "team_label": "off"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {
+            "seq": 0,
+            "waiver_bid": 0
+          },
+          "metadata": {
+            "notes": "Your waiver claim was processed successfully!"
+          }
         }
       ],
       "counts": {
-        "transactions": 10,
+        "transactions": 11,
         "trades": 0,
-        "waivers": 1,
+        "waivers": 2,
         "free_agent_moves": 9
       }
     },
     "15": {
       "week": 15,
-      "transactions": [],
+      "transactions": [
+        {
+          "week": 15,
+          "transaction_id": "1438902951966949376",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797423706575,
+          "created_at": "2026-12-16T12:21:46.575000Z",
+          "status_updated": 1797423706575,
+          "status_updated_at": "2026-12-16T12:21:46.575000Z",
+          "creator_user_id": "471724614532198400",
+          "roster_ids": [
+            11
+          ],
+          "team_labels": [
+            "MOJO"
+          ],
+          "consenter_ids": [
+            11
+          ],
+          "consenter_team_labels": [
+            "MOJO"
+          ],
+          "adds": [
+            {
+              "player_id": "11588",
+              "player_name": "Jawhar Jordan",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "7002",
+              "player_name": "Juwan Johnson",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
+        }
+      ],
       "counts": {
-        "transactions": 0,
+        "transactions": 1,
         "trades": 0,
         "waivers": 0,
-        "free_agent_moves": 0
+        "free_agent_moves": 1
       }
     }
   },
@@ -19161,6 +19253,97 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 14,
+      "transaction_id": "1438763760410959872",
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797390520722,
+      "created_at": "2026-12-16T03:08:40.722000Z",
+      "status_updated": 1797408939572,
+      "status_updated_at": "2026-12-16T08:15:39.572000Z",
+      "creator_user_id": "471501409838166016",
+      "roster_ids": [
+        9
+      ],
+      "team_labels": [
+        "off"
+      ],
+      "consenter_ids": [
+        9
+      ],
+      "consenter_team_labels": [
+        "off"
+      ],
+      "adds": [
+        {
+          "player_id": "12787",
+          "player_name": "Josh Williams",
+          "roster_id": 9,
+          "team_label": "off"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "6130",
+          "player_name": "Devin Singletary",
+          "roster_id": 9,
+          "team_label": "off"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {
+        "seq": 0,
+        "waiver_bid": 0
+      },
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      }
+    },
+    {
+      "week": 15,
+      "transaction_id": "1438902951966949376",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797423706575,
+      "created_at": "2026-12-16T12:21:46.575000Z",
+      "status_updated": 1797423706575,
+      "status_updated_at": "2026-12-16T12:21:46.575000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "11588",
+          "player_name": "Jawhar Jordan",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "7002",
+          "player_name": "Juwan Johnson",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -22731,6 +22914,54 @@
           "player_name": "Drew Allar",
           "roster_id": 2,
           "team_label": "Washington Monument"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {
+        "seq": 0,
+        "waiver_bid": 0
+      },
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      }
+    },
+    {
+      "week": 14,
+      "transaction_id": "1438763760410959872",
+      "type": "waiver",
+      "status": "complete",
+      "created": 1797390520722,
+      "created_at": "2026-12-16T03:08:40.722000Z",
+      "status_updated": 1797408939572,
+      "status_updated_at": "2026-12-16T08:15:39.572000Z",
+      "creator_user_id": "471501409838166016",
+      "roster_ids": [
+        9
+      ],
+      "team_labels": [
+        "off"
+      ],
+      "consenter_ids": [
+        9
+      ],
+      "consenter_team_labels": [
+        "off"
+      ],
+      "adds": [
+        {
+          "player_id": "12787",
+          "player_name": "Josh Williams",
+          "roster_id": 9,
+          "team_label": "off"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "6130",
+          "player_name": "Devin Singletary",
+          "roster_id": 9,
+          "team_label": "off"
         }
       ],
       "draft_picks": [],
@@ -28633,22 +28864,65 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 15,
+      "transaction_id": "1438902951966949376",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797423706575,
+      "created_at": "2026-12-16T12:21:46.575000Z",
+      "status_updated": 1797423706575,
+      "status_updated_at": "2026-12-16T12:21:46.575000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "11588",
+          "player_name": "Jawhar Jordan",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "7002",
+          "player_name": "Juwan Johnson",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 15,
-    "transactions": 218,
+    "transactions": 220,
     "trades": 19,
-    "waivers": 49,
-    "free_agent_moves": 149,
+    "waivers": 50,
+    "free_agent_moves": 150,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 149,
+      "free_agent": 150,
       "trade": 19,
-      "waiver": 49
+      "waiver": 50
     },
     "by_status": {
-      "complete": 201,
+      "complete": 203,
       "failed": 17
     }
   }

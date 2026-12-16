@@ -4,7 +4,7 @@
   "sport": "nfl",
   "season": "2026",
   "season_type": "regular",
-  "status": "in_season",
+  "status": "post_season",
   "total_rosters": 12,
   "draft_id": "1312581067298836480",
   "previous_league_id": "1257102737267503104",
@@ -81,7 +81,7 @@
     "trade_review_days": 0,
     "bench_lock": 1,
     "offseason_adds": 0,
-    "leg": 14,
+    "leg": 15,
     "reserve_slots": 2,
     "reserve_allow_cov": 1,
     "daily_waivers_last_ran": 9
@@ -206,13 +206,13 @@
   },
   "nfl_state": {
     "week": 15,
-    "leg": 15,
-    "season": "2026",
     "season_type": "regular",
+    "season": "2026",
+    "leg": 15,
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
-    "display_week": 14,
+    "display_week": 15,
     "league_create_season": "2027",
     "season_has_scores": true
   }
