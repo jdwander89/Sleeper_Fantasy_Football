@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-16T20:19:56.776663Z",
+    "generated_at": "2026-12-17T17:14:43.622171Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -214,9 +214,9 @@
     },
     "nfl_state": {
       "week": 15,
-      "season_type": "regular",
-      "season": "2026",
       "leg": 15,
+      "season": "2026",
+      "season_type": "regular",
       "league_season": "2026",
       "previous_season": "2025",
       "season_start_date": "2026-09-09",
@@ -1523,12 +1523,13 @@
         "7594",
         "13279",
         "12519",
-        "11603",
         "9480",
+        "8132",
         "13345",
         "8155"
       ],
       "bench": [
+        "11603",
         "11610",
         "11631",
         "12457",
@@ -1541,8 +1542,7 @@
         "4039",
         "5870",
         "7571",
-        "8111",
-        "8132"
+        "8111"
       ],
       "reserve": [
         "8698",
@@ -1588,12 +1588,13 @@
           "Chuba Hubbard",
           "Carnell Tate",
           "Luther Burden III",
-          "AJ Barner",
           "Brenton Strange",
+          "Tyler Allgeier",
           "Jonah Coleman",
           "Breece Hall"
         ],
         "bench": [
+          "AJ Barner",
           "Malik Washington",
           "Brian Thomas Jr.",
           "Jaydon Blue",
@@ -1606,8 +1607,7 @@
           "Cooper Kupp",
           "Daniel Jones",
           "Rashod Bateman",
-          "Cade Otton",
-          "Tyler Allgeier"
+          "Cade Otton"
         ],
         "reserve": [
           "Jake Tonges",
@@ -2534,7 +2534,6 @@
         "3214",
         "4177",
         "4984",
-        "5045",
         "5850",
         "5859",
         "6039",
@@ -2542,6 +2541,7 @@
         "6865",
         "7021",
         "7526",
+        "7694",
         "8138",
         "8228",
         "9228",
@@ -2567,10 +2567,10 @@
         "13320",
         "13670",
         "4177",
-        "5045",
         "6039",
         "6865",
         "7021",
+        "7694",
         "9228",
         "9482"
       ],
@@ -2599,7 +2599,6 @@
           "Hunter Henry",
           "Mack Hollins",
           "Josh Allen",
-          "Courtland Sutton",
           "Josh Jacobs",
           "A.J. Brown",
           "Ty Johnson",
@@ -2607,6 +2606,7 @@
           "Colby Parkinson",
           "Rico Dowdle",
           "Jaylen Waddle",
+          "Tommy Tremble",
           "James Cook III",
           "Jaylen Warren",
           "Bryce Young",
@@ -2632,10 +2632,10 @@
           "Zachariah Branch",
           "Harrison Wallace III",
           "Mack Hollins",
-          "Courtland Sutton",
           "Ty Johnson",
           "Colby Parkinson",
           "Rico Dowdle",
+          "Tommy Tremble",
           "Bryce Young",
           "Michael Mayer"
         ],
@@ -2842,7 +2842,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "SWR",
@@ -3301,7 +3301,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 24,
         "depth_chart_position": "TE",
@@ -3386,7 +3386,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -3423,7 +3423,7 @@
         "injury_status": null,
         "years_exp": 2,
         "age": 24,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": "RWR",
         "search_rank": 73
       },
       "11630": {
@@ -3440,7 +3440,7 @@
         "injury_status": null,
         "years_exp": 2,
         "age": 25,
-        "depth_chart_position": "SWR",
+        "depth_chart_position": "LWR",
         "search_rank": 688
       },
       "11631": {
@@ -3573,7 +3573,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3862,7 +3862,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RB",
@@ -4049,7 +4049,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "TE",
@@ -4475,7 +4475,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -4614,7 +4614,7 @@
         "injury_status": null,
         "years_exp": 0,
         "age": 23,
-        "depth_chart_position": "RWR",
+        "depth_chart_position": "SWR",
         "search_rank": 194
       },
       "13275": {
@@ -5597,7 +5597,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 9,
         "age": 30,
         "depth_chart_position": "TE",
@@ -6011,23 +6011,6 @@
         "depth_chart_position": "TE",
         "search_rank": 94
       },
-      "5045": {
-        "player_id": "5045",
-        "name": "Courtland Sutton",
-        "first_name": "Courtland",
-        "last_name": "Sutton",
-        "team": "DEN",
-        "position": "WR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 8,
-        "age": 31,
-        "depth_chart_position": "LWR",
-        "search_rank": 72
-      },
       "5844": {
         "player_id": "5844",
         "name": "T.J. Hockenson",
@@ -6090,7 +6073,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 7,
         "age": 28,
         "depth_chart_position": "RB",
@@ -6243,7 +6226,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 7,
         "age": 29,
         "depth_chart_position": "RB",
@@ -6311,7 +6294,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 6,
         "age": 27,
         "depth_chart_position": "LWR",
@@ -6432,7 +6415,7 @@
         "status": "Active",
         "injury_status": null,
         "years_exp": 6,
-        "age": 27,
+        "age": 28,
         "depth_chart_position": "RB",
         "search_rank": 68
       },
@@ -6634,7 +6617,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 26,
         "depth_chart_position": "TE",
@@ -6702,7 +6685,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 5,
         "age": 27,
         "depth_chart_position": "LWR",
@@ -6719,7 +6702,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 5,
         "age": 26,
         "depth_chart_position": "RB",
@@ -6775,6 +6758,23 @@
         "age": 28,
         "depth_chart_position": "RB",
         "search_rank": 58
+      },
+      "7694": {
+        "player_id": "7694",
+        "name": "Tommy Tremble",
+        "first_name": "Tommy",
+        "last_name": "Tremble",
+        "team": "CAR",
+        "position": "TE",
+        "fantasy_positions": [
+          "TE"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 5,
+        "age": 26,
+        "depth_chart_position": "TE",
+        "search_rank": 597
       },
       "7812": {
         "player_id": "7812",
@@ -7025,7 +7025,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "RB",
@@ -7144,7 +7144,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RB",
@@ -7229,7 +7229,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "TE",
@@ -7348,7 +7348,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 28,
         "depth_chart_position": "RWR",
@@ -7534,8 +7534,8 @@
         "fantasy_positions": [
           "TE"
         ],
-        "status": "Active",
-        "injury_status": "Out",
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "TE",
@@ -7654,7 +7654,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -7671,10 +7671,10 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 24,
-        "depth_chart_position": "RWR",
+        "depth_chart_position": "LWR",
         "search_rank": 164
       },
       "9506": {
@@ -7841,7 +7841,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "SWR",
@@ -8524,7 +8524,7 @@
         "injury_status": null,
         "years_exp": 12,
         "age": 33,
-        "depth_chart_position": "SWR",
+        "depth_chart_position": "LWR",
         "search_rank": 587
       },
       "2306": {
@@ -8798,6 +8798,23 @@
         "age": 30,
         "depth_chart_position": null,
         "search_rank": 244
+      },
+      "5045": {
+        "player_id": "5045",
+        "name": "Courtland Sutton",
+        "first_name": "Courtland",
+        "last_name": "Sutton",
+        "team": "DEN",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 8,
+        "age": 31,
+        "depth_chart_position": "LWR",
+        "search_rank": 72
       },
       "5849": {
         "player_id": "5849",
@@ -9201,7 +9218,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "LWR",
@@ -36913,12 +36930,13 @@
               "7594",
               "13279",
               "12519",
-              "11603",
               "9480",
+              "8132",
               "13345",
               "8155"
             ],
             "bench": [
+              "11603",
               "11610",
               "11631",
               "12457",
@@ -36932,7 +36950,6 @@
               "5870",
               "7571",
               "8111",
-              "8132",
               "8698",
               "9493"
             ],
@@ -36998,12 +37015,13 @@
                 "Chuba Hubbard",
                 "Carnell Tate",
                 "Luther Burden III",
-                "AJ Barner",
                 "Brenton Strange",
+                "Tyler Allgeier",
                 "Jonah Coleman",
                 "Breece Hall"
               ],
               "bench": [
+                "AJ Barner",
                 "Malik Washington",
                 "Brian Thomas Jr.",
                 "Jaydon Blue",
@@ -37017,7 +37035,6 @@
                 "Daniel Jones",
                 "Rashod Bateman",
                 "Cade Otton",
-                "Tyler Allgeier",
                 "Jake Tonges",
                 "Puka Nacua"
               ]
@@ -37934,7 +37951,6 @@
               "3214",
               "4177",
               "4984",
-              "5045",
               "5850",
               "5859",
               "6039",
@@ -37942,6 +37958,7 @@
               "6865",
               "7021",
               "7526",
+              "7694",
               "8138",
               "8228",
               "9228",
@@ -37968,11 +37985,11 @@
               "2133",
               "3214",
               "4177",
-              "5045",
               "5859",
               "6039",
               "6865",
               "7021",
+              "7694",
               "9228",
               "9482"
             ],
@@ -37990,7 +38007,6 @@
               "3214": 0.0,
               "4177": 0.0,
               "4984": 0.0,
-              "5045": 0.0,
               "5850": 0.0,
               "5859": 0.0,
               "6039": 0.0,
@@ -37998,6 +38014,7 @@
               "6865": 0.0,
               "7021": 0.0,
               "7526": 0.0,
+              "7694": 0.0,
               "8138": 0.0,
               "8228": 0.0,
               "9228": 0.0,
@@ -38019,7 +38036,6 @@
                 "Hunter Henry",
                 "Mack Hollins",
                 "Josh Allen",
-                "Courtland Sutton",
                 "Josh Jacobs",
                 "A.J. Brown",
                 "Ty Johnson",
@@ -38027,6 +38043,7 @@
                 "Colby Parkinson",
                 "Rico Dowdle",
                 "Jaylen Waddle",
+                "Tommy Tremble",
                 "James Cook III",
                 "Jaylen Warren",
                 "Bryce Young",
@@ -38053,11 +38070,11 @@
                 "Davante Adams",
                 "Hunter Henry",
                 "Mack Hollins",
-                "Courtland Sutton",
                 "A.J. Brown",
                 "Ty Johnson",
                 "Colby Parkinson",
                 "Rico Dowdle",
+                "Tommy Tremble",
                 "Bryce Young",
                 "Michael Mayer"
               ]
@@ -47973,13 +47990,56 @@
             "waiver_budget": [],
             "settings": {},
             "metadata": {}
+          },
+          {
+            "week": 15,
+            "transaction_id": "1439300930167115776",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1797518591972,
+            "created_at": "2026-12-17T14:43:11.972000Z",
+            "status_updated": 1797518591972,
+            "status_updated_at": "2026-12-17T14:43:11.972000Z",
+            "creator_user_id": "471724614532198400",
+            "roster_ids": [
+              11
+            ],
+            "team_labels": [
+              "MOJO"
+            ],
+            "consenter_ids": [
+              11
+            ],
+            "consenter_team_labels": [
+              "MOJO"
+            ],
+            "adds": [
+              {
+                "player_id": "7694",
+                "player_name": "Tommy Tremble",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "5045",
+                "player_name": "Courtland Sutton",
+                "roster_id": 11,
+                "team_label": "MOJO"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
           }
         ],
         "counts": {
-          "transactions": 1,
+          "transactions": 2,
           "trades": 0,
           "waivers": 0,
-          "free_agent_moves": 1
+          "free_agent_moves": 2
         }
       }
     },
@@ -57572,6 +57632,49 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 15,
+        "transaction_id": "1439300930167115776",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1797518591972,
+        "created_at": "2026-12-17T14:43:11.972000Z",
+        "status_updated": 1797518591972,
+        "status_updated_at": "2026-12-17T14:43:11.972000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "7694",
+            "player_name": "Tommy Tremble",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "5045",
+            "player_name": "Courtland Sutton",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "trades": [
@@ -67135,22 +67238,65 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 15,
+        "transaction_id": "1439300930167115776",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1797518591972,
+        "created_at": "2026-12-17T14:43:11.972000Z",
+        "status_updated": 1797518591972,
+        "status_updated_at": "2026-12-17T14:43:11.972000Z",
+        "creator_user_id": "471724614532198400",
+        "roster_ids": [
+          11
+        ],
+        "team_labels": [
+          "MOJO"
+        ],
+        "consenter_ids": [
+          11
+        ],
+        "consenter_team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "7694",
+            "player_name": "Tommy Tremble",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "5045",
+            "player_name": "Courtland Sutton",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "counts": {
       "weeks": 15,
-      "transactions": 220,
+      "transactions": 221,
       "trades": 19,
       "waivers": 50,
-      "free_agent_moves": 150,
+      "free_agent_moves": 151,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 150,
+        "free_agent": 151,
         "trade": 19,
         "waiver": 50
       },
       "by_status": {
-        "complete": 203,
+        "complete": 204,
         "failed": 17
       }
     }
@@ -71139,7 +71285,6 @@
       "colston loveland": "12517",
       "cooper kupp": "4039",
       "corey kiner": "12491",
-      "courtland sutton": "5045",
       "cyrus allen": "13413",
       "d'andre swift": "6790",
       "dak prescott": "3294",
@@ -71344,6 +71489,7 @@
       "terrance ferguson": "12487",
       "terry mclaurin": "5927",
       "tetairoa mcmillan": "12526",
+      "tommy tremble": "7694",
       "tony pollard": "5967",
       "tory horton": "12497",
       "travis etienne jr.": "7543",

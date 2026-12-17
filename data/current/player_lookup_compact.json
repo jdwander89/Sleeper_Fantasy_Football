@@ -27,7 +27,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "SWR",
@@ -486,7 +486,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "TE",
@@ -571,7 +571,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "RWR",
@@ -608,7 +608,7 @@
     "injury_status": null,
     "years_exp": 2,
     "age": 24,
-    "depth_chart_position": "LWR",
+    "depth_chart_position": "RWR",
     "search_rank": 73
   },
   "11630": {
@@ -625,7 +625,7 @@
     "injury_status": null,
     "years_exp": 2,
     "age": 25,
-    "depth_chart_position": "SWR",
+    "depth_chart_position": "LWR",
     "search_rank": 688
   },
   "11631": {
@@ -758,7 +758,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -1047,7 +1047,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "RB",
@@ -1234,7 +1234,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "TE",
@@ -1660,7 +1660,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "SWR",
@@ -1799,7 +1799,7 @@
     "injury_status": null,
     "years_exp": 0,
     "age": 23,
-    "depth_chart_position": "RWR",
+    "depth_chart_position": "SWR",
     "search_rank": 194
   },
   "13275": {
@@ -2782,7 +2782,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "TE",
@@ -3196,23 +3196,6 @@
     "depth_chart_position": "TE",
     "search_rank": 94
   },
-  "5045": {
-    "player_id": "5045",
-    "name": "Courtland Sutton",
-    "first_name": "Courtland",
-    "last_name": "Sutton",
-    "team": "DEN",
-    "position": "WR",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 8,
-    "age": 31,
-    "depth_chart_position": "LWR",
-    "search_rank": 72
-  },
   "5844": {
     "player_id": "5844",
     "name": "T.J. Hockenson",
@@ -3275,7 +3258,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 7,
     "age": 28,
     "depth_chart_position": "RB",
@@ -3428,7 +3411,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 7,
     "age": 29,
     "depth_chart_position": "RB",
@@ -3496,7 +3479,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 6,
     "age": 27,
     "depth_chart_position": "LWR",
@@ -3617,7 +3600,7 @@
     "status": "Active",
     "injury_status": null,
     "years_exp": 6,
-    "age": 27,
+    "age": 28,
     "depth_chart_position": "RB",
     "search_rank": 68
   },
@@ -3819,7 +3802,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 5,
     "age": 26,
     "depth_chart_position": "TE",
@@ -3887,7 +3870,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 5,
     "age": 27,
     "depth_chart_position": "LWR",
@@ -3904,7 +3887,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 5,
     "age": 26,
     "depth_chart_position": "RB",
@@ -3960,6 +3943,23 @@
     "age": 28,
     "depth_chart_position": "RB",
     "search_rank": 58
+  },
+  "7694": {
+    "player_id": "7694",
+    "name": "Tommy Tremble",
+    "first_name": "Tommy",
+    "last_name": "Tremble",
+    "team": "CAR",
+    "position": "TE",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 5,
+    "age": 26,
+    "depth_chart_position": "TE",
+    "search_rank": 597
   },
   "7812": {
     "player_id": "7812",
@@ -4210,7 +4210,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "RB",
@@ -4329,7 +4329,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "RB",
@@ -4414,7 +4414,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "TE",
@@ -4533,7 +4533,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 28,
     "depth_chart_position": "RWR",
@@ -4719,8 +4719,8 @@
     "fantasy_positions": [
       "TE"
     ],
-    "status": "Active",
-    "injury_status": "Out",
+    "status": "Inactive",
+    "injury_status": "IR",
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "TE",
@@ -4839,7 +4839,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RWR",
@@ -4856,10 +4856,10 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 24,
-    "depth_chart_position": "RWR",
+    "depth_chart_position": "LWR",
     "search_rank": 164
   },
   "9506": {
@@ -5026,7 +5026,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "SWR",
@@ -5709,7 +5709,7 @@
     "injury_status": null,
     "years_exp": 12,
     "age": 33,
-    "depth_chart_position": "SWR",
+    "depth_chart_position": "LWR",
     "search_rank": 587
   },
   "2306": {
@@ -5983,6 +5983,23 @@
     "age": 30,
     "depth_chart_position": null,
     "search_rank": 244
+  },
+  "5045": {
+    "player_id": "5045",
+    "name": "Courtland Sutton",
+    "first_name": "Courtland",
+    "last_name": "Sutton",
+    "team": "DEN",
+    "position": "WR",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 8,
+    "age": 31,
+    "depth_chart_position": "LWR",
+    "search_rank": 72
   },
   "5849": {
     "player_id": "5849",
@@ -6386,7 +6403,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "LWR",

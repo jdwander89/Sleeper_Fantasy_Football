@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T20:19:58.711762Z",
-    "source_snapshot_generated_at": "2026-12-16T20:19:56.812798Z",
+    "generated_at": "2026-12-17T17:14:45.457434Z",
+    "source_snapshot_generated_at": "2026-12-17T17:14:43.669408Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -52,13 +52,13 @@
     "included_weeks": 15,
     "matchups": 92,
     "matchup_roster_results": 180,
-    "required_player_ids": 381,
-    "compact_player_lookup": 381,
+    "required_player_ids": 382,
+    "compact_player_lookup": 382,
     "missing_player_ids": 0,
-    "transactions": 220,
+    "transactions": 221,
     "trades": 19,
     "waivers": 50,
-    "free_agent_moves": 150,
+    "free_agent_moves": 151,
     "drafts": 1,
     "draft_picks": 60,
     "draft_traded_picks": 8,
@@ -161,7 +161,7 @@
           "name": "Adonai Mitchell",
           "team": "NYJ",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         }
       ],
       "reserve": [
@@ -258,7 +258,7 @@
           "name": "Konata Mumpfield",
           "team": "LAR",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "13294",
@@ -431,7 +431,7 @@
           "name": "Tony Pollard",
           "team": "TEN",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7594",
@@ -455,17 +455,17 @@
           "injury_status": null
         },
         {
-          "player_id": "11603",
-          "name": "AJ Barner",
-          "team": "SEA",
-          "position": "TE",
-          "injury_status": null
-        },
-        {
           "player_id": "9480",
           "name": "Brenton Strange",
           "team": "JAX",
           "position": "TE",
+          "injury_status": null
+        },
+        {
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "team": "ARI",
+          "position": "RB",
           "injury_status": null
         },
         {
@@ -688,7 +688,7 @@
           "name": "Harold Fannin Jr.",
           "team": "CLE",
           "position": "TE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "4199",
@@ -702,7 +702,7 @@
           "name": "Javonte Williams",
           "team": "DAL",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -1014,7 +1014,7 @@
           "name": "Kyle Pitts Sr.",
           "team": "ATL",
           "position": "TE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8137",
@@ -1132,7 +1132,7 @@
           "name": "Bhayshul Tuten",
           "team": "JAX",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5947",
@@ -1146,7 +1146,7 @@
           "name": "Tucker Kraft",
           "team": "GB",
           "position": "TE",
-          "injury_status": "Out"
+          "injury_status": "IR"
         }
       ],
       "reserve": [
@@ -1192,8 +1192,8 @@
       "position_counts": {
         "QB": 3,
         "RB": 9,
-        "TE": 4,
-        "WR": 9
+        "TE": 5,
+        "WR": 8
       },
       "starters": [
         {
@@ -1208,7 +1208,7 @@
           "name": "Josh Jacobs",
           "team": "GB",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8138",
@@ -1236,7 +1236,7 @@
           "name": "Brock Bowers",
           "team": "LV",
           "position": "TE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8228",
@@ -1340,7 +1340,7 @@
           "name": "Zay Flowers",
           "team": "BAL",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5012",
@@ -3517,18 +3517,18 @@
   "transactions": {
     "counts": {
       "weeks": 15,
-      "transactions": 220,
+      "transactions": 221,
       "trades": 19,
       "waivers": 50,
-      "free_agent_moves": 150,
+      "free_agent_moves": 151,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 150,
+        "free_agent": 151,
         "trade": 19,
         "waiver": 50
       },
       "by_status": {
-        "complete": 203,
+        "complete": 204,
         "failed": 17
       }
     },
@@ -3558,10 +3558,10 @@
         "free_agent_moves": 17
       },
       "11": {
-        "transactions": 47,
+        "transactions": 48,
         "trades": 6,
         "waivers": 5,
-        "free_agent_moves": 36
+        "free_agent_moves": 37
       },
       "2": {
         "transactions": 47,
@@ -3607,6 +3607,33 @@
       }
     },
     "recent_transactions": [
+      {
+        "week": 15,
+        "transaction_id": "1439300930167115776",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-17T14:43:11.972000Z",
+        "team_labels": [
+          "MOJO"
+        ],
+        "adds": [
+          {
+            "player_id": "7694",
+            "player_name": "Tommy Tremble",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "5045",
+            "player_name": "Courtland Sutton",
+            "roster_id": 11,
+            "team_label": "MOJO"
+          }
+        ],
+        "draft_picks": []
+      },
       {
         "week": 15,
         "transaction_id": "1438902951966949376",
@@ -4204,26 +4231,6 @@
           }
         ],
         "drops": [],
-        "draft_picks": []
-      },
-      {
-        "week": 12,
-        "transaction_id": "1433538105993859072",
-        "type": "free_agent",
-        "status": "complete",
-        "created_at": "2026-12-01T17:03:47.620000Z",
-        "team_labels": [
-          "Washington Monument"
-        ],
-        "adds": [],
-        "drops": [
-          {
-            "player_id": "12048",
-            "player_name": "George Holani",
-            "roster_id": 2,
-            "team_label": "Washington Monument"
-          }
-        ],
         "draft_picks": []
       }
     ]

@@ -9745,13 +9745,56 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 15,
+          "transaction_id": "1439300930167115776",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797518591972,
+          "created_at": "2026-12-17T14:43:11.972000Z",
+          "status_updated": 1797518591972,
+          "status_updated_at": "2026-12-17T14:43:11.972000Z",
+          "creator_user_id": "471724614532198400",
+          "roster_ids": [
+            11
+          ],
+          "team_labels": [
+            "MOJO"
+          ],
+          "consenter_ids": [
+            11
+          ],
+          "consenter_team_labels": [
+            "MOJO"
+          ],
+          "adds": [
+            {
+              "player_id": "7694",
+              "player_name": "Tommy Tremble",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "5045",
+              "player_name": "Courtland Sutton",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
         }
       ],
       "counts": {
-        "transactions": 1,
+        "transactions": 2,
         "trades": 0,
         "waivers": 0,
-        "free_agent_moves": 1
+        "free_agent_moves": 2
       }
     }
   },
@@ -19344,6 +19387,49 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 15,
+      "transaction_id": "1439300930167115776",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797518591972,
+      "created_at": "2026-12-17T14:43:11.972000Z",
+      "status_updated": 1797518591972,
+      "status_updated_at": "2026-12-17T14:43:11.972000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "7694",
+          "player_name": "Tommy Tremble",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "5045",
+          "player_name": "Courtland Sutton",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -28907,22 +28993,65 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 15,
+      "transaction_id": "1439300930167115776",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797518591972,
+      "created_at": "2026-12-17T14:43:11.972000Z",
+      "status_updated": 1797518591972,
+      "status_updated_at": "2026-12-17T14:43:11.972000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [
+        {
+          "player_id": "7694",
+          "player_name": "Tommy Tremble",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "5045",
+          "player_name": "Courtland Sutton",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 15,
-    "transactions": 220,
+    "transactions": 221,
     "trades": 19,
     "waivers": 50,
-    "free_agent_moves": 150,
+    "free_agent_moves": 151,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 150,
+      "free_agent": 151,
       "trade": 19,
       "waiver": 50
     },
     "by_status": {
-      "complete": 203,
+      "complete": 204,
       "failed": 17
     }
   }
