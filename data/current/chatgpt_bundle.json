@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-18T16:49:33.386546Z",
+    "generated_at": "2026-12-19T15:56:37.457618Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -1074,16 +1074,16 @@
         "13347",
         "13349",
         "13394",
-        "13402",
         "13411",
         "13421",
+        "13477",
         "8136",
         "9229",
         "9756",
         "9758"
       ],
       "starters": [
-        "9758",
+        "9229",
         "11576",
         "12533",
         "12501",
@@ -1104,10 +1104,10 @@
         "13305",
         "13349",
         "13394",
-        "13402",
         "13411",
+        "13477",
         "8136",
-        "9229"
+        "9758"
       ],
       "reserve": [
         "12529",
@@ -1139,16 +1139,16 @@
           "Demond Claiborne",
           "Eli Stowers",
           "Josh Cameron",
-          "Skyler Bell",
           "Zavion Thomas",
           "Eli Raridon",
+          "Colbie Young",
           "Rachaad White",
           "Anthony Richardson Sr.",
           "Jordan Addison",
           "C.J. Stroud"
         ],
         "starters": [
-          "C.J. Stroud",
+          "Anthony Richardson Sr.",
           "Braelon Allen",
           "Jacory Croskey-Merritt",
           "Matthew Golden",
@@ -1169,10 +1169,10 @@
           "Mike Washington Jr.",
           "Eli Stowers",
           "Josh Cameron",
-          "Skyler Bell",
           "Zavion Thomas",
+          "Colbie Young",
           "Rachaad White",
-          "Anthony Richardson Sr."
+          "C.J. Stroud"
         ],
         "reserve": [
           "TreVeyon Henderson",
@@ -1207,11 +1207,11 @@
       "roster_id": 2,
       "owner_user_id": "471403228244733952",
       "players": [
+        "11648",
         "12472",
         "12491",
         "12492",
         "12496",
-        "12500",
         "12504",
         "12509",
         "12517",
@@ -1234,7 +1234,7 @@
         "9754"
       ],
       "starters": [
-        "12500",
+        "11648",
         "13424",
         "12472",
         "9754",
@@ -1272,11 +1272,11 @@
       "taxi_count": 0,
       "display": {
         "players": [
+          "Kedon Slovis",
           "Raheim Sanders",
           "Corey Kiner",
           "Pat Bryant",
           "Tai Felton",
-          "Quinn Ewers",
           "Kaleb Johnson",
           "Tre' Harris",
           "Colston Loveland",
@@ -1299,7 +1299,7 @@
           "Quentin Johnston"
         ],
         "starters": [
-          "Quinn Ewers",
+          "Kedon Slovis",
           "Seth McGowan",
           "Raheim Sanders",
           "Quentin Johnston",
@@ -2551,8 +2551,8 @@
         "7526",
         "11604",
         "8228",
-        "12469",
-        "3214"
+        "7694",
+        "12469"
       ],
       "bench": [
         "10226",
@@ -2562,11 +2562,11 @@
         "12481",
         "13320",
         "13670",
+        "3214",
         "4177",
         "6039",
         "6865",
         "7021",
-        "7694",
         "9228",
         "9482"
       ],
@@ -2616,8 +2616,8 @@
           "Jaylen Waddle",
           "Brock Bowers",
           "Jaylen Warren",
-          "Dylan Sampson",
-          "Hunter Henry"
+          "Tommy Tremble",
+          "Dylan Sampson"
         ],
         "bench": [
           "Andrei Iosivas",
@@ -2627,11 +2627,11 @@
           "Cam Skattebo",
           "Zachariah Branch",
           "Harrison Wallace III",
+          "Hunter Henry",
           "Mack Hollins",
           "Ty Johnson",
           "Colby Parkinson",
           "Rico Dowdle",
-          "Tommy Tremble",
           "Bryce Young",
           "Michael Mayer"
         ],
@@ -2838,7 +2838,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "SWR",
@@ -3297,7 +3297,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 2,
         "age": 24,
         "depth_chart_position": "TE",
@@ -3575,6 +3575,23 @@
         "depth_chart_position": "RB",
         "search_rank": 141
       },
+      "11648": {
+        "player_id": "11648",
+        "name": "Kedon Slovis",
+        "first_name": "Kedon",
+        "last_name": "Slovis",
+        "team": "ARI",
+        "position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 2,
+        "age": 25,
+        "depth_chart_position": "QB",
+        "search_rank": 591
+      },
       "11655": {
         "player_id": "11655",
         "name": "Tyrone Tracy Jr.",
@@ -3620,7 +3637,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3858,7 +3875,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RB",
@@ -4000,23 +4017,6 @@
         "depth_chart_position": "LWR",
         "search_rank": 185
       },
-      "12500": {
-        "player_id": "12500",
-        "name": "Quinn Ewers",
-        "first_name": "Quinn",
-        "last_name": "Ewers",
-        "team": "JAX",
-        "position": "QB",
-        "fantasy_positions": [
-          "QB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 1,
-        "age": 23,
-        "depth_chart_position": "QB",
-        "search_rank": 532
-      },
       "12501": {
         "player_id": "12501",
         "name": "Matthew Golden",
@@ -4062,7 +4062,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "TE",
@@ -4130,7 +4130,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RB",
@@ -4522,7 +4522,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 25,
         "depth_chart_position": "SWR",
@@ -4998,7 +4998,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
@@ -5157,23 +5157,6 @@
         "depth_chart_position": "SWR",
         "search_rank": 656
       },
-      "13402": {
-        "player_id": "13402",
-        "name": "Skyler Bell",
-        "first_name": "Skyler",
-        "last_name": "Bell",
-        "team": "BUF",
-        "position": "WR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 0,
-        "age": 24,
-        "depth_chart_position": "SWR",
-        "search_rank": 392
-      },
       "13405": {
         "player_id": "13405",
         "name": "Kaytron Allen",
@@ -5292,6 +5275,23 @@
         "age": 25,
         "depth_chart_position": "RB",
         "search_rank": 375
+      },
+      "13477": {
+        "player_id": "13477",
+        "name": "Colbie Young",
+        "first_name": "Colbie",
+        "last_name": "Young",
+        "team": "CIN",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 0,
+        "age": 24,
+        "depth_chart_position": "LWR",
+        "search_rank": 644
       },
       "13533": {
         "player_id": "13533",
@@ -5627,7 +5627,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 9,
         "age": 31,
         "depth_chart_position": "RB",
@@ -6069,7 +6069,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 7,
         "age": 28,
         "depth_chart_position": "RB",
@@ -6273,7 +6273,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 6,
         "age": 30,
         "depth_chart_position": "QB",
@@ -6375,7 +6375,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 6,
         "age": 28,
         "depth_chart_position": null,
@@ -6613,7 +6613,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 5,
         "age": 26,
         "depth_chart_position": "TE",
@@ -6885,7 +6885,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 25,
         "depth_chart_position": "RB",
@@ -7225,7 +7225,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "TE",
@@ -7276,7 +7276,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "RB",
@@ -7378,7 +7378,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RB",
@@ -7650,7 +7650,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -7820,7 +7820,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "SWR",
@@ -7899,7 +7899,7 @@
         "name": "Jaleel McLaughlin",
         "first_name": "Jaleel",
         "last_name": "McLaughlin",
-        "team": "LAC",
+        "team": null,
         "position": "RB",
         "fantasy_positions": [
           "RB"
@@ -8131,6 +8131,23 @@
         "age": 24,
         "depth_chart_position": "SWR",
         "search_rank": 674
+      },
+      "12500": {
+        "player_id": "12500",
+        "name": "Quinn Ewers",
+        "first_name": "Quinn",
+        "last_name": "Ewers",
+        "team": "JAX",
+        "position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 1,
+        "age": 23,
+        "depth_chart_position": "QB",
+        "search_rank": 532
       },
       "12502": {
         "player_id": "12502",
@@ -8404,6 +8421,23 @@
         "depth_chart_position": "RWR",
         "search_rank": 508
       },
+      "13402": {
+        "player_id": "13402",
+        "name": "Skyler Bell",
+        "first_name": "Skyler",
+        "last_name": "Bell",
+        "team": "BUF",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 0,
+        "age": 24,
+        "depth_chart_position": "SWR",
+        "search_rank": 392
+      },
       "13403": {
         "player_id": "13403",
         "name": "Jam Miller",
@@ -8488,23 +8522,6 @@
         "age": 24,
         "depth_chart_position": "QB",
         "search_rank": 647
-      },
-      "13477": {
-        "player_id": "13477",
-        "name": "Colbie Young",
-        "first_name": "Colbie",
-        "last_name": "Young",
-        "team": "CIN",
-        "position": "WR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 0,
-        "age": 24,
-        "depth_chart_position": "LWR",
-        "search_rank": 644
       },
       "2197": {
         "player_id": "2197",
@@ -9027,7 +9044,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 6,
         "age": 29,
         "depth_chart_position": "SWR",
@@ -9214,7 +9231,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "LWR",
@@ -36505,16 +36522,16 @@
               "13347",
               "13349",
               "13394",
-              "13402",
               "13411",
               "13421",
+              "13477",
               "8136",
               "9229",
               "9756",
               "9758"
             ],
             "starters": [
-              "9758",
+              "9229",
               "11576",
               "12533",
               "12501",
@@ -36537,10 +36554,10 @@
               "13347",
               "13349",
               "13394",
-              "13402",
               "13411",
+              "13477",
               "8136",
-              "9229"
+              "9758"
             ],
             "players_points": {
               "11566": 0.0,
@@ -36561,9 +36578,9 @@
               "13347": 0.0,
               "13349": 0.0,
               "13394": 0.0,
-              "13402": 0.0,
               "13411": 0.0,
               "13421": 0.0,
+              "13477": 0.0,
               "8136": 0.0,
               "9229": 0.0,
               "9756": 0.0,
@@ -36590,16 +36607,16 @@
                 "Demond Claiborne",
                 "Eli Stowers",
                 "Josh Cameron",
-                "Skyler Bell",
                 "Zavion Thomas",
                 "Eli Raridon",
+                "Colbie Young",
                 "Rachaad White",
                 "Anthony Richardson Sr.",
                 "Jordan Addison",
                 "C.J. Stroud"
               ],
               "starters": [
-                "C.J. Stroud",
+                "Anthony Richardson Sr.",
                 "Braelon Allen",
                 "Jacory Croskey-Merritt",
                 "Matthew Golden",
@@ -36622,10 +36639,10 @@
                 "Demond Claiborne",
                 "Eli Stowers",
                 "Josh Cameron",
-                "Skyler Bell",
                 "Zavion Thomas",
+                "Colbie Young",
                 "Rachaad White",
-                "Anthony Richardson Sr."
+                "C.J. Stroud"
               ]
             }
           },
@@ -36637,11 +36654,11 @@
             "points": 12.2,
             "custom_points": null,
             "players": [
+              "11648",
               "12472",
               "12491",
               "12492",
               "12496",
-              "12500",
               "12504",
               "12509",
               "12517",
@@ -36664,7 +36681,7 @@
               "9754"
             ],
             "starters": [
-              "12500",
+              "11648",
               "13424",
               "12472",
               "9754",
@@ -36693,11 +36710,11 @@
               "9504"
             ],
             "players_points": {
+              "11648": 0.0,
               "12472": 0.0,
               "12491": 0.0,
               "12492": 0.0,
               "12496": 0.0,
-              "12500": 0.0,
               "12504": 0.0,
               "12509": 0.0,
               "12517": 0.0,
@@ -36722,11 +36739,11 @@
             "starters_points": {},
             "display": {
               "players": [
+                "Kedon Slovis",
                 "Raheim Sanders",
                 "Corey Kiner",
                 "Pat Bryant",
                 "Tai Felton",
-                "Quinn Ewers",
                 "Kaleb Johnson",
                 "Tre' Harris",
                 "Colston Loveland",
@@ -36749,7 +36766,7 @@
                 "Quentin Johnston"
               ],
               "starters": [
-                "Quinn Ewers",
+                "Kedon Slovis",
                 "Seth McGowan",
                 "Raheim Sanders",
                 "Quentin Johnston",
@@ -37996,16 +38013,17 @@
               "7526",
               "11604",
               "8228",
-              "12481",
-              "13670"
+              "7694",
+              "12469"
             ],
             "bench": [
               "10226",
               "11563",
               "11575",
               "11588",
-              "12469",
+              "12481",
               "13320",
+              "13670",
               "2133",
               "3214",
               "4177",
@@ -38013,7 +38031,6 @@
               "6039",
               "6865",
               "7021",
-              "7694",
               "9228",
               "9482"
             ],
@@ -38081,16 +38098,17 @@
                 "Jaylen Waddle",
                 "Brock Bowers",
                 "Jaylen Warren",
-                "Cam Skattebo",
-                "Harrison Wallace III"
+                "Tommy Tremble",
+                "Dylan Sampson"
               ],
               "bench": [
                 "Andrei Iosivas",
                 "Bo Nix",
                 "Ray Davis",
                 "Jawhar Jordan",
-                "Dylan Sampson",
+                "Cam Skattebo",
                 "Zachariah Branch",
+                "Harrison Wallace III",
                 "Davante Adams",
                 "Hunter Henry",
                 "Mack Hollins",
@@ -38098,7 +38116,6 @@
                 "Ty Johnson",
                 "Colby Parkinson",
                 "Rico Dowdle",
-                "Tommy Tremble",
                 "Bryce Young",
                 "Michael Mayer"
               ]
@@ -48136,13 +48153,99 @@
             "waiver_budget": [],
             "settings": {},
             "metadata": {}
+          },
+          {
+            "week": 15,
+            "transaction_id": "1439795225231900672",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1797636441099,
+            "created_at": "2026-12-18T23:27:21.099000Z",
+            "status_updated": 1797636441099,
+            "status_updated_at": "2026-12-18T23:27:21.099000Z",
+            "creator_user_id": "471403228244733952",
+            "roster_ids": [
+              2
+            ],
+            "team_labels": [
+              "Washington Monument"
+            ],
+            "consenter_ids": [
+              2
+            ],
+            "consenter_team_labels": [
+              "Washington Monument"
+            ],
+            "adds": [
+              {
+                "player_id": "11648",
+                "player_name": "Kedon Slovis",
+                "roster_id": 2,
+                "team_label": "Washington Monument"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "12500",
+                "player_name": "Quinn Ewers",
+                "roster_id": 2,
+                "team_label": "Washington Monument"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          },
+          {
+            "week": 15,
+            "transaction_id": "1439831229359742976",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1797645025151,
+            "created_at": "2026-12-19T01:50:25.151000Z",
+            "status_updated": 1797645025151,
+            "status_updated_at": "2026-12-19T01:50:25.151000Z",
+            "creator_user_id": "464915162038530048",
+            "roster_ids": [
+              1
+            ],
+            "team_labels": [
+              "It’s Herbie Hancock"
+            ],
+            "consenter_ids": [
+              1
+            ],
+            "consenter_team_labels": [
+              "It’s Herbie Hancock"
+            ],
+            "adds": [
+              {
+                "player_id": "13477",
+                "player_name": "Colbie Young",
+                "roster_id": 1,
+                "team_label": "It’s Herbie Hancock"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "13402",
+                "player_name": "Skyler Bell",
+                "roster_id": 1,
+                "team_label": "It’s Herbie Hancock"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
           }
         ],
         "counts": {
-          "transactions": 4,
+          "transactions": 6,
           "trades": 0,
           "waivers": 0,
-          "free_agent_moves": 4
+          "free_agent_moves": 6
         }
       }
     },
@@ -57857,6 +57960,92 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 15,
+        "transaction_id": "1439795225231900672",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1797636441099,
+        "created_at": "2026-12-18T23:27:21.099000Z",
+        "status_updated": 1797636441099,
+        "status_updated_at": "2026-12-18T23:27:21.099000Z",
+        "creator_user_id": "471403228244733952",
+        "roster_ids": [
+          2
+        ],
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "consenter_ids": [
+          2
+        ],
+        "consenter_team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "11648",
+            "player_name": "Kedon Slovis",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12500",
+            "player_name": "Quinn Ewers",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 15,
+        "transaction_id": "1439831229359742976",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1797645025151,
+        "created_at": "2026-12-19T01:50:25.151000Z",
+        "status_updated": 1797645025151,
+        "status_updated_at": "2026-12-19T01:50:25.151000Z",
+        "creator_user_id": "464915162038530048",
+        "roster_ids": [
+          1
+        ],
+        "team_labels": [
+          "It’s Herbie Hancock"
+        ],
+        "consenter_ids": [
+          1
+        ],
+        "consenter_team_labels": [
+          "It’s Herbie Hancock"
+        ],
+        "adds": [
+          {
+            "player_id": "13477",
+            "player_name": "Colbie Young",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13402",
+            "player_name": "Skyler Bell",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "trades": [
@@ -67542,22 +67731,108 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 15,
+        "transaction_id": "1439795225231900672",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1797636441099,
+        "created_at": "2026-12-18T23:27:21.099000Z",
+        "status_updated": 1797636441099,
+        "status_updated_at": "2026-12-18T23:27:21.099000Z",
+        "creator_user_id": "471403228244733952",
+        "roster_ids": [
+          2
+        ],
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "consenter_ids": [
+          2
+        ],
+        "consenter_team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "11648",
+            "player_name": "Kedon Slovis",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12500",
+            "player_name": "Quinn Ewers",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 15,
+        "transaction_id": "1439831229359742976",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1797645025151,
+        "created_at": "2026-12-19T01:50:25.151000Z",
+        "status_updated": 1797645025151,
+        "status_updated_at": "2026-12-19T01:50:25.151000Z",
+        "creator_user_id": "464915162038530048",
+        "roster_ids": [
+          1
+        ],
+        "team_labels": [
+          "It’s Herbie Hancock"
+        ],
+        "consenter_ids": [
+          1
+        ],
+        "consenter_team_labels": [
+          "It’s Herbie Hancock"
+        ],
+        "adds": [
+          {
+            "player_id": "13477",
+            "player_name": "Colbie Young",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13402",
+            "player_name": "Skyler Bell",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "counts": {
       "weeks": 15,
-      "transactions": 223,
+      "transactions": 225,
       "trades": 19,
       "waivers": 50,
-      "free_agent_moves": 153,
+      "free_agent_moves": 155,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 153,
+        "free_agent": 155,
         "trade": 19,
         "waiver": 50
       },
       "by_status": {
-        "complete": 206,
+        "complete": 208,
         "failed": 17
       }
     }
@@ -71542,6 +71817,7 @@
       "chuba hubbard": "7594",
       "cj daniels": "13270",
       "cj donaldson": "13277",
+      "colbie young": "13477",
       "colby parkinson": "6865",
       "colston loveland": "12517",
       "cooper kupp": "4039",
@@ -71659,6 +71935,7 @@
       "kaytron allen": "13405",
       "kc concepcion jr.": "13298",
       "keaton mitchell": "9511",
+      "kedon slovis": "11648",
       "keenan allen": "1479",
       "kendrick bourne": "4454",
       "kenneth walker iii": "8151",
@@ -71711,7 +71988,6 @@
       "patrick mahomes": "4046",
       "puka nacua": "9493",
       "quentin johnston": "9754",
-      "quinn ewers": "12500",
       "quinshon judkins": "12512",
       "rachaad white": "8136",
       "raheim sanders": "12472",
@@ -71738,7 +72014,6 @@
       "shedeur sanders": "12524",
       "simi fehoko": "7812",
       "sione vaki": "11729",
-      "skyler bell": "13402",
       "stefon diggs": "2449",
       "t.j. hockenson": "5844",
       "tai felton": "12496",

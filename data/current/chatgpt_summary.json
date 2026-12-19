@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T16:49:37.267011Z",
-    "source_snapshot_generated_at": "2026-12-18T16:49:33.436666Z",
+    "generated_at": "2026-12-19T15:56:40.086929Z",
+    "source_snapshot_generated_at": "2026-12-19T15:56:37.501291Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -52,13 +52,13 @@
     "included_weeks": 15,
     "matchups": 92,
     "matchup_roster_results": 180,
-    "required_player_ids": 383,
-    "compact_player_lookup": 383,
+    "required_player_ids": 384,
+    "compact_player_lookup": 384,
     "missing_player_ids": 0,
-    "transactions": 223,
+    "transactions": 225,
     "trades": 19,
     "waivers": 50,
-    "free_agent_moves": 153,
+    "free_agent_moves": 155,
     "drafts": 1,
     "draft_picks": 60,
     "draft_traded_picks": 8,
@@ -101,9 +101,9 @@
       },
       "starters": [
         {
-          "player_id": "9758",
-          "name": "C.J. Stroud",
-          "team": "HOU",
+          "player_id": "9229",
+          "name": "Anthony Richardson Sr.",
+          "team": "IND",
           "position": "QB",
           "injury_status": null
         },
@@ -212,9 +212,9 @@
       },
       "starters": [
         {
-          "player_id": "12500",
-          "name": "Quinn Ewers",
-          "team": "JAX",
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "team": "ARI",
           "position": "QB",
           "injury_status": null
         },
@@ -542,7 +542,7 @@
           "name": "Jahmyr Gibbs",
           "team": "DET",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11586",
@@ -681,7 +681,7 @@
           "name": "Harold Fannin Jr.",
           "team": "CLE",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "4199",
@@ -1007,7 +1007,7 @@
           "name": "Kyle Pitts Sr.",
           "team": "ATL",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8137",
@@ -1125,7 +1125,7 @@
           "name": "Bhayshul Tuten",
           "team": "JAX",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5947",
@@ -1201,7 +1201,7 @@
           "name": "Josh Jacobs",
           "team": "GB",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8138",
@@ -1229,7 +1229,7 @@
           "name": "Brock Bowers",
           "team": "LV",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8228",
@@ -1239,17 +1239,17 @@
           "injury_status": null
         },
         {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "team": "CAR",
+          "position": "TE",
+          "injury_status": null
+        },
+        {
           "player_id": "12469",
           "name": "Dylan Sampson",
           "team": "CLE",
           "position": "RB",
-          "injury_status": null
-        },
-        {
-          "player_id": "3214",
-          "name": "Hunter Henry",
-          "team": "NE",
-          "position": "TE",
           "injury_status": null
         }
       ],
@@ -1333,7 +1333,7 @@
           "name": "Zay Flowers",
           "team": "BAL",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5012",
@@ -3526,18 +3526,18 @@
   "transactions": {
     "counts": {
       "weeks": 15,
-      "transactions": 223,
+      "transactions": 225,
       "trades": 19,
       "waivers": 50,
-      "free_agent_moves": 153,
+      "free_agent_moves": 155,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 153,
+        "free_agent": 155,
         "trade": 19,
         "waiver": 50
       },
       "by_status": {
-        "complete": 206,
+        "complete": 208,
         "failed": 17
       }
     },
@@ -3561,10 +3561,10 @@
         "free_agent_moves": 9
       },
       "1": {
-        "transactions": 27,
+        "transactions": 28,
         "trades": 7,
         "waivers": 3,
-        "free_agent_moves": 17
+        "free_agent_moves": 18
       },
       "11": {
         "transactions": 48,
@@ -3573,10 +3573,10 @@
         "free_agent_moves": 37
       },
       "2": {
-        "transactions": 48,
+        "transactions": 49,
         "trades": 13,
         "waivers": 11,
-        "free_agent_moves": 23
+        "free_agent_moves": 24
       },
       "10": {
         "transactions": 7,
@@ -3616,6 +3616,60 @@
       }
     },
     "recent_transactions": [
+      {
+        "week": 15,
+        "transaction_id": "1439831229359742976",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-19T01:50:25.151000Z",
+        "team_labels": [
+          "It’s Herbie Hancock"
+        ],
+        "adds": [
+          {
+            "player_id": "13477",
+            "player_name": "Colbie Young",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13402",
+            "player_name": "Skyler Bell",
+            "roster_id": 1,
+            "team_label": "It’s Herbie Hancock"
+          }
+        ],
+        "draft_picks": []
+      },
+      {
+        "week": 15,
+        "transaction_id": "1439795225231900672",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-18T23:27:21.099000Z",
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "11648",
+            "player_name": "Kedon Slovis",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "12500",
+            "player_name": "Quinn Ewers",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "draft_picks": []
+      },
       {
         "week": 15,
         "transaction_id": "1439480484944973824",
@@ -4207,46 +4261,6 @@
             "team_label": "gullickson"
           }
         ],
-        "draft_picks": []
-      },
-      {
-        "week": 12,
-        "transaction_id": "1433665554626912256",
-        "type": "waiver",
-        "status": "failed",
-        "created_at": "2026-12-02T01:30:13.742000Z",
-        "team_labels": [
-          "MOJO"
-        ],
-        "adds": [
-          {
-            "player_id": "13322",
-            "player_name": "Sam Roush",
-            "roster_id": 11,
-            "team_label": "MOJO"
-          }
-        ],
-        "drops": [],
-        "draft_picks": []
-      },
-      {
-        "week": 12,
-        "transaction_id": "1433642127249674240",
-        "type": "waiver",
-        "status": "failed",
-        "created_at": "2026-12-01T23:57:08.221000Z",
-        "team_labels": [
-          "Commish is a bitch"
-        ],
-        "adds": [
-          {
-            "player_id": "11557",
-            "player_name": "Joe Milton",
-            "roster_id": 7,
-            "team_label": "Commish is a bitch"
-          }
-        ],
-        "drops": [],
         "draft_picks": []
       }
     ]

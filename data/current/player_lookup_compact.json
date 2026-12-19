@@ -27,7 +27,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "SWR",
@@ -486,7 +486,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "TE",
@@ -764,6 +764,23 @@
     "depth_chart_position": "RB",
     "search_rank": 141
   },
+  "11648": {
+    "player_id": "11648",
+    "name": "Kedon Slovis",
+    "first_name": "Kedon",
+    "last_name": "Slovis",
+    "team": "ARI",
+    "position": "QB",
+    "fantasy_positions": [
+      "QB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 2,
+    "age": 25,
+    "depth_chart_position": "QB",
+    "search_rank": 591
+  },
   "11655": {
     "player_id": "11655",
     "name": "Tyrone Tracy Jr.",
@@ -809,7 +826,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -1047,7 +1064,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "RB",
@@ -1189,23 +1206,6 @@
     "depth_chart_position": "LWR",
     "search_rank": 185
   },
-  "12500": {
-    "player_id": "12500",
-    "name": "Quinn Ewers",
-    "first_name": "Quinn",
-    "last_name": "Ewers",
-    "team": "JAX",
-    "position": "QB",
-    "fantasy_positions": [
-      "QB"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 1,
-    "age": 23,
-    "depth_chart_position": "QB",
-    "search_rank": 532
-  },
   "12501": {
     "player_id": "12501",
     "name": "Matthew Golden",
@@ -1251,7 +1251,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "TE",
@@ -1319,7 +1319,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "RB",
@@ -1711,7 +1711,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 25,
     "depth_chart_position": "SWR",
@@ -2187,7 +2187,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "SWR",
@@ -2346,23 +2346,6 @@
     "depth_chart_position": "SWR",
     "search_rank": 656
   },
-  "13402": {
-    "player_id": "13402",
-    "name": "Skyler Bell",
-    "first_name": "Skyler",
-    "last_name": "Bell",
-    "team": "BUF",
-    "position": "WR",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 0,
-    "age": 24,
-    "depth_chart_position": "SWR",
-    "search_rank": 392
-  },
   "13405": {
     "player_id": "13405",
     "name": "Kaytron Allen",
@@ -2481,6 +2464,23 @@
     "age": 25,
     "depth_chart_position": "RB",
     "search_rank": 375
+  },
+  "13477": {
+    "player_id": "13477",
+    "name": "Colbie Young",
+    "first_name": "Colbie",
+    "last_name": "Young",
+    "team": "CIN",
+    "position": "WR",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 0,
+    "age": 24,
+    "depth_chart_position": "LWR",
+    "search_rank": 644
   },
   "13533": {
     "player_id": "13533",
@@ -2816,7 +2816,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 9,
     "age": 31,
     "depth_chart_position": "RB",
@@ -3258,7 +3258,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 7,
     "age": 28,
     "depth_chart_position": "RB",
@@ -3462,7 +3462,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 6,
     "age": 30,
     "depth_chart_position": "QB",
@@ -3564,7 +3564,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 6,
     "age": 28,
     "depth_chart_position": null,
@@ -3802,7 +3802,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 5,
     "age": 26,
     "depth_chart_position": "TE",
@@ -4074,7 +4074,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 25,
     "depth_chart_position": "RB",
@@ -4414,7 +4414,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "TE",
@@ -4465,7 +4465,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "RB",
@@ -4567,7 +4567,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "RB",
@@ -4839,7 +4839,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RWR",
@@ -5009,7 +5009,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "SWR",
@@ -5088,7 +5088,7 @@
     "name": "Jaleel McLaughlin",
     "first_name": "Jaleel",
     "last_name": "McLaughlin",
-    "team": "LAC",
+    "team": null,
     "position": "RB",
     "fantasy_positions": [
       "RB"
@@ -5320,6 +5320,23 @@
     "age": 24,
     "depth_chart_position": "SWR",
     "search_rank": 674
+  },
+  "12500": {
+    "player_id": "12500",
+    "name": "Quinn Ewers",
+    "first_name": "Quinn",
+    "last_name": "Ewers",
+    "team": "JAX",
+    "position": "QB",
+    "fantasy_positions": [
+      "QB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 1,
+    "age": 23,
+    "depth_chart_position": "QB",
+    "search_rank": 532
   },
   "12502": {
     "player_id": "12502",
@@ -5593,6 +5610,23 @@
     "depth_chart_position": "RWR",
     "search_rank": 508
   },
+  "13402": {
+    "player_id": "13402",
+    "name": "Skyler Bell",
+    "first_name": "Skyler",
+    "last_name": "Bell",
+    "team": "BUF",
+    "position": "WR",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 0,
+    "age": 24,
+    "depth_chart_position": "SWR",
+    "search_rank": 392
+  },
   "13403": {
     "player_id": "13403",
     "name": "Jam Miller",
@@ -5677,23 +5711,6 @@
     "age": 24,
     "depth_chart_position": "QB",
     "search_rank": 647
-  },
-  "13477": {
-    "player_id": "13477",
-    "name": "Colbie Young",
-    "first_name": "Colbie",
-    "last_name": "Young",
-    "team": "CIN",
-    "position": "WR",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 0,
-    "age": 24,
-    "depth_chart_position": "LWR",
-    "search_rank": 644
   },
   "2197": {
     "player_id": "2197",
@@ -6216,7 +6233,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 6,
     "age": 29,
     "depth_chart_position": "SWR",
@@ -6403,7 +6420,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "LWR",
