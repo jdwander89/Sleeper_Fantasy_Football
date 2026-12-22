@@ -9953,13 +9953,59 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 15,
+          "transaction_id": "1441047445566930944",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1797934993691,
+          "created_at": "2026-12-22T10:23:13.691000Z",
+          "status_updated": 1797934993691,
+          "status_updated_at": "2026-12-22T10:23:13.691000Z",
+          "creator_user_id": "471724614532198400",
+          "roster_ids": [
+            11
+          ],
+          "team_labels": [
+            "MOJO"
+          ],
+          "consenter_ids": [
+            11
+          ],
+          "consenter_team_labels": [
+            "MOJO"
+          ],
+          "adds": [],
+          "drops": [
+            {
+              "player_id": "6865",
+              "player_name": "Colby Parkinson",
+              "roster_id": 11,
+              "team_label": "MOJO"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
         }
       ],
       "counts": {
-        "transactions": 6,
+        "transactions": 7,
         "trades": 0,
         "waivers": 0,
-        "free_agent_moves": 6
+        "free_agent_moves": 7
+      }
+    },
+    "16": {
+      "week": 16,
+      "transactions": [],
+      "counts": {
+        "transactions": 0,
+        "trades": 0,
+        "waivers": 0,
+        "free_agent_moves": 0
       }
     }
   },
@@ -19760,6 +19806,42 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 15,
+      "transaction_id": "1441047445566930944",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797934993691,
+      "created_at": "2026-12-22T10:23:13.691000Z",
+      "status_updated": 1797934993691,
+      "status_updated_at": "2026-12-22T10:23:13.691000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "6865",
+          "player_name": "Colby Parkinson",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -29531,22 +29613,58 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 15,
+      "transaction_id": "1441047445566930944",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1797934993691,
+      "created_at": "2026-12-22T10:23:13.691000Z",
+      "status_updated": 1797934993691,
+      "status_updated_at": "2026-12-22T10:23:13.691000Z",
+      "creator_user_id": "471724614532198400",
+      "roster_ids": [
+        11
+      ],
+      "team_labels": [
+        "MOJO"
+      ],
+      "consenter_ids": [
+        11
+      ],
+      "consenter_team_labels": [
+        "MOJO"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "6865",
+          "player_name": "Colby Parkinson",
+          "roster_id": 11,
+          "team_label": "MOJO"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
-    "weeks": 15,
-    "transactions": 225,
+    "weeks": 16,
+    "transactions": 226,
     "trades": 19,
     "waivers": 50,
-    "free_agent_moves": 155,
+    "free_agent_moves": 156,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 155,
+      "free_agent": 156,
       "trade": 19,
       "waiver": 50
     },
     "by_status": {
-      "complete": 208,
+      "complete": 209,
       "failed": 17
     }
   }
