@@ -28940,138 +28940,14 @@
       "matchups": [
         {
           "week": 16,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 1,
-              "team_label": "It’s Herbie Hancock",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 16,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 10,
-              "team_label": "Goin in Ra",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 16,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 11,
-              "team_label": "MOJO",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 16,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 12,
-              "team_label": "gullickson",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 16,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 2,
-              "team_label": "Washington Monument",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 16,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 3,
-              "team_label": "Laporta Potty",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 16,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 4,
-              "team_label": "Puka Troopas",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 16,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 5,
-              "team_label": "White Ice",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 16,
-          "matchup_id": null,
+          "matchup_id": "1",
           "teams": [
             {
               "roster_id": 6,
               "team_label": "andrewwelle",
               "points": 0.0,
               "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 16,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 7,
-              "team_label": "Commish is a bitch",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 16,
-          "matchup_id": null,
-          "teams": [
+            },
             {
               "roster_id": 8,
               "team_label": "Shedeur? Hardly know her!",
@@ -29083,8 +28959,90 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": "2",
           "teams": [
+            {
+              "roster_id": 5,
+              "team_label": "White Ice",
+              "points": 0.0,
+              "custom_points": null
+            },
+            {
+              "roster_id": 7,
+              "team_label": "Commish is a bitch",
+              "points": 0.0,
+              "custom_points": null
+            }
+          ],
+          "winner": null
+        },
+        {
+          "week": 16,
+          "matchup_id": "3",
+          "teams": [
+            {
+              "roster_id": 4,
+              "team_label": "Puka Troopas",
+              "points": 0.0,
+              "custom_points": null
+            },
+            {
+              "roster_id": 11,
+              "team_label": "MOJO",
+              "points": 0.0,
+              "custom_points": null
+            }
+          ],
+          "winner": null
+        },
+        {
+          "week": 16,
+          "matchup_id": "4",
+          "teams": [
+            {
+              "roster_id": 1,
+              "team_label": "It’s Herbie Hancock",
+              "points": 0.0,
+              "custom_points": null
+            },
+            {
+              "roster_id": 3,
+              "team_label": "Laporta Potty",
+              "points": 0.0,
+              "custom_points": null
+            }
+          ],
+          "winner": null
+        },
+        {
+          "week": 16,
+          "matchup_id": "5",
+          "teams": [
+            {
+              "roster_id": 10,
+              "team_label": "Goin in Ra",
+              "points": 0.0,
+              "custom_points": null
+            },
+            {
+              "roster_id": 12,
+              "team_label": "gullickson",
+              "points": 0.0,
+              "custom_points": null
+            }
+          ],
+          "winner": null
+        },
+        {
+          "week": 16,
+          "matchup_id": "6",
+          "teams": [
+            {
+              "roster_id": 2,
+              "team_label": "Washington Monument",
+              "points": 0.0,
+              "custom_points": null
+            },
             {
               "roster_id": 9,
               "team_label": "off",
@@ -29098,7 +29056,7 @@
       "roster_results": [
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 4,
           "roster_id": 1,
           "team_label": "It’s Herbie Hancock",
           "points": 0.0,
@@ -29248,7 +29206,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 6,
           "roster_id": 2,
           "team_label": "Washington Monument",
           "points": 0.0,
@@ -29281,31 +29239,31 @@
             "9754"
           ],
           "starters": [
-            "11648",
+            "7523",
             "13424",
             "12472",
             "9754",
             "12492",
-            "8210",
-            "12718",
+            "12517",
+            "13297",
             "9487",
             "13276"
           ],
           "bench": [
+            "11648",
             "12491",
             "12496",
             "12504",
             "12509",
-            "12517",
+            "12718",
             "13282",
             "13294",
-            "13297",
             "13338",
             "13413",
             "13417",
             "5892",
             "6904",
-            "7523",
+            "8210",
             "8676",
             "9504"
           ],
@@ -29366,31 +29324,31 @@
               "Quentin Johnston"
             ],
             "starters": [
-              "Kedon Slovis",
+              "Trevor Lawrence",
               "Seth McGowan",
               "Raheim Sanders",
               "Quentin Johnston",
               "Pat Bryant",
-              "Chig Okonkwo",
-              "Konata Mumpfield",
+              "Colston Loveland",
+              "Reggie Virgil",
               "Parker Washington",
               "Omar Cooper Jr."
             ],
             "bench": [
+              "Kedon Slovis",
               "Corey Kiner",
               "Tai Felton",
               "Kaleb Johnson",
               "Tre' Harris",
-              "Colston Loveland",
+              "Konata Mumpfield",
               "Jack Endries",
               "Makai Lemon",
-              "Reggie Virgil",
               "Kevin Coleman Jr.",
               "Cyrus Allen",
               "De'Zhaun Stribling",
               "David Montgomery",
               "Jalen Hurts",
-              "Trevor Lawrence",
+              "Chig Okonkwo",
               "Rashid Shaheed",
               "Kayshon Boutte"
             ]
@@ -29398,7 +29356,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 4,
           "roster_id": 3,
           "team_label": "Laporta Potty",
           "points": 0.0,
@@ -29538,7 +29496,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 3,
           "roster_id": 4,
           "team_label": "Puka Troopas",
           "points": 0.0,
@@ -29688,7 +29646,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 2,
           "roster_id": 5,
           "team_label": "White Ice",
           "points": 0.0,
@@ -29833,7 +29791,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 1,
           "roster_id": 6,
           "team_label": "andrewwelle",
           "points": 0.0,
@@ -29855,7 +29813,7 @@
             "4137",
             "4199",
             "4217",
-            "5854",
+            "5045",
             "5872",
             "6803",
             "6806",
@@ -29873,11 +29831,10 @@
             "8146",
             "4217",
             "12506",
-            "4199",
+            "11628",
             "7588"
           ],
           "bench": [
-            "11628",
             "11638",
             "11834",
             "12483",
@@ -29887,7 +29844,8 @@
             "13353",
             "1479",
             "4137",
-            "5854",
+            "4199",
+            "5045",
             "6803",
             "6806",
             "8119",
@@ -29911,7 +29869,7 @@
             "4137": 0.0,
             "4199": 0.0,
             "4217": 0.0,
-            "5854": 0.0,
+            "5045": 0.0,
             "5872": 0.0,
             "6803": 0.0,
             "6806": 0.0,
@@ -29940,7 +29898,7 @@
               "James Conner",
               "Aaron Jones Sr.",
               "George Kittle",
-              "Drew Lock",
+              "Courtland Sutton",
               "Deebo Samuel Sr.",
               "Brandon Aiyuk",
               "J.K. Dobbins",
@@ -29958,11 +29916,10 @@
               "Garrett Wilson",
               "George Kittle",
               "Harold Fannin Jr.",
-              "Aaron Jones Sr.",
+              "Marvin Harrison Jr.",
               "Javonte Williams"
             ],
             "bench": [
-              "Marvin Harrison Jr.",
               "Ricky Pearsall",
               "Devaughn Vele",
               "Jack Bech",
@@ -29972,7 +29929,8 @@
               "Chris Brazzell II",
               "Keenan Allen",
               "James Conner",
-              "Drew Lock",
+              "Aaron Jones Sr.",
+              "Courtland Sutton",
               "Brandon Aiyuk",
               "J.K. Dobbins",
               "Jahan Dotson",
@@ -29983,7 +29941,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 2,
           "roster_id": 7,
           "team_label": "Commish is a bitch",
           "points": 0.0,
@@ -30133,7 +30091,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 1,
           "roster_id": 8,
           "team_label": "Shedeur? Hardly know her!",
           "points": 0.0,
@@ -30283,7 +30241,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 6,
           "roster_id": 9,
           "team_label": "off",
           "points": 0.0,
@@ -30323,15 +30281,15 @@
             "7553",
             "8137",
             "11583",
-            "12787"
+            "13285"
           ],
           "bench": [
             "10219",
             "11557",
             "12493",
             "12634",
+            "12787",
             "13272",
-            "13285",
             "13330",
             "13405",
             "3257",
@@ -30405,15 +30363,15 @@
               "Kyle Pitts Sr.",
               "George Pickens",
               "Jonathon Brooks",
-              "Josh Williams"
+              "Malachi Fields"
             ],
             "bench": [
               "Chris Rodriguez Jr.",
               "Joe Milton",
               "Oronde Gadsden",
               "Jordan Watkins",
+              "Josh Williams",
               "Carson Beck",
-              "Malachi Fields",
               "Kenyon Sadiq",
               "Kaytron Allen",
               "Jacoby Brissett",
@@ -30428,7 +30386,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 5,
           "roster_id": 10,
           "team_label": "Goin in Ra",
           "points": 0.0,
@@ -30573,7 +30531,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 3,
           "roster_id": 11,
           "team_label": "MOJO",
           "points": 0.0,
@@ -30582,15 +30540,16 @@
             "10226",
             "11563",
             "11575",
-            "11588",
             "11604",
+            "11629",
             "12469",
             "12481",
+            "12502",
             "13320",
+            "13392",
             "13670",
             "2133",
             "3214",
-            "4177",
             "4984",
             "5850",
             "5859",
@@ -30612,21 +30571,22 @@
             "2133",
             "11604",
             "8228",
-            "7021",
+            "12481",
             "13670"
           ],
           "bench": [
             "10226",
             "11563",
             "11575",
-            "11588",
+            "11629",
             "12469",
-            "12481",
+            "12502",
             "13320",
+            "13392",
             "3214",
-            "4177",
             "5859",
             "6039",
+            "7021",
             "7526",
             "7694",
             "9228",
@@ -30636,15 +30596,16 @@
             "10226": 0.0,
             "11563": 0.0,
             "11575": 0.0,
-            "11588": 0.0,
             "11604": 0.0,
+            "11629": 0.0,
             "12469": 0.0,
             "12481": 0.0,
+            "12502": 0.0,
             "13320": 0.0,
+            "13392": 0.0,
             "13670": 0.0,
             "2133": 0.0,
             "3214": 0.0,
-            "4177": 0.0,
             "4984": 0.0,
             "5850": 0.0,
             "5859": 0.0,
@@ -30664,15 +30625,16 @@
               "Andrei Iosivas",
               "Bo Nix",
               "Ray Davis",
-              "Jawhar Jordan",
               "Brock Bowers",
+              "Devontez Walker",
               "Dylan Sampson",
               "Cam Skattebo",
+              "Gunnar Helm",
               "Zachariah Branch",
+              "Jeff Caldwell",
               "Harrison Wallace III",
               "Davante Adams",
               "Hunter Henry",
-              "Mack Hollins",
               "Josh Allen",
               "Josh Jacobs",
               "A.J. Brown",
@@ -30694,21 +30656,22 @@
               "Davante Adams",
               "Brock Bowers",
               "Jaylen Warren",
-              "Rico Dowdle",
+              "Cam Skattebo",
               "Harrison Wallace III"
             ],
             "bench": [
               "Andrei Iosivas",
               "Bo Nix",
               "Ray Davis",
-              "Jawhar Jordan",
+              "Devontez Walker",
               "Dylan Sampson",
-              "Cam Skattebo",
+              "Gunnar Helm",
               "Zachariah Branch",
+              "Jeff Caldwell",
               "Hunter Henry",
-              "Mack Hollins",
               "A.J. Brown",
               "Ty Johnson",
+              "Rico Dowdle",
               "Jaylen Waddle",
               "Tommy Tremble",
               "Bryce Young",
@@ -30718,7 +30681,7 @@
         },
         {
           "week": 16,
-          "matchup_id": null,
+          "matchup_id": 5,
           "roster_id": 12,
           "team_label": "gullickson",
           "points": 0.0,
@@ -30751,7 +30714,7 @@
             "9997"
           ],
           "starters": [
-            "3163",
+            "6770",
             "7543",
             "4866",
             "4983",
@@ -30771,11 +30734,11 @@
             "13278",
             "13287",
             "2505",
+            "3163",
             "421",
             "4454",
             "5022",
             "5906",
-            "6770",
             "7812",
             "9508"
           ],
@@ -30836,7 +30799,7 @@
               "Zay Flowers"
             ],
             "starters": [
-              "Jared Goff",
+              "Joe Burrow",
               "Travis Etienne Jr.",
               "Saquon Barkley",
               "DJ Moore",
@@ -30856,11 +30819,11 @@
               "Max Klare",
               "Jeremiyah Love",
               "Darren Waller",
+              "Jared Goff",
               "Matthew Stafford",
               "Kendrick Bourne",
               "Dallas Goedert",
               "Dawson Knox",
-              "Joe Burrow",
               "Simi Fehoko",
               "Tyjae Spears"
             ]
@@ -30868,14 +30831,14 @@
         }
       ],
       "counts": {
-        "matchups": 12,
+        "matchups": 6,
         "roster_results": 12
       }
     }
   },
   "counts": {
     "weeks": 16,
-    "matchups": 104,
+    "matchups": 98,
     "roster_results": 192
   }
 }
