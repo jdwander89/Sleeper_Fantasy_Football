@@ -44,7 +44,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RB",
@@ -196,8 +196,8 @@
     "fantasy_positions": [
       "QB"
     ],
-    "status": "Active",
-    "injury_status": "Doubtful",
+    "status": "Inactive",
+    "injury_status": "IR",
     "years_exp": 2,
     "age": 26,
     "depth_chart_position": "QB",
@@ -350,7 +350,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "RB",
@@ -441,6 +441,23 @@
     "depth_chart_position": "RB",
     "search_rank": 68
   },
+  "11593": {
+    "player_id": "11593",
+    "name": "Brevyn Spann-Ford",
+    "first_name": "Brevyn",
+    "last_name": "Spann-Ford",
+    "team": "DAL",
+    "position": "TE",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 2,
+    "age": 26,
+    "depth_chart_position": "TE",
+    "search_rank": 634
+  },
   "11603": {
     "player_id": "11603",
     "name": "AJ Barner",
@@ -469,7 +486,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "TE",
@@ -608,7 +625,7 @@
     "injury_status": "IR",
     "years_exp": 2,
     "age": 25,
-    "depth_chart_position": "RWR",
+    "depth_chart_position": null,
     "search_rank": 650
   },
   "11630": {
@@ -758,7 +775,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Questionable",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -996,7 +1013,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "SWR",
@@ -1064,7 +1081,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "RB",
@@ -1370,7 +1387,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "TE",
@@ -1541,7 +1558,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "RCB",
@@ -1745,7 +1762,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 1,
     "age": 25,
     "depth_chart_position": "RWR",
@@ -1932,7 +1949,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "RWR",
@@ -2102,7 +2119,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "SWR",
@@ -2323,7 +2340,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "TE",
@@ -2614,7 +2631,7 @@
     "status": "Inactive",
     "injury_status": "IR",
     "years_exp": 12,
-    "age": 33,
+    "age": 34,
     "depth_chart_position": "LWR",
     "search_rank": 46
   },
@@ -2816,7 +2833,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "TE",
@@ -3036,8 +3053,8 @@
     "fantasy_positions": [
       "RB"
     ],
-    "status": "Active",
-    "injury_status": "Questionable",
+    "status": "Inactive",
+    "injury_status": "IR",
     "years_exp": 8,
     "age": 29,
     "depth_chart_position": "RB",
@@ -3241,7 +3258,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 7,
     "age": 29,
     "depth_chart_position": "TE",
@@ -3802,7 +3819,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 5,
     "age": 26,
     "depth_chart_position": "TE",
@@ -3873,7 +3890,7 @@
     "injury_status": "NA",
     "years_exp": 5,
     "age": 27,
-    "depth_chart_position": "LWR",
+    "depth_chart_position": null,
     "search_rank": 203
   },
   "7588": {
@@ -3921,7 +3938,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 5,
     "age": 28,
     "depth_chart_position": "TE",
@@ -3938,7 +3955,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 5,
     "age": 28,
     "depth_chart_position": "RB",
@@ -3988,8 +4005,8 @@
     "fantasy_positions": [
       "TE"
     ],
-    "status": "Active",
-    "injury_status": "Out",
+    "status": "Inactive",
+    "injury_status": "IR",
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "TE",
@@ -4060,7 +4077,7 @@
     "injury_status": null,
     "years_exp": 4,
     "age": 26,
-    "depth_chart_position": "RWR",
+    "depth_chart_position": "LWR",
     "search_rank": 117
   },
   "8122": {
@@ -4193,7 +4210,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "RWR",
@@ -4703,7 +4720,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 25,
     "depth_chart_position": "TE",
@@ -4822,7 +4839,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "SWR",
@@ -5168,23 +5185,6 @@
     "depth_chart_position": "RB",
     "search_rank": 114
   },
-  "11593": {
-    "player_id": "11593",
-    "name": "Brevyn Spann-Ford",
-    "first_name": "Brevyn",
-    "last_name": "Spann-Ford",
-    "team": "DAL",
-    "position": "TE",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 2,
-    "age": 26,
-    "depth_chart_position": "TE",
-    "search_rank": 634
-  },
   "11597": {
     "player_id": "11597",
     "name": "Theo Johnson",
@@ -5349,7 +5349,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "QB",
@@ -5791,7 +5791,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 10,
     "age": 33,
     "depth_chart_position": "QB",
@@ -6131,7 +6131,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 7,
     "age": 29,
     "depth_chart_position": "SWR",
@@ -6185,7 +6185,7 @@
     "injury_status": null,
     "years_exp": 6,
     "age": 28,
-    "depth_chart_position": null,
+    "depth_chart_position": "RB",
     "search_rank": 688
   },
   "6865": {

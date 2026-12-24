@@ -10257,13 +10257,49 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 16,
+          "transaction_id": "1441586123204739072",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1798063424448,
+          "created_at": "2026-12-23T22:03:44.448000Z",
+          "status_updated": 1798063424448,
+          "status_updated_at": "2026-12-23T22:03:44.448000Z",
+          "creator_user_id": "471415197991432192",
+          "roster_ids": [
+            3
+          ],
+          "team_labels": [
+            "Laporta Potty"
+          ],
+          "consenter_ids": [
+            3
+          ],
+          "consenter_team_labels": [
+            "Laporta Potty"
+          ],
+          "adds": [
+            {
+              "player_id": "11593",
+              "player_name": "Brevyn Spann-Ford",
+              "roster_id": 3,
+              "team_label": "Laporta Potty"
+            }
+          ],
+          "drops": [],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
         }
       ],
       "counts": {
-        "transactions": 2,
+        "transactions": 3,
         "trades": 0,
         "waivers": 0,
-        "free_agent_moves": 2
+        "free_agent_moves": 3
       }
     }
   },
@@ -20357,6 +20393,42 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 16,
+      "transaction_id": "1441586123204739072",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798063424448,
+      "created_at": "2026-12-23T22:03:44.448000Z",
+      "status_updated": 1798063424448,
+      "status_updated_at": "2026-12-23T22:03:44.448000Z",
+      "creator_user_id": "471415197991432192",
+      "roster_ids": [
+        3
+      ],
+      "team_labels": [
+        "Laporta Potty"
+      ],
+      "consenter_ids": [
+        3
+      ],
+      "consenter_team_labels": [
+        "Laporta Potty"
+      ],
+      "adds": [
+        {
+          "player_id": "11593",
+          "player_name": "Brevyn Spann-Ford",
+          "roster_id": 3,
+          "team_label": "Laporta Potty"
+        }
+      ],
+      "drops": [],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -30421,22 +30493,58 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 16,
+      "transaction_id": "1441586123204739072",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798063424448,
+      "created_at": "2026-12-23T22:03:44.448000Z",
+      "status_updated": 1798063424448,
+      "status_updated_at": "2026-12-23T22:03:44.448000Z",
+      "creator_user_id": "471415197991432192",
+      "roster_ids": [
+        3
+      ],
+      "team_labels": [
+        "Laporta Potty"
+      ],
+      "consenter_ids": [
+        3
+      ],
+      "consenter_team_labels": [
+        "Laporta Potty"
+      ],
+      "adds": [
+        {
+          "player_id": "11593",
+          "player_name": "Brevyn Spann-Ford",
+          "roster_id": 3,
+          "team_label": "Laporta Potty"
+        }
+      ],
+      "drops": [],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 16,
-    "transactions": 232,
+    "transactions": 233,
     "trades": 19,
     "waivers": 54,
-    "free_agent_moves": 158,
+    "free_agent_moves": 159,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 158,
+      "free_agent": 159,
       "trade": 19,
       "waiver": 54
     },
     "by_status": {
-      "complete": 213,
+      "complete": 214,
       "failed": 19
     }
   }

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-23T17:57:00.995849Z",
-    "source_snapshot_generated_at": "2026-12-23T17:56:57.399799Z",
+    "generated_at": "2026-12-24T17:49:07.502255Z",
+    "source_snapshot_generated_at": "2026-12-24T17:49:04.239214Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -55,10 +55,10 @@
     "required_player_ids": 386,
     "compact_player_lookup": 386,
     "missing_player_ids": 0,
-    "transactions": 232,
+    "transactions": 233,
     "trades": 19,
     "waivers": 54,
-    "free_agent_moves": 158,
+    "free_agent_moves": 159,
     "drafts": 1,
     "draft_picks": 60,
     "draft_traded_picks": 8,
@@ -154,7 +154,7 @@
           "name": "Jordyn Tyson",
           "team": "NO",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11625",
@@ -251,7 +251,7 @@
           "name": "Colston Loveland",
           "team": "CHI",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "13297",
@@ -310,31 +310,31 @@
         "raw_fpts_against_decimal": 26
       },
       "counts": {
-        "players": 23,
+        "players": 24,
         "starters": 9,
         "bench": 14,
-        "reserve": 0
+        "reserve": 1
       },
       "position_counts": {
         "QB": 3,
         "RB": 7,
-        "TE": 3,
+        "TE": 4,
         "WR": 10
       },
       "starters": [
         {
-          "player_id": "6804",
-          "name": "Jordan Love",
-          "team": "GB",
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "team": "LV",
           "position": "QB",
           "injury_status": null
         },
         {
-          "player_id": "4147",
-          "name": "Samaje Perine",
-          "team": "CIN",
+          "player_id": "5995",
+          "name": "Justice Hill",
+          "team": "BAL",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "9509",
@@ -351,9 +351,9 @@
           "injury_status": null
         },
         {
-          "player_id": "2449",
-          "name": "Stefon Diggs",
-          "team": "WAS",
+          "player_id": "8112",
+          "name": "Drake London",
+          "team": "ATL",
           "position": "WR",
           "injury_status": "Questionable"
         },
@@ -379,14 +379,22 @@
           "injury_status": null
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
-          "team": "ATL",
-          "position": "WR",
-          "injury_status": "Questionable"
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "team": "TB",
+          "position": "RB",
+          "injury_status": null
         }
       ],
-      "reserve": []
+      "reserve": [
+        {
+          "player_id": "8110",
+          "name": "Jake Ferguson",
+          "team": "DAL",
+          "position": "TE",
+          "injury_status": "IR"
+        }
+      ]
     },
     {
       "roster_id": 4,
@@ -656,11 +664,11 @@
           "injury_status": null
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
-          "team": "SF",
+          "player_id": "11628",
+          "name": "Marvin Harrison Jr.",
+          "team": "HOU",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8146",
@@ -684,11 +692,11 @@
           "injury_status": null
         },
         {
-          "player_id": "11628",
-          "name": "Marvin Harrison Jr.",
-          "team": "HOU",
+          "player_id": "5872",
+          "name": "Deebo Samuel Sr.",
+          "team": "SF",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "7588",
@@ -792,7 +800,7 @@
           "name": "KC Concepcion Jr.",
           "team": "CLE",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11632",
@@ -875,7 +883,7 @@
           "name": "Rhamondre Stevenson",
           "team": "NE",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "6794",
@@ -1007,7 +1015,7 @@
           "name": "Kyle Pitts Sr.",
           "team": "ATL",
           "position": "TE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8137",
@@ -1118,14 +1126,14 @@
           "name": "T.J. Hockenson",
           "team": "MIN",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12490",
           "name": "Bhayshul Tuten",
           "team": "JAX",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5947",
@@ -1229,7 +1237,7 @@
           "name": "Brock Bowers",
           "team": "LV",
           "position": "TE",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "8228",
@@ -1319,7 +1327,7 @@
           "name": "Saquon Barkley",
           "team": "PHI",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": "IR"
         },
         {
           "player_id": "4983",
@@ -3644,18 +3652,18 @@
   "transactions": {
     "counts": {
       "weeks": 16,
-      "transactions": 232,
+      "transactions": 233,
       "trades": 19,
       "waivers": 54,
-      "free_agent_moves": 158,
+      "free_agent_moves": 159,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 158,
+        "free_agent": 159,
         "trade": 19,
         "waiver": 54
       },
       "by_status": {
-        "complete": 213,
+        "complete": 214,
         "failed": 19
       }
     },
@@ -3703,10 +3711,10 @@
         "free_agent_moves": 5
       },
       "3": {
-        "transactions": 27,
+        "transactions": 28,
         "trades": 1,
         "waivers": 7,
-        "free_agent_moves": 19
+        "free_agent_moves": 20
       },
       "6": {
         "transactions": 18,
@@ -3734,6 +3742,26 @@
       }
     },
     "recent_transactions": [
+      {
+        "week": 16,
+        "transaction_id": "1441586123204739072",
+        "type": "free_agent",
+        "status": "complete",
+        "created_at": "2026-12-23T22:03:44.448000Z",
+        "team_labels": [
+          "Laporta Potty"
+        ],
+        "adds": [
+          {
+            "player_id": "11593",
+            "player_name": "Brevyn Spann-Ford",
+            "roster_id": 3,
+            "team_label": "Laporta Potty"
+          }
+        ],
+        "drops": [],
+        "draft_picks": []
+      },
       {
         "week": 16,
         "transaction_id": "1441453041227173888",
@@ -4336,26 +4364,6 @@
             "player_name": "Juwan Johnson",
             "roster_id": 5,
             "team_label": "White Ice"
-          }
-        ],
-        "draft_picks": []
-      },
-      {
-        "week": 13,
-        "transaction_id": "1435393268383760384",
-        "type": "free_agent",
-        "status": "complete",
-        "created_at": "2026-12-06T19:55:32.802000Z",
-        "team_labels": [
-          "gullickson"
-        ],
-        "adds": [],
-        "drops": [
-          {
-            "player_id": "11608",
-            "player_name": "Isaiah Williams",
-            "roster_id": 12,
-            "team_label": "gullickson"
           }
         ],
         "draft_picks": []

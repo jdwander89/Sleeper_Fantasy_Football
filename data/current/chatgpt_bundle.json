@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-23T17:56:57.169118Z",
+    "generated_at": "2026-12-24T17:49:03.985136Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -1357,6 +1357,7 @@
         "10218",
         "10859",
         "11584",
+        "11593",
         "11655",
         "13150",
         "13269",
@@ -1379,44 +1380,47 @@
         "9509"
       ],
       "starters": [
-        "6804",
-        "4147",
+        "13269",
+        "5995",
         "9509",
         "7525",
-        "2449",
+        "8112",
         "10859",
         "2216",
         "6813",
-        "8112"
+        "9506"
       ],
       "bench": [
         "10218",
         "11584",
+        "11593",
         "11655",
         "13150",
-        "13269",
+        "2449",
         "4046",
+        "4147",
         "4993",
-        "5995",
+        "6804",
         "6819",
-        "8110",
         "8121",
         "9501",
-        "9502",
-        "9506"
+        "9502"
       ],
-      "reserve": [],
+      "reserve": [
+        "8110"
+      ],
       "taxi": [],
-      "player_count": 23,
+      "player_count": 24,
       "starter_count": 9,
       "bench_count": 14,
-      "reserve_count": 0,
+      "reserve_count": 1,
       "taxi_count": 0,
       "display": {
         "players": [
           "Xavier Hutchinson",
           "Sam LaPorta",
           "Bucky Irving",
+          "Brevyn Spann-Ford",
           "Tyrone Tracy Jr.",
           "Darius Cooper",
           "Fernando Mendoza",
@@ -1439,33 +1443,35 @@
           "Bijan Robinson"
         ],
         "starters": [
-          "Jordan Love",
-          "Samaje Perine",
+          "Fernando Mendoza",
+          "Justice Hill",
           "Bijan Robinson",
           "DeVonta Smith",
-          "Stefon Diggs",
+          "Drake London",
           "Sam LaPorta",
           "Mike Evans",
           "Jonathan Taylor",
-          "Drake London"
+          "Sean Tucker"
         ],
         "bench": [
           "Xavier Hutchinson",
           "Bucky Irving",
+          "Brevyn Spann-Ford",
           "Tyrone Tracy Jr.",
           "Darius Cooper",
-          "Fernando Mendoza",
+          "Stefon Diggs",
           "Patrick Mahomes",
+          "Samaje Perine",
           "Mike Gesicki",
-          "Justice Hill",
+          "Jordan Love",
           "Michael Pittman Jr.",
-          "Jake Ferguson",
           "Romeo Doubs",
           "DeMario Douglas",
-          "Tank Dell",
-          "Sean Tucker"
+          "Tank Dell"
         ],
-        "reserve": [],
+        "reserve": [
+          "Jake Ferguson"
+        ],
         "taxi": []
       },
       "settings": {
@@ -1813,11 +1819,11 @@
         "1166",
         "12527",
         "4034",
-        "5872",
+        "11628",
         "8146",
         "4217",
         "12506",
-        "11628",
+        "5872",
         "7588"
       ],
       "bench": [
@@ -1878,11 +1884,11 @@
           "Kirk Cousins",
           "Ashton Jeanty",
           "Christian McCaffrey",
-          "Deebo Samuel Sr.",
+          "Marvin Harrison Jr.",
           "Garrett Wilson",
           "George Kittle",
           "Harold Fannin Jr.",
-          "Marvin Harrison Jr.",
+          "Deebo Samuel Sr.",
           "Javonte Williams"
         ],
         "bench": [
@@ -2855,7 +2861,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RB",
@@ -3007,8 +3013,8 @@
         "fantasy_positions": [
           "QB"
         ],
-        "status": "Active",
-        "injury_status": "Doubtful",
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 2,
         "age": 26,
         "depth_chart_position": "QB",
@@ -3161,7 +3167,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 2,
         "age": 24,
         "depth_chart_position": "RB",
@@ -3252,6 +3258,23 @@
         "depth_chart_position": "RB",
         "search_rank": 68
       },
+      "11593": {
+        "player_id": "11593",
+        "name": "Brevyn Spann-Ford",
+        "first_name": "Brevyn",
+        "last_name": "Spann-Ford",
+        "team": "DAL",
+        "position": "TE",
+        "fantasy_positions": [
+          "TE"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 2,
+        "age": 26,
+        "depth_chart_position": "TE",
+        "search_rank": 634
+      },
       "11603": {
         "player_id": "11603",
         "name": "AJ Barner",
@@ -3280,7 +3303,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 24,
         "depth_chart_position": "TE",
@@ -3419,7 +3442,7 @@
         "injury_status": "IR",
         "years_exp": 2,
         "age": 25,
-        "depth_chart_position": "RWR",
+        "depth_chart_position": null,
         "search_rank": 650
       },
       "11630": {
@@ -3569,7 +3592,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Doubtful",
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3807,7 +3830,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -3875,7 +3898,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RB",
@@ -4181,7 +4204,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "TE",
@@ -4352,7 +4375,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RCB",
@@ -4556,7 +4579,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 1,
         "age": 25,
         "depth_chart_position": "RWR",
@@ -4743,7 +4766,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "RWR",
@@ -4913,7 +4936,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "SWR",
@@ -5134,7 +5157,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "TE",
@@ -5425,7 +5448,7 @@
         "status": "Inactive",
         "injury_status": "IR",
         "years_exp": 12,
-        "age": 33,
+        "age": 34,
         "depth_chart_position": "LWR",
         "search_rank": 46
       },
@@ -5627,7 +5650,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 9,
         "age": 30,
         "depth_chart_position": "TE",
@@ -5847,8 +5870,8 @@
         "fantasy_positions": [
           "RB"
         ],
-        "status": "Active",
-        "injury_status": "Questionable",
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 8,
         "age": 29,
         "depth_chart_position": "RB",
@@ -6052,7 +6075,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 7,
         "age": 29,
         "depth_chart_position": "TE",
@@ -6613,7 +6636,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 26,
         "depth_chart_position": "TE",
@@ -6684,7 +6707,7 @@
         "injury_status": "NA",
         "years_exp": 5,
         "age": 27,
-        "depth_chart_position": "LWR",
+        "depth_chart_position": null,
         "search_rank": 203
       },
       "7588": {
@@ -6732,7 +6755,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 28,
         "depth_chart_position": "TE",
@@ -6749,7 +6772,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 28,
         "depth_chart_position": "RB",
@@ -6799,8 +6822,8 @@
         "fantasy_positions": [
           "TE"
         ],
-        "status": "Active",
-        "injury_status": "Out",
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "TE",
@@ -6871,7 +6894,7 @@
         "injury_status": null,
         "years_exp": 4,
         "age": 26,
-        "depth_chart_position": "RWR",
+        "depth_chart_position": "LWR",
         "search_rank": 117
       },
       "8122": {
@@ -7004,7 +7027,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Doubtful",
+        "injury_status": "Out",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RWR",
@@ -7514,7 +7537,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "TE",
@@ -7633,7 +7656,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "SWR",
@@ -7979,23 +8002,6 @@
         "depth_chart_position": "RB",
         "search_rank": 114
       },
-      "11593": {
-        "player_id": "11593",
-        "name": "Brevyn Spann-Ford",
-        "first_name": "Brevyn",
-        "last_name": "Spann-Ford",
-        "team": "DAL",
-        "position": "TE",
-        "fantasy_positions": [
-          "TE"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 2,
-        "age": 26,
-        "depth_chart_position": "TE",
-        "search_rank": 634
-      },
       "11597": {
         "player_id": "11597",
         "name": "Theo Johnson",
@@ -8160,7 +8166,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "QB",
@@ -8602,7 +8608,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 10,
         "age": 33,
         "depth_chart_position": "QB",
@@ -8942,7 +8948,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 7,
         "age": 29,
         "depth_chart_position": "SWR",
@@ -8996,7 +9002,7 @@
         "injury_status": null,
         "years_exp": 6,
         "age": 28,
-        "depth_chart_position": null,
+        "depth_chart_position": "RB",
         "search_rank": 688
       },
       "6865": {
@@ -38742,6 +38748,7 @@
               "10218",
               "10859",
               "11584",
+              "11593",
               "11655",
               "13150",
               "13269",
@@ -38764,36 +38771,38 @@
               "9509"
             ],
             "starters": [
-              "6804",
-              "4147",
+              "13269",
+              "5995",
               "9509",
               "7525",
-              "2449",
+              "8112",
               "10859",
               "2216",
               "6813",
-              "8112"
+              "9506"
             ],
             "bench": [
               "10218",
               "11584",
+              "11593",
               "11655",
               "13150",
-              "13269",
+              "2449",
               "4046",
+              "4147",
               "4993",
-              "5995",
+              "6804",
               "6819",
               "8110",
               "8121",
               "9501",
-              "9502",
-              "9506"
+              "9502"
             ],
             "players_points": {
               "10218": 0.0,
               "10859": 0.0,
               "11584": 0.0,
+              "11593": 0.0,
               "11655": 0.0,
               "13150": 0.0,
               "13269": 0.0,
@@ -38821,6 +38830,7 @@
                 "Xavier Hutchinson",
                 "Sam LaPorta",
                 "Bucky Irving",
+                "Brevyn Spann-Ford",
                 "Tyrone Tracy Jr.",
                 "Darius Cooper",
                 "Fernando Mendoza",
@@ -38843,31 +38853,32 @@
                 "Bijan Robinson"
               ],
               "starters": [
-                "Jordan Love",
-                "Samaje Perine",
+                "Fernando Mendoza",
+                "Justice Hill",
                 "Bijan Robinson",
                 "DeVonta Smith",
-                "Stefon Diggs",
+                "Drake London",
                 "Sam LaPorta",
                 "Mike Evans",
                 "Jonathan Taylor",
-                "Drake London"
+                "Sean Tucker"
               ],
               "bench": [
                 "Xavier Hutchinson",
                 "Bucky Irving",
+                "Brevyn Spann-Ford",
                 "Tyrone Tracy Jr.",
                 "Darius Cooper",
-                "Fernando Mendoza",
+                "Stefon Diggs",
                 "Patrick Mahomes",
+                "Samaje Perine",
                 "Mike Gesicki",
-                "Justice Hill",
+                "Jordan Love",
                 "Michael Pittman Jr.",
                 "Jake Ferguson",
                 "Romeo Doubs",
                 "DeMario Douglas",
-                "Tank Dell",
-                "Sean Tucker"
+                "Tank Dell"
               ]
             }
           },
@@ -39204,11 +39215,11 @@
               "1166",
               "12527",
               "4034",
-              "5872",
+              "11628",
               "8146",
               "4217",
               "12506",
-              "11628",
+              "5872",
               "7588"
             ],
             "bench": [
@@ -39289,11 +39300,11 @@
                 "Kirk Cousins",
                 "Ashton Jeanty",
                 "Christian McCaffrey",
-                "Deebo Samuel Sr.",
+                "Marvin Harrison Jr.",
                 "Garrett Wilson",
                 "George Kittle",
                 "Harold Fannin Jr.",
-                "Marvin Harrison Jr.",
+                "Deebo Samuel Sr.",
                 "Javonte Williams"
               ],
               "bench": [
@@ -50478,13 +50489,49 @@
             "waiver_budget": [],
             "settings": {},
             "metadata": {}
+          },
+          {
+            "week": 16,
+            "transaction_id": "1441586123204739072",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1798063424448,
+            "created_at": "2026-12-23T22:03:44.448000Z",
+            "status_updated": 1798063424448,
+            "status_updated_at": "2026-12-23T22:03:44.448000Z",
+            "creator_user_id": "471415197991432192",
+            "roster_ids": [
+              3
+            ],
+            "team_labels": [
+              "Laporta Potty"
+            ],
+            "consenter_ids": [
+              3
+            ],
+            "consenter_team_labels": [
+              "Laporta Potty"
+            ],
+            "adds": [
+              {
+                "player_id": "11593",
+                "player_name": "Brevyn Spann-Ford",
+                "roster_id": 3,
+                "team_label": "Laporta Potty"
+              }
+            ],
+            "drops": [],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
           }
         ],
         "counts": {
-          "transactions": 2,
+          "transactions": 3,
           "trades": 0,
           "waivers": 0,
-          "free_agent_moves": 2
+          "free_agent_moves": 3
         }
       }
     },
@@ -60578,6 +60625,42 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 16,
+        "transaction_id": "1441586123204739072",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1798063424448,
+        "created_at": "2026-12-23T22:03:44.448000Z",
+        "status_updated": 1798063424448,
+        "status_updated_at": "2026-12-23T22:03:44.448000Z",
+        "creator_user_id": "471415197991432192",
+        "roster_ids": [
+          3
+        ],
+        "team_labels": [
+          "Laporta Potty"
+        ],
+        "consenter_ids": [
+          3
+        ],
+        "consenter_team_labels": [
+          "Laporta Potty"
+        ],
+        "adds": [
+          {
+            "player_id": "11593",
+            "player_name": "Brevyn Spann-Ford",
+            "roster_id": 3,
+            "team_label": "Laporta Potty"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "trades": [
@@ -70642,22 +70725,58 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 16,
+        "transaction_id": "1441586123204739072",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1798063424448,
+        "created_at": "2026-12-23T22:03:44.448000Z",
+        "status_updated": 1798063424448,
+        "status_updated_at": "2026-12-23T22:03:44.448000Z",
+        "creator_user_id": "471415197991432192",
+        "roster_ids": [
+          3
+        ],
+        "team_labels": [
+          "Laporta Potty"
+        ],
+        "consenter_ids": [
+          3
+        ],
+        "consenter_team_labels": [
+          "Laporta Potty"
+        ],
+        "adds": [
+          {
+            "player_id": "11593",
+            "player_name": "Brevyn Spann-Ford",
+            "roster_id": 3,
+            "team_label": "Laporta Potty"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "counts": {
       "weeks": 16,
-      "transactions": 232,
+      "transactions": 233,
       "trades": 19,
       "waivers": 54,
-      "free_agent_moves": 158,
+      "free_agent_moves": 159,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 158,
+        "free_agent": 159,
         "trade": 19,
         "waiver": 54
       },
       "by_status": {
-        "complete": 213,
+        "complete": 214,
         "failed": 19
       }
     }
@@ -74613,6 +74732,7 @@
       "brandon aiyuk": "6803",
       "breece hall": "8155",
       "brenton strange": "9480",
+      "brevyn spann-ford": "11593",
       "brian robinson jr.": "8154",
       "brian thomas jr.": "11631",
       "brock bowers": "11604",
