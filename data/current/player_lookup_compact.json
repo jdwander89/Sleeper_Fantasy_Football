@@ -44,7 +44,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RB",
@@ -486,7 +486,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "TE",
@@ -758,7 +758,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "SWR",
@@ -780,23 +780,6 @@
     "age": 25,
     "depth_chart_position": "RB",
     "search_rank": 141
-  },
-  "11648": {
-    "player_id": "11648",
-    "name": "Kedon Slovis",
-    "first_name": "Kedon",
-    "last_name": "Slovis",
-    "team": "ARI",
-    "position": "QB",
-    "fantasy_positions": [
-      "QB"
-    ],
-    "status": "Active",
-    "injury_status": "Questionable",
-    "years_exp": 2,
-    "age": 25,
-    "depth_chart_position": "QB",
-    "search_rank": 591
   },
   "11655": {
     "player_id": "11655",
@@ -962,7 +945,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 25,
     "depth_chart_position": "RB",
@@ -1268,7 +1251,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 1,
     "age": 23,
     "depth_chart_position": "RB",
@@ -1949,28 +1932,11 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "RWR",
     "search_rank": 62
-  },
-  "13282": {
-    "player_id": "13282",
-    "name": "Jack Endries",
-    "first_name": "Jack",
-    "last_name": "Endries",
-    "team": "CIN",
-    "position": "TE",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 0,
-    "age": 22,
-    "depth_chart_position": "TE",
-    "search_rank": 508
   },
   "13285": {
     "player_id": "13285",
@@ -2016,8 +1982,8 @@
     "fantasy_positions": [
       "RB"
     ],
-    "status": "Inactive",
-    "injury_status": "IR",
+    "status": "Active",
+    "injury_status": "Questionable",
     "years_exp": 0,
     "age": 21,
     "depth_chart_position": "RB",
@@ -2136,7 +2102,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "LWR",
@@ -2663,7 +2629,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 11,
     "age": 33,
     "depth_chart_position": "SWR",
@@ -2822,6 +2788,23 @@
     "depth_chart_position": "SWR",
     "search_rank": 645
   },
+  "4018": {
+    "player_id": "4018",
+    "name": "Joe Mixon",
+    "first_name": "Joe",
+    "last_name": "Mixon",
+    "team": "SEA",
+    "position": "RB",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 9,
+    "age": 30,
+    "depth_chart_position": null,
+    "search_rank": 164
+  },
   "4033": {
     "player_id": "4033",
     "name": "David Njoku",
@@ -2833,7 +2816,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "TE",
@@ -2952,7 +2935,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 9,
     "age": 31,
     "depth_chart_position": "RB",
@@ -2969,7 +2952,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 9,
     "age": 32,
     "depth_chart_position": "RB",
@@ -3309,7 +3292,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 7,
     "age": 28,
     "depth_chart_position": "RB",
@@ -3496,7 +3479,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 6,
     "age": 30,
     "depth_chart_position": "QB",
@@ -3689,6 +3672,23 @@
     "depth_chart_position": "QB",
     "search_rank": 27
   },
+  "7002": {
+    "player_id": "7002",
+    "name": "Juwan Johnson",
+    "first_name": "Juwan",
+    "last_name": "Johnson",
+    "team": "NO",
+    "position": "TE",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 6,
+    "age": 30,
+    "depth_chart_position": "TE",
+    "search_rank": 103
+  },
   "7021": {
     "player_id": "7021",
     "name": "Rico Dowdle",
@@ -3734,7 +3734,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 5,
     "age": 27,
     "depth_chart_position": "QB",
@@ -4414,7 +4414,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 27,
     "depth_chart_position": "LWR",
@@ -4839,7 +4839,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "SWR",
@@ -4856,7 +4856,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RWR",
@@ -4958,7 +4958,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 3,
     "age": 25,
     "depth_chart_position": "RB",
@@ -5253,6 +5253,23 @@
     "depth_chart_position": "SWR",
     "search_rank": 171
   },
+  "11648": {
+    "player_id": "11648",
+    "name": "Kedon Slovis",
+    "first_name": "Kedon",
+    "last_name": "Slovis",
+    "team": "ARI",
+    "position": "QB",
+    "fantasy_positions": [
+      "QB"
+    ],
+    "status": "Active",
+    "injury_status": "Questionable",
+    "years_exp": 2,
+    "age": 25,
+    "depth_chart_position": "QB",
+    "search_rank": 591
+  },
   "12048": {
     "player_id": "12048",
     "name": "George Holani",
@@ -5473,6 +5490,23 @@
     "age": 23,
     "depth_chart_position": "LWR",
     "search_rank": 201
+  },
+  "13282": {
+    "player_id": "13282",
+    "name": "Jack Endries",
+    "first_name": "Jack",
+    "last_name": "Endries",
+    "team": "CIN",
+    "position": "TE",
+    "fantasy_positions": [
+      "TE"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 0,
+    "age": 22,
+    "depth_chart_position": "TE",
+    "search_rank": 508
   },
   "13289": {
     "player_id": "13289",
@@ -5848,23 +5882,6 @@
     "depth_chart_position": "QB",
     "search_rank": 291
   },
-  "4018": {
-    "player_id": "4018",
-    "name": "Joe Mixon",
-    "first_name": "Joe",
-    "last_name": "Mixon",
-    "team": "SEA",
-    "position": "RB",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 9,
-    "age": 30,
-    "depth_chart_position": null,
-    "search_rank": 164
-  },
   "4066": {
     "player_id": "4066",
     "name": "Evan Engram",
@@ -6131,7 +6148,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 7,
     "age": 29,
     "depth_chart_position": "SWR",
@@ -6221,23 +6238,6 @@
     "age": 28,
     "depth_chart_position": "RB",
     "search_rank": 677
-  },
-  "7002": {
-    "player_id": "7002",
-    "name": "Juwan Johnson",
-    "first_name": "Juwan",
-    "last_name": "Johnson",
-    "team": "NO",
-    "position": "TE",
-    "fantasy_positions": [
-      "TE"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 6,
-    "age": 30,
-    "depth_chart_position": "TE",
-    "search_rank": 103
   },
   "7039": {
     "player_id": "7039",

@@ -28945,7 +28945,7 @@
             {
               "roster_id": 6,
               "team_label": "andrewwelle",
-              "points": 0.0,
+              "points": 18.6,
               "custom_points": null
             },
             {
@@ -28955,7 +28955,11 @@
               "custom_points": null
             }
           ],
-          "winner": null
+          "winner": {
+            "roster_id": 6,
+            "team_label": "andrewwelle",
+            "points": 18.6
+          }
         },
         {
           "week": 16,
@@ -28964,17 +28968,21 @@
             {
               "roster_id": 5,
               "team_label": "White Ice",
-              "points": 0.0,
+              "points": 4.3,
               "custom_points": null
             },
             {
               "roster_id": 7,
               "team_label": "Commish is a bitch",
-              "points": 0.0,
+              "points": 9.9,
               "custom_points": null
             }
           ],
-          "winner": null
+          "winner": {
+            "roster_id": 7,
+            "team_label": "Commish is a bitch",
+            "points": 9.9
+          }
         },
         {
           "week": 16,
@@ -29008,11 +29016,15 @@
             {
               "roster_id": 3,
               "team_label": "Laporta Potty",
-              "points": 0.0,
+              "points": 7.4,
               "custom_points": null
             }
           ],
-          "winner": null
+          "winner": {
+            "roster_id": 3,
+            "team_label": "Laporta Potty",
+            "points": 7.4
+          }
         },
         {
           "week": 16,
@@ -29142,7 +29154,7 @@
             "8136": 0.0,
             "9229": 0.0,
             "9756": 0.0,
-            "9758": 0.0
+            "9758": 14.06
           },
           "starters_points": {},
           "display": {
@@ -29212,7 +29224,6 @@
           "points": 0.0,
           "custom_points": null,
           "players": [
-            "11648",
             "12472",
             "12491",
             "12492",
@@ -29222,15 +29233,16 @@
             "12517",
             "12718",
             "13276",
-            "13282",
             "13294",
             "13297",
             "13338",
             "13413",
             "13417",
             "13424",
+            "4018",
             "5892",
             "6904",
+            "7002",
             "7523",
             "8210",
             "8676",
@@ -29241,7 +29253,7 @@
           "starters": [
             "7523",
             "13424",
-            "12472",
+            "4018",
             "9754",
             "12492",
             "12517",
@@ -29250,25 +29262,24 @@
             "13276"
           ],
           "bench": [
-            "11648",
+            "12472",
             "12491",
             "12496",
             "12504",
             "12509",
             "12718",
-            "13282",
             "13294",
             "13338",
             "13413",
             "13417",
             "5892",
             "6904",
+            "7002",
             "8210",
             "8676",
             "9504"
           ],
           "players_points": {
-            "11648": 0.0,
             "12472": 0.0,
             "12491": 0.0,
             "12492": 0.0,
@@ -29278,15 +29289,16 @@
             "12517": 0.0,
             "12718": 0.0,
             "13276": 0.0,
-            "13282": 0.0,
-            "13294": 0.0,
+            "13294": 7.4,
             "13297": 0.0,
             "13338": 0.0,
             "13413": 0.0,
             "13417": 0.0,
             "13424": 0.0,
+            "4018": 0.0,
             "5892": 0.0,
             "6904": 0.0,
+            "7002": 0.0,
             "7523": 0.0,
             "8210": 0.0,
             "8676": 0.0,
@@ -29297,7 +29309,6 @@
           "starters_points": {},
           "display": {
             "players": [
-              "Kedon Slovis",
               "Raheim Sanders",
               "Corey Kiner",
               "Pat Bryant",
@@ -29307,15 +29318,16 @@
               "Colston Loveland",
               "Konata Mumpfield",
               "Omar Cooper Jr.",
-              "Jack Endries",
               "Makai Lemon",
               "Reggie Virgil",
               "Kevin Coleman Jr.",
               "Cyrus Allen",
               "De'Zhaun Stribling",
               "Seth McGowan",
+              "Joe Mixon",
               "David Montgomery",
               "Jalen Hurts",
+              "Juwan Johnson",
               "Trevor Lawrence",
               "Chig Okonkwo",
               "Rashid Shaheed",
@@ -29326,7 +29338,7 @@
             "starters": [
               "Trevor Lawrence",
               "Seth McGowan",
-              "Raheim Sanders",
+              "Joe Mixon",
               "Quentin Johnston",
               "Pat Bryant",
               "Colston Loveland",
@@ -29335,19 +29347,19 @@
               "Omar Cooper Jr."
             ],
             "bench": [
-              "Kedon Slovis",
+              "Raheim Sanders",
               "Corey Kiner",
               "Tai Felton",
               "Kaleb Johnson",
               "Tre' Harris",
               "Konata Mumpfield",
-              "Jack Endries",
               "Makai Lemon",
               "Kevin Coleman Jr.",
               "Cyrus Allen",
               "De'Zhaun Stribling",
               "David Montgomery",
               "Jalen Hurts",
+              "Juwan Johnson",
               "Chig Okonkwo",
               "Rashid Shaheed",
               "Kayshon Boutte"
@@ -29359,7 +29371,7 @@
           "matchup_id": 4,
           "roster_id": 3,
           "team_label": "Laporta Potty",
-          "points": 0.0,
+          "points": 7.4,
           "custom_points": null,
           "players": [
             "10218",
@@ -29389,7 +29401,7 @@
           ],
           "starters": [
             "13269",
-            "5995",
+            "4147",
             "9509",
             "7525",
             "8112",
@@ -29406,8 +29418,8 @@
             "13150",
             "2449",
             "4046",
-            "4147",
             "4993",
+            "5995",
             "6804",
             "6819",
             "8110",
@@ -29416,7 +29428,7 @@
             "9502"
           ],
           "players_points": {
-            "10218": 0.0,
+            "10218": 3.5,
             "10859": 0.0,
             "11584": 0.0,
             "11593": 0.0,
@@ -29432,7 +29444,7 @@
             "6804": 0.0,
             "6813": 0.0,
             "6819": 0.0,
-            "7525": 0.0,
+            "7525": 7.4,
             "8110": 0.0,
             "8112": 0.0,
             "8121": 0.0,
@@ -29471,7 +29483,7 @@
             ],
             "starters": [
               "Fernando Mendoza",
-              "Justice Hill",
+              "Samaje Perine",
               "Bijan Robinson",
               "DeVonta Smith",
               "Drake London",
@@ -29488,8 +29500,8 @@
               "Darius Cooper",
               "Stefon Diggs",
               "Patrick Mahomes",
-              "Samaje Perine",
               "Mike Gesicki",
+              "Justice Hill",
               "Jordan Love",
               "Michael Pittman Jr.",
               "Jake Ferguson",
@@ -29654,7 +29666,7 @@
           "matchup_id": 2,
           "roster_id": 5,
           "team_label": "White Ice",
-          "points": 0.0,
+          "points": 4.3,
           "custom_points": null,
           "players": [
             "10213",
@@ -29728,12 +29740,12 @@
             "5001": 0.0,
             "7049": 0.0,
             "7564": 0.0,
-            "7569": 0.0,
+            "7569": 4.3,
             "8134": 0.0,
             "8148": 0.0,
             "9221": 0.0,
             "9224": 0.0,
-            "9225": 0.0,
+            "9225": 13.7,
             "9486": 0.0
           },
           "starters_points": {},
@@ -29799,7 +29811,7 @@
           "matchup_id": 1,
           "roster_id": 6,
           "team_label": "andrewwelle",
-          "points": 0.0,
+          "points": 18.6,
           "custom_points": null,
           "players": [
             "11628",
@@ -29858,7 +29870,7 @@
             "8135"
           ],
           "players_points": {
-            "11628": 0.0,
+            "11628": 18.6,
             "11638": 0.0,
             "1166": 0.0,
             "11834": 0.0,
@@ -29949,7 +29961,7 @@
           "matchup_id": 2,
           "roster_id": 7,
           "team_label": "Commish is a bitch",
-          "points": 0.0,
+          "points": 9.9,
           "custom_points": null,
           "players": [
             "10222",
@@ -29983,11 +29995,11 @@
             "8408",
             "12474",
             "8167",
-            "12526",
+            "9488",
             "12518",
             "13298",
             "11632",
-            "9488"
+            "12526"
           ],
           "bench": [
             "10222",
@@ -30012,7 +30024,7 @@
             "11559": 0.0,
             "11632": 0.0,
             "11637": 0.0,
-            "12474": 0.0,
+            "12474": 9.9,
             "12518": 0.0,
             "12526": 0.0,
             "12535": 0.0,
@@ -30068,11 +30080,11 @@
               "Jordan Mason",
               "Woody Marks",
               "Christian Watson",
-              "Tetairoa McMillan",
+              "Jaxon Smith-Njigba",
               "Tyler Warren",
               "KC Concepcion Jr.",
               "Malik Nabers",
-              "Jaxon Smith-Njigba"
+              "Tetairoa McMillan"
             ],
             "bench": [
               "Jayden Reed",
@@ -30135,12 +30147,11 @@
             "6794",
             "6786",
             "8131",
-            "9753",
+            "11435",
             "8130",
             "11646"
           ],
           "bench": [
-            "11435",
             "11564",
             "11581",
             "11630",
@@ -30155,7 +30166,8 @@
             "8125",
             "8142",
             "8150",
-            "9500"
+            "9500",
+            "9753"
           ],
           "players_points": {
             "11435": 0.0,
@@ -30220,12 +30232,11 @@
               "Justin Jefferson",
               "CeeDee Lamb",
               "Isaiah Likely",
-              "Zach Charbonnet",
+              "Emanuel Wilson",
               "Trey McBride",
               "Jalen Coker"
             ],
             "bench": [
-              "Emanuel Wilson",
               "Drake Maye",
               "MarShawn Lloyd",
               "Roman Wilson",
@@ -30240,7 +30251,8 @@
               "Calvin Austin III",
               "Alec Pierce",
               "Kyren Williams",
-              "Josh Downs"
+              "Josh Downs",
+              "Zach Charbonnet"
             ]
           }
         },
@@ -30573,11 +30585,11 @@
             "5850",
             "8138",
             "6801",
-            "2133",
+            "13670",
             "11604",
             "8228",
             "12481",
-            "13670"
+            "7526"
           ],
           "bench": [
             "10226",
@@ -30588,11 +30600,11 @@
             "12502",
             "13320",
             "13392",
+            "2133",
             "3214",
             "5859",
             "6039",
             "7021",
-            "7526",
             "7694",
             "9228",
             "9482"
@@ -30658,11 +30670,11 @@
               "Josh Jacobs",
               "James Cook III",
               "Tee Higgins",
-              "Davante Adams",
+              "Harrison Wallace III",
               "Brock Bowers",
               "Jaylen Warren",
               "Cam Skattebo",
-              "Harrison Wallace III"
+              "Jaylen Waddle"
             ],
             "bench": [
               "Andrei Iosivas",
@@ -30673,11 +30685,11 @@
               "Gunnar Helm",
               "Zachariah Branch",
               "Jeff Caldwell",
+              "Davante Adams",
               "Hunter Henry",
               "A.J. Brown",
               "Ty Johnson",
               "Rico Dowdle",
-              "Jaylen Waddle",
               "Tommy Tremble",
               "Bryce Young",
               "Michael Mayer"
@@ -30766,7 +30778,7 @@
             "4866": 0.0,
             "4983": 0.0,
             "5012": 0.0,
-            "5022": 0.0,
+            "5022": 6.9,
             "5906": 0.0,
             "6770": 0.0,
             "7543": 0.0,
