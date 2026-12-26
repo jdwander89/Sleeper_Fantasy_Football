@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-25T17:50:24.057011Z",
-    "source_snapshot_generated_at": "2026-12-25T17:50:21.444919Z",
+    "generated_at": "2026-12-26T16:53:17.904139Z",
+    "source_snapshot_generated_at": "2026-12-26T16:53:15.887335Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -115,9 +115,9 @@
           "injury_status": null
         },
         {
-          "player_id": "12533",
-          "name": "Jacory Croskey-Merritt",
-          "team": "WAS",
+          "player_id": "12495",
+          "name": "Ollie Gordon II",
+          "team": "MIA",
           "position": "RB",
           "injury_status": null
         },
@@ -337,11 +337,11 @@
           "injury_status": null
         },
         {
-          "player_id": "9509",
-          "name": "Bijan Robinson",
-          "team": "ATL",
+          "player_id": "5995",
+          "name": "Justice Hill",
+          "team": "BAL",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7525",
@@ -351,11 +351,11 @@
           "injury_status": null
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
-          "team": "ATL",
+          "player_id": "2449",
+          "name": "Stefon Diggs",
+          "team": "WAS",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "10859",
@@ -365,11 +365,11 @@
           "injury_status": null
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
-          "team": "SF",
-          "position": "WR",
-          "injury_status": "Questionable"
+          "player_id": "11655",
+          "name": "Tyrone Tracy Jr.",
+          "team": "NYG",
+          "position": "RB",
+          "injury_status": null
         },
         {
           "player_id": "6813",
@@ -449,11 +449,11 @@
           "injury_status": null
         },
         {
-          "player_id": "13279",
-          "name": "Carnell Tate",
-          "team": "TEN",
+          "player_id": "13293",
+          "name": "Ja'Kobi Lane",
+          "team": "BAL",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "12519",
@@ -692,11 +692,11 @@
           "injury_status": null
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel Sr.",
+          "player_id": "1479",
+          "name": "Keenan Allen",
           "team": "SF",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "7588",
@@ -800,7 +800,7 @@
           "name": "KC Concepcion Jr.",
           "team": "CLE",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11632",
@@ -921,11 +921,11 @@
           "injury_status": null
         },
         {
-          "player_id": "11646",
-          "name": "Jalen Coker",
-          "team": "CAR",
+          "player_id": "9500",
+          "name": "Josh Downs",
+          "team": "KC",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -1015,7 +1015,7 @@
           "name": "Kyle Pitts Sr.",
           "team": "ATL",
           "position": "TE",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "8137",
@@ -1025,17 +1025,17 @@
           "injury_status": null
         },
         {
-          "player_id": "11583",
-          "name": "Jonathon Brooks",
-          "team": "CAR",
+          "player_id": "12787",
+          "name": "Josh Williams",
+          "team": "TB",
           "position": "RB",
           "injury_status": null
         },
         {
-          "player_id": "13285",
-          "name": "Malachi Fields",
-          "team": "NYG",
-          "position": "WR",
+          "player_id": "8154",
+          "name": "Brian Robinson Jr.",
+          "team": "ATL",
+          "position": "RB",
           "injury_status": null
         }
       ],
@@ -1133,7 +1133,7 @@
           "name": "Bhayshul Tuten",
           "team": "JAX",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5947",
@@ -1334,7 +1334,7 @@
           "name": "DJ Moore",
           "team": "BUF",
           "position": "WR",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "9997",
@@ -1385,7 +1385,7 @@
           "name": "Jeremiyah Love",
           "team": "ARI",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         }
       ]
     }
@@ -3540,7 +3540,7 @@
               {
                 "roster_id": 8,
                 "team_label": "Shedeur? Hardly know her!",
-                "points": 0.0,
+                "points": 13.9,
                 "custom_points": null
               }
             ],
@@ -3556,20 +3556,20 @@
               {
                 "roster_id": 5,
                 "team_label": "White Ice",
-                "points": 4.3,
+                "points": 35.8,
                 "custom_points": null
               },
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 9.9,
+                "points": 47.16,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 7,
               "team_label": "Commish is a bitch",
-              "points": 9.9
+              "points": 47.16
             }
           },
           {
@@ -3578,17 +3578,21 @@
               {
                 "roster_id": 4,
                 "team_label": "Puka Troopas",
-                "points": 0.0,
+                "points": 13.4,
                 "custom_points": null
               },
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 0.0,
+                "points": 55.24,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 11,
+              "team_label": "MOJO",
+              "points": 55.24
+            }
           },
           {
             "matchup_id": "4",
@@ -3596,7 +3600,7 @@
               {
                 "roster_id": 1,
                 "team_label": "It’s Herbie Hancock",
-                "points": 0.0,
+                "points": 16.5,
                 "custom_points": null
               },
               {
@@ -3607,9 +3611,9 @@
               }
             ],
             "winner": {
-              "roster_id": 3,
-              "team_label": "Laporta Potty",
-              "points": 7.4
+              "roster_id": 1,
+              "team_label": "It’s Herbie Hancock",
+              "points": 16.5
             }
           },
           {
@@ -3618,17 +3622,21 @@
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 0.0,
+                "points": 22.0,
                 "custom_points": null
               },
               {
                 "roster_id": 12,
                 "team_label": "gullickson",
-                "points": 0.0,
+                "points": 13.0,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 10,
+              "team_label": "Goin in Ra",
+              "points": 22.0
+            }
           },
           {
             "matchup_id": "6",
@@ -3636,17 +3644,21 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 0.0,
+                "points": 34.0,
                 "custom_points": null
               },
               {
                 "roster_id": 9,
                 "team_label": "off",
-                "points": 0.0,
+                "points": 13.2,
                 "custom_points": null
               }
             ],
-            "winner": null
+            "winner": {
+              "roster_id": 2,
+              "team_label": "Washington Monument",
+              "points": 34.0
+            }
           }
         ],
         "counts": {
