@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-26T16:53:17.904139Z",
-    "source_snapshot_generated_at": "2026-12-26T16:53:15.887335Z",
+    "generated_at": "2026-12-27T17:25:40.057324Z",
+    "source_snapshot_generated_at": "2026-12-27T17:25:36.390359Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -105,7 +105,7 @@
           "name": "Anthony Richardson Sr.",
           "team": "IND",
           "position": "QB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11576",
@@ -581,16 +581,16 @@
           "injury_status": null
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
-          "team": "CIN",
-          "position": "RB",
-          "injury_status": "Questionable"
+          "player_id": "12499",
+          "name": "Elic Ayomanor",
+          "team": "TEN",
+          "position": "WR",
+          "injury_status": null
         },
         {
-          "player_id": "8134",
-          "name": "Khalil Shakir",
-          "team": "BUF",
+          "player_id": "8148",
+          "name": "Jameson Williams",
+          "team": "DET",
           "position": "WR",
           "injury_status": null
         },
@@ -883,7 +883,7 @@
           "name": "Rhamondre Stevenson",
           "team": "NE",
           "position": "RB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "6794",
@@ -3534,20 +3534,20 @@
               {
                 "roster_id": 6,
                 "team_label": "andrewwelle",
-                "points": 18.6,
+                "points": 31.94,
                 "custom_points": null
               },
               {
                 "roster_id": 8,
                 "team_label": "Shedeur? Hardly know her!",
-                "points": 13.9,
+                "points": 25.8,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 6,
               "team_label": "andrewwelle",
-              "points": 18.6
+              "points": 31.94
             }
           },
           {
@@ -3556,20 +3556,20 @@
               {
                 "roster_id": 5,
                 "team_label": "White Ice",
-                "points": 35.8,
+                "points": 49.8,
                 "custom_points": null
               },
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 47.16,
+                "points": 76.96,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 7,
               "team_label": "Commish is a bitch",
-              "points": 47.16
+              "points": 76.96
             }
           },
           {
@@ -3584,14 +3584,14 @@
               {
                 "roster_id": 11,
                 "team_label": "MOJO",
-                "points": 55.24,
+                "points": 62.54,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 11,
               "team_label": "MOJO",
-              "points": 55.24
+              "points": 62.54
             }
           },
           {
@@ -3600,20 +3600,20 @@
               {
                 "roster_id": 1,
                 "team_label": "It’s Herbie Hancock",
-                "points": 16.5,
+                "points": 39.12,
                 "custom_points": null
               },
               {
                 "roster_id": 3,
                 "team_label": "Laporta Potty",
-                "points": 7.4,
+                "points": 53.2,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 1,
-              "team_label": "It’s Herbie Hancock",
-              "points": 16.5
+              "roster_id": 3,
+              "team_label": "Laporta Potty",
+              "points": 53.2
             }
           },
           {
@@ -3622,20 +3622,20 @@
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 22.0,
+                "points": 30.4,
                 "custom_points": null
               },
               {
                 "roster_id": 12,
                 "team_label": "gullickson",
-                "points": 13.0,
+                "points": 34.48,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 10,
-              "team_label": "Goin in Ra",
-              "points": 22.0
+              "roster_id": 12,
+              "team_label": "gullickson",
+              "points": 34.48
             }
           },
           {
@@ -3644,7 +3644,7 @@
               {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 34.0,
+                "points": 38.1,
                 "custom_points": null
               },
               {
@@ -3657,7 +3657,7 @@
             "winner": {
               "roster_id": 2,
               "team_label": "Washington Monument",
-              "points": 34.0
+              "points": 38.1
             }
           }
         ],

@@ -454,7 +454,7 @@
     "status": "Active",
     "injury_status": null,
     "years_exp": 2,
-    "age": 26,
+    "age": 27,
     "depth_chart_position": "TE",
     "search_rank": 634
   },
@@ -758,7 +758,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "SWR",
@@ -775,7 +775,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 2,
     "age": 25,
     "depth_chart_position": "RB",
@@ -2119,7 +2119,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 22,
     "depth_chart_position": "RB",
@@ -2493,7 +2493,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "LWR",
@@ -2646,7 +2646,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Doubtful",
+    "injury_status": "Out",
     "years_exp": 11,
     "age": 34,
     "depth_chart_position": "TE",
@@ -2816,7 +2816,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "TE",
@@ -3329,7 +3329,7 @@
     "injury_status": null,
     "years_exp": 7,
     "age": 29,
-    "depth_chart_position": null,
+    "depth_chart_position": "QB",
     "search_rank": 132
   },
   "5872": {
@@ -3581,7 +3581,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 6,
     "age": 28,
     "depth_chart_position": null,
@@ -3938,7 +3938,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 5,
     "age": 28,
     "depth_chart_position": "TE",
@@ -3955,7 +3955,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 5,
     "age": 28,
     "depth_chart_position": "RB",
@@ -4450,7 +4450,7 @@
     "status": "Active",
     "injury_status": null,
     "years_exp": 4,
-    "age": 26,
+    "age": 27,
     "depth_chart_position": "QB",
     "search_rank": 56
   },
@@ -4601,7 +4601,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 3,
     "age": 26,
     "depth_chart_position": "RB",
@@ -4669,7 +4669,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "QB",
@@ -4705,7 +4705,7 @@
     "status": "Active",
     "injury_status": null,
     "years_exp": 3,
-    "age": 25,
+    "age": 26,
     "depth_chart_position": "TE",
     "search_rank": 104
   },
@@ -5383,7 +5383,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "SWR",
@@ -5706,7 +5706,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 24,
     "depth_chart_position": "RWR",
@@ -5723,7 +5723,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "RB",
@@ -5825,7 +5825,7 @@
       "QB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Out",
     "years_exp": 10,
     "age": 33,
     "depth_chart_position": "QB",
@@ -6267,7 +6267,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 6,
     "age": 29,
     "depth_chart_position": "SWR",
@@ -6470,8 +6470,8 @@
     "fantasy_positions": [
       "RB"
     ],
-    "status": "Inactive",
-    "injury_status": "IR",
+    "status": "Active",
+    "injury_status": "Questionable",
     "years_exp": 4,
     "age": 26,
     "depth_chart_position": "RB",
