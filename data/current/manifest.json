@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-27T17:25:36.390359Z",
+  "generated_at": "2026-12-28T21:34:05.591888Z",
   "league_id": "1312581067286282240",
   "sport": "nfl",
   "season": "2026",
@@ -61,7 +61,7 @@
     {
       "path": "data/current/matchups.json",
       "exists": true,
-      "size_bytes": 770863
+      "size_bytes": 770940
     },
     {
       "path": "data/current/transactions.json",
@@ -81,22 +81,22 @@
     {
       "path": "data/current/player_lookup_compact.json",
       "exists": true,
-      "size_bytes": 137691
+      "size_bytes": 137736
     },
     {
       "path": "data/current/player_id_index.json",
       "exists": true,
-      "size_bytes": 25902
+      "size_bytes": 25918
     },
     {
       "path": "data/current/chatgpt_summary.json",
       "exists": true,
-      "size_bytes": 114550
+      "size_bytes": 114404
     },
     {
       "path": "data/current/chatgpt_bundle.json",
       "exists": true,
-      "size_bytes": 2040906
+      "size_bytes": 2041059
     }
   ],
   "counts": {
@@ -123,5 +123,5 @@
     "errors": [],
     "missing_player_ids": []
   },
-  "summary_generated_at": "2026-12-27T17:25:40.057324Z"
+  "summary_generated_at": "2026-12-28T21:34:08.181705Z"
 }
