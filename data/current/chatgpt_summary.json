@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T21:34:08.181705Z",
-    "source_snapshot_generated_at": "2026-12-28T21:34:05.591888Z",
+    "generated_at": "2026-12-29T18:55:22.842808Z",
+    "source_snapshot_generated_at": "2026-12-29T18:55:21.034707Z",
     "league_id": "1312581067286282240",
     "season": "2026",
     "season_type": "regular",
@@ -49,9 +49,9 @@
   "counts": {
     "users": 12,
     "rosters": 12,
-    "included_weeks": 16,
-    "matchups": 98,
-    "matchup_roster_results": 192,
+    "included_weeks": 17,
+    "matchups": 110,
+    "matchup_roster_results": 204,
     "required_player_ids": 386,
     "compact_player_lookup": 386,
     "missing_player_ids": 0,
@@ -101,11 +101,11 @@
       },
       "starters": [
         {
-          "player_id": "9229",
-          "name": "Anthony Richardson Sr.",
-          "team": "IND",
+          "player_id": "11566",
+          "name": "Jayden Daniels",
+          "team": "WAS",
           "position": "QB",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "11576",
@@ -157,10 +157,10 @@
           "injury_status": null
         },
         {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
-          "team": "NYJ",
-          "position": "WR",
+          "player_id": "12533",
+          "name": "Jacory Croskey-Merritt",
+          "team": "WAS",
+          "position": "RB",
           "injury_status": null
         }
       ],
@@ -226,16 +226,16 @@
           "injury_status": null
         },
         {
-          "player_id": "4018",
-          "name": "Joe Mixon",
-          "team": "SEA",
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "team": "CLE",
           "position": "RB",
           "injury_status": null
         },
         {
-          "player_id": "9754",
-          "name": "Quentin Johnston",
-          "team": "LAC",
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "team": "LAR",
           "position": "WR",
           "injury_status": null
         },
@@ -334,7 +334,7 @@
           "name": "Samaje Perine",
           "team": "CIN",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "5995",
@@ -550,7 +550,7 @@
           "name": "Jahmyr Gibbs",
           "team": "DET",
           "position": "RB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "11586",
@@ -581,10 +581,10 @@
           "injury_status": null
         },
         {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "team": "TEN",
-          "position": "WR",
+          "player_id": "11579",
+          "name": "Audric Estime",
+          "team": "NO",
+          "position": "RB",
           "injury_status": null
         },
         {
@@ -980,7 +980,7 @@
           "name": "J.J. McCarthy",
           "team": "NYG",
           "position": "QB",
-          "injury_status": null
+          "injury_status": "Questionable"
         },
         {
           "player_id": "12489",
@@ -1087,9 +1087,9 @@
       },
       "starters": [
         {
-          "player_id": "12522",
-          "name": "Cam Ward",
-          "team": "TEN",
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "team": "SEA",
           "position": "QB",
           "injury_status": null
         },
@@ -1112,7 +1112,7 @@
           "name": "Amon-Ra St. Brown",
           "team": "DET",
           "position": "WR",
-          "injury_status": "Questionable"
+          "injury_status": null
         },
         {
           "player_id": "5846",
@@ -1143,11 +1143,11 @@
           "injury_status": null
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
-          "team": "GB",
-          "position": "TE",
-          "injury_status": "IR"
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "team": "DAL",
+          "position": "WR",
+          "injury_status": null
         }
       ],
       "reserve": [
@@ -1400,7 +1400,8 @@
       13,
       14,
       15,
-      16
+      16,
+      17
     ],
     "by_week": {
       "1": {
@@ -3533,7 +3534,7 @@
               {
                 "roster_id": 8,
                 "team_label": "Shedeur? Hardly know her!",
-                "points": 91.82,
+                "points": 114.42,
                 "custom_points": null
               }
             ],
@@ -3549,20 +3550,20 @@
               {
                 "roster_id": 5,
                 "team_label": "White Ice",
-                "points": 69.0,
+                "points": 108.4,
                 "custom_points": null
               },
               {
                 "roster_id": 7,
                 "team_label": "Commish is a bitch",
-                "points": 118.24,
+                "points": 124.84,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 7,
               "team_label": "Commish is a bitch",
-              "points": 118.24
+              "points": 124.84
             }
           },
           {
@@ -3599,14 +3600,14 @@
               {
                 "roster_id": 3,
                 "team_label": "Laporta Potty",
-                "points": 103.64,
+                "points": 114.94,
                 "custom_points": null
               }
             ],
             "winner": {
-              "roster_id": 1,
-              "team_label": "It’s Herbie Hancock",
-              "points": 114.52
+              "roster_id": 3,
+              "team_label": "Laporta Potty",
+              "points": 114.94
             }
           },
           {
@@ -3615,7 +3616,7 @@
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
-                "points": 72.1,
+                "points": 87.5,
                 "custom_points": null
               },
               {
@@ -3626,9 +3627,9 @@
               }
             ],
             "winner": {
-              "roster_id": 12,
-              "team_label": "gullickson",
-              "points": 86.48
+              "roster_id": 10,
+              "team_label": "Goin in Ra",
+              "points": 87.5
             }
           },
           {
@@ -3643,14 +3644,14 @@
               {
                 "roster_id": 9,
                 "team_label": "off",
-                "points": 104.1,
+                "points": 115.88,
                 "custom_points": null
               }
             ],
             "winner": {
               "roster_id": 9,
               "team_label": "off",
-              "points": 104.1
+              "points": 115.88
             }
           }
         ],
@@ -3658,17 +3659,170 @@
           "matchups": 6,
           "roster_results": 12
         }
+      },
+      "17": {
+        "week": 17,
+        "matchups": [
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 1,
+                "team_label": "It’s Herbie Hancock",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 10,
+                "team_label": "Goin in Ra",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 11,
+                "team_label": "MOJO",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 12,
+                "team_label": "gullickson",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 2,
+                "team_label": "Washington Monument",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 3,
+                "team_label": "Laporta Potty",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 4,
+                "team_label": "Puka Troopas",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 5,
+                "team_label": "White Ice",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 6,
+                "team_label": "andrewwelle",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 7,
+                "team_label": "Commish is a bitch",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 8,
+                "team_label": "Shedeur? Hardly know her!",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "matchup_id": null,
+            "teams": [
+              {
+                "roster_id": 9,
+                "team_label": "off",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          }
+        ],
+        "counts": {
+          "matchups": 12,
+          "roster_results": 12
+        }
       }
     },
     "counts": {
-      "weeks": 16,
-      "matchups": 98,
-      "roster_results": 192
+      "weeks": 17,
+      "matchups": 110,
+      "roster_results": 204
     }
   },
   "transactions": {
     "counts": {
-      "weeks": 16,
+      "weeks": 17,
       "transactions": 235,
       "trades": 19,
       "waivers": 54,

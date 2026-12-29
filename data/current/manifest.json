@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-28T21:34:05.591888Z",
+  "generated_at": "2026-12-29T18:55:21.034707Z",
   "league_id": "1312581067286282240",
   "sport": "nfl",
   "season": "2026",
   "season_type": "regular",
   "snapshot_mode": "current_only",
   "nfl_state": {
-    "week": 16,
-    "leg": 16,
+    "week": 17,
+    "leg": 17,
     "season": "2026",
     "season_type": "regular",
     "league_season": "2026",
@@ -34,14 +34,15 @@
     13,
     14,
     15,
-    16
+    16,
+    17
   ],
   "phase": "finalized_current_snapshot",
   "files": [
     {
       "path": "data/current/manifest.json",
       "exists": true,
-      "size_bytes": 2423
+      "size_bytes": 2432
     },
     {
       "path": "data/current/league_context.json",
@@ -61,12 +62,12 @@
     {
       "path": "data/current/matchups.json",
       "exists": true,
-      "size_bytes": 770940
+      "size_bytes": 819219
     },
     {
       "path": "data/current/transactions.json",
       "exists": true,
-      "size_bytes": 787575
+      "size_bytes": 787764
     },
     {
       "path": "data/current/drafts.json",
@@ -81,7 +82,7 @@
     {
       "path": "data/current/player_lookup_compact.json",
       "exists": true,
-      "size_bytes": 137736
+      "size_bytes": 137761
     },
     {
       "path": "data/current/player_id_index.json",
@@ -91,20 +92,20 @@
     {
       "path": "data/current/chatgpt_summary.json",
       "exists": true,
-      "size_bytes": 114404
+      "size_bytes": 118220
     },
     {
       "path": "data/current/chatgpt_bundle.json",
       "exists": true,
-      "size_bytes": 2041059
+      "size_bytes": 2093468
     }
   ],
   "counts": {
     "users": 12,
     "rosters": 12,
-    "included_weeks": 16,
-    "matchups": 98,
-    "matchup_roster_results": 192,
+    "included_weeks": 17,
+    "matchups": 110,
+    "matchup_roster_results": 204,
     "required_player_ids": 386,
     "compact_player_lookup": 386,
     "missing_player_ids": 0,
@@ -123,5 +124,5 @@
     "errors": [],
     "missing_player_ids": []
   },
-  "summary_generated_at": "2026-12-28T21:34:08.181705Z"
+  "summary_generated_at": "2026-12-29T18:55:22.842808Z"
 }
