@@ -30870,11 +30870,17 @@
       "matchups": [
         {
           "week": 17,
-          "matchup_id": null,
+          "matchup_id": "1",
           "teams": [
             {
-              "roster_id": 1,
-              "team_label": "It’s Herbie Hancock",
+              "roster_id": 6,
+              "team_label": "andrewwelle",
+              "points": 0.0,
+              "custom_points": null
+            },
+            {
+              "roster_id": 7,
+              "team_label": "Commish is a bitch",
               "points": 0.0,
               "custom_points": null
             }
@@ -30883,11 +30889,55 @@
         },
         {
           "week": 17,
-          "matchup_id": null,
+          "matchup_id": "2",
           "teams": [
+            {
+              "roster_id": 5,
+              "team_label": "White Ice",
+              "points": 0.0,
+              "custom_points": null
+            },
+            {
+              "roster_id": 8,
+              "team_label": "Shedeur? Hardly know her!",
+              "points": 0.0,
+              "custom_points": null
+            }
+          ],
+          "winner": null
+        },
+        {
+          "week": 17,
+          "matchup_id": "4",
+          "teams": [
+            {
+              "roster_id": 3,
+              "team_label": "Laporta Potty",
+              "points": 0.0,
+              "custom_points": null
+            },
             {
               "roster_id": 10,
               "team_label": "Goin in Ra",
+              "points": 0.0,
+              "custom_points": null
+            }
+          ],
+          "winner": null
+        },
+        {
+          "week": 17,
+          "matchup_id": "5",
+          "teams": [
+            {
+              "roster_id": 1,
+              "team_label": "It’s Herbie Hancock",
+              "points": 0.0,
+              "custom_points": null
+            },
+            {
+              "roster_id": 12,
+              "team_label": "gullickson",
               "points": 0.0,
               "custom_points": null
             }
@@ -30912,34 +30962,8 @@
           "matchup_id": null,
           "teams": [
             {
-              "roster_id": 12,
-              "team_label": "gullickson",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 17,
-          "matchup_id": null,
-          "teams": [
-            {
               "roster_id": 2,
               "team_label": "Washington Monument",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 17,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 3,
-              "team_label": "Laporta Potty",
               "points": 0.0,
               "custom_points": null
             }
@@ -30964,58 +30988,6 @@
           "matchup_id": null,
           "teams": [
             {
-              "roster_id": 5,
-              "team_label": "White Ice",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 17,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 6,
-              "team_label": "andrewwelle",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 17,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 7,
-              "team_label": "Commish is a bitch",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 17,
-          "matchup_id": null,
-          "teams": [
-            {
-              "roster_id": 8,
-              "team_label": "Shedeur? Hardly know her!",
-              "points": 0.0,
-              "custom_points": null
-            }
-          ],
-          "winner": null
-        },
-        {
-          "week": 17,
-          "matchup_id": null,
-          "teams": [
-            {
               "roster_id": 9,
               "team_label": "off",
               "points": 0.0,
@@ -31028,7 +31000,7 @@
       "roster_results": [
         {
           "week": 17,
-          "matchup_id": null,
+          "matchup_id": 5,
           "roster_id": 1,
           "team_label": "It’s Herbie Hancock",
           "points": 0.0,
@@ -31195,11 +31167,11 @@
             "13276",
             "13294",
             "13297",
+            "13303",
             "13338",
             "13413",
             "13417",
             "13424",
-            "4018",
             "5892",
             "6904",
             "7002",
@@ -31227,10 +31199,10 @@
             "12504",
             "12509",
             "13294",
+            "13303",
             "13338",
             "13413",
             "13417",
-            "4018",
             "5892",
             "6904",
             "7002",
@@ -31251,11 +31223,11 @@
             "13276": 0.0,
             "13294": 0.0,
             "13297": 0.0,
+            "13303": 0.0,
             "13338": 0.0,
             "13413": 0.0,
             "13417": 0.0,
             "13424": 0.0,
-            "4018": 0.0,
             "5892": 0.0,
             "6904": 0.0,
             "7002": 0.0,
@@ -31280,11 +31252,11 @@
               "Omar Cooper Jr.",
               "Makai Lemon",
               "Reggie Virgil",
+              "Cade Klubnik",
               "Kevin Coleman Jr.",
               "Cyrus Allen",
               "De'Zhaun Stribling",
               "Seth McGowan",
-              "Joe Mixon",
               "David Montgomery",
               "Jalen Hurts",
               "Juwan Johnson",
@@ -31312,10 +31284,10 @@
               "Kaleb Johnson",
               "Tre' Harris",
               "Makai Lemon",
+              "Cade Klubnik",
               "Kevin Coleman Jr.",
               "Cyrus Allen",
               "De'Zhaun Stribling",
-              "Joe Mixon",
               "David Montgomery",
               "Jalen Hurts",
               "Juwan Johnson",
@@ -31328,7 +31300,7 @@
         },
         {
           "week": 17,
-          "matchup_id": null,
+          "matchup_id": 4,
           "roster_id": 3,
           "team_label": "Laporta Potty",
           "points": 0.0,
@@ -31623,7 +31595,7 @@
         },
         {
           "week": 17,
-          "matchup_id": null,
+          "matchup_id": 2,
           "roster_id": 5,
           "team_label": "White Ice",
           "points": 0.0,
@@ -31768,7 +31740,7 @@
         },
         {
           "week": 17,
-          "matchup_id": null,
+          "matchup_id": 1,
           "roster_id": 6,
           "team_label": "andrewwelle",
           "points": 0.0,
@@ -31783,7 +31755,7 @@
             "12508",
             "12527",
             "12534",
-            "13075",
+            "13289",
             "13353",
             "1479",
             "4034",
@@ -31808,7 +31780,7 @@
             "8146",
             "4217",
             "12506",
-            "1479",
+            "5872",
             "7588"
           ],
           "bench": [
@@ -31817,12 +31789,12 @@
             "12483",
             "12508",
             "12534",
-            "13075",
+            "13289",
             "13353",
+            "1479",
             "4137",
             "4199",
             "5045",
-            "5872",
             "6803",
             "6806",
             "8119",
@@ -31839,7 +31811,7 @@
             "12508": 0.0,
             "12527": 0.0,
             "12534": 0.0,
-            "13075": 0.0,
+            "13289": 0.0,
             "13353": 0.0,
             "1479": 0.0,
             "4034": 0.0,
@@ -31868,7 +31840,7 @@
               "Jaxson Dart",
               "Ashton Jeanty",
               "Kyle Monangai",
-              "Myles Price",
+              "Drew Allar",
               "Chris Brazzell II",
               "Keenan Allen",
               "Christian McCaffrey",
@@ -31893,7 +31865,7 @@
               "Garrett Wilson",
               "George Kittle",
               "Harold Fannin Jr.",
-              "Keenan Allen",
+              "Deebo Samuel Sr.",
               "Javonte Williams"
             ],
             "bench": [
@@ -31902,12 +31874,12 @@
               "Jack Bech",
               "Jaxson Dart",
               "Kyle Monangai",
-              "Myles Price",
+              "Drew Allar",
               "Chris Brazzell II",
+              "Keenan Allen",
               "James Conner",
               "Aaron Jones Sr.",
               "Courtland Sutton",
-              "Deebo Samuel Sr.",
               "Brandon Aiyuk",
               "J.K. Dobbins",
               "Jahan Dotson",
@@ -31918,7 +31890,7 @@
         },
         {
           "week": 17,
-          "matchup_id": null,
+          "matchup_id": 1,
           "roster_id": 7,
           "team_label": "Commish is a bitch",
           "points": 0.0,
@@ -31926,6 +31898,7 @@
           "players": [
             "10222",
             "11559",
+            "11562",
             "11632",
             "11637",
             "12474",
@@ -31941,7 +31914,6 @@
             "13311",
             "13414",
             "13533",
-            "4663",
             "4892",
             "7567",
             "8167",
@@ -31951,14 +31923,14 @@
             "9488"
           ],
           "starters": [
-            "4892",
+            "11562",
             "8408",
             "12474",
-            "8167",
+            "11632",
             "9488",
             "12518",
             "13298",
-            "11632",
+            "8167",
             "12526"
           ],
           "bench": [
@@ -31974,7 +31946,7 @@
             "13311",
             "13414",
             "13533",
-            "4663",
+            "4892",
             "7567",
             "8205",
             "9479"
@@ -31982,6 +31954,7 @@
           "players_points": {
             "10222": 0.0,
             "11559": 0.0,
+            "11562": 0.0,
             "11632": 0.0,
             "11637": 0.0,
             "12474": 0.0,
@@ -31997,7 +31970,6 @@
             "13311": 0.0,
             "13414": 0.0,
             "13533": 0.0,
-            "4663": 0.0,
             "4892": 0.0,
             "7567": 0.0,
             "8167": 0.0,
@@ -32011,6 +31983,7 @@
             "players": [
               "Jayden Reed",
               "Michael Penix Jr.",
+              "Spencer Rattler",
               "Malik Nabers",
               "Keon Coleman",
               "Woody Marks",
@@ -32026,7 +31999,6 @@
               "Chris Bell",
               "Kaelon Black",
               "Barion Brown",
-              "Austin Ekeler",
               "Baker Mayfield",
               "Kenny Gainwell",
               "Christian Watson",
@@ -32036,14 +32008,14 @@
               "Jaxon Smith-Njigba"
             ],
             "starters": [
-              "Baker Mayfield",
+              "Spencer Rattler",
               "Jordan Mason",
               "Woody Marks",
-              "Christian Watson",
+              "Malik Nabers",
               "Jaxon Smith-Njigba",
               "Tyler Warren",
               "KC Concepcion Jr.",
-              "Malik Nabers",
+              "Christian Watson",
               "Tetairoa McMillan"
             ],
             "bench": [
@@ -32059,7 +32031,7 @@
               "Chris Bell",
               "Kaelon Black",
               "Barion Brown",
-              "Austin Ekeler",
+              "Baker Mayfield",
               "Kenny Gainwell",
               "Isiah Pacheco",
               "Darnell Washington"
@@ -32068,7 +32040,7 @@
         },
         {
           "week": 17,
-          "matchup_id": null,
+          "matchup_id": 2,
           "roster_id": 8,
           "team_label": "Shedeur? Hardly know her!",
           "points": 0.0,
@@ -32363,7 +32335,7 @@
         },
         {
           "week": 17,
-          "matchup_id": null,
+          "matchup_id": 4,
           "roster_id": 10,
           "team_label": "Goin in Ra",
           "points": 0.0,
@@ -32658,7 +32630,7 @@
         },
         {
           "week": 17,
-          "matchup_id": null,
+          "matchup_id": 5,
           "roster_id": 12,
           "team_label": "gullickson",
           "points": 0.0,
@@ -32808,14 +32780,14 @@
         }
       ],
       "counts": {
-        "matchups": 12,
+        "matchups": 8,
         "roster_results": 12
       }
     }
   },
   "counts": {
     "weeks": 17,
-    "matchups": 110,
+    "matchups": 106,
     "roster_results": 204
   }
 }

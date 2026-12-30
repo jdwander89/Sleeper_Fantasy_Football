@@ -1,7 +1,7 @@
 {
   "metadata": {
     "schema_version": "1.0.0",
-    "generated_at": "2026-12-29T18:55:20.976603Z",
+    "generated_at": "2026-12-30T23:22:35.239602Z",
     "league_id": "1312581067286282240",
     "sport": "nfl",
     "phase": "phase_3_matchups_snapshot"
@@ -89,7 +89,7 @@
       "trade_review_days": 0,
       "bench_lock": 1,
       "offseason_adds": 0,
-      "leg": 16,
+      "leg": 17,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
       "daily_waivers_last_ran": 9
@@ -220,7 +220,7 @@
       "league_season": "2026",
       "previous_season": "2025",
       "season_start_date": "2026-09-09",
-      "display_week": 16,
+      "display_week": 17,
       "league_create_season": "2027",
       "season_has_scores": true
     }
@@ -288,7 +288,7 @@
         "raw_fpts_against_decimal": 30
       },
       "waivers": {
-        "waiver_position": 7,
+        "waiver_position": 6,
         "waiver_budget_used": 1
       },
       "activity": {
@@ -305,7 +305,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 1,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 5
       },
       "metadata": {
@@ -370,7 +370,7 @@
         "raw_fpts_against_decimal": 54
       },
       "waivers": {
-        "waiver_position": 9,
+        "waiver_position": 8,
         "waiver_budget_used": 80
       },
       "activity": {
@@ -387,7 +387,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 80,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 2
       },
       "metadata": {
@@ -427,7 +427,7 @@
         "raw_fpts_against_decimal": 26
       },
       "waivers": {
-        "waiver_position": 6,
+        "waiver_position": 5,
         "waiver_budget_used": 32
       },
       "activity": {
@@ -444,7 +444,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 32,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 8
       },
       "metadata": {
@@ -596,7 +596,7 @@
         "raw_fpts_against_decimal": 20
       },
       "waivers": {
-        "waiver_position": 12,
+        "waiver_position": 11,
         "waiver_budget_used": 17
       },
       "activity": {
@@ -613,7 +613,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 17,
-        "waiver_position": 12,
+        "waiver_position": 11,
         "wins": 9
       },
       "metadata": {
@@ -671,8 +671,8 @@
         "raw_fpts_against_decimal": 28
       },
       "waivers": {
-        "waiver_position": 5,
-        "waiver_budget_used": 42
+        "waiver_position": 12,
+        "waiver_budget_used": 100
       },
       "activity": {
         "total_moves": 0
@@ -687,8 +687,8 @@
         "ppts_decimal": 40,
         "ties": 1,
         "total_moves": 0,
-        "waiver_budget_used": 42,
-        "waiver_position": 5,
+        "waiver_budget_used": 100,
+        "waiver_position": 12,
         "wins": 9
       },
       "metadata": {
@@ -748,7 +748,7 @@
         "raw_fpts_against_decimal": 56
       },
       "waivers": {
-        "waiver_position": 8,
+        "waiver_position": 7,
         "waiver_budget_used": 74
       },
       "activity": {
@@ -765,7 +765,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 74,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 10
       },
       "metadata": {
@@ -817,7 +817,7 @@
         "raw_fpts_against_decimal": 84
       },
       "waivers": {
-        "waiver_position": 10,
+        "waiver_position": 9,
         "waiver_budget_used": 100
       },
       "activity": {
@@ -834,7 +834,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 2
       },
       "metadata": {
@@ -949,7 +949,7 @@
         "raw_fpts_against_decimal": 88
       },
       "waivers": {
-        "waiver_position": 11,
+        "waiver_position": 10,
         "waiver_budget_used": 55
       },
       "activity": {
@@ -966,7 +966,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 55,
-        "waiver_position": 11,
+        "waiver_position": 10,
         "wins": 9
       },
       "metadata": {
@@ -1191,7 +1191,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 1,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 5
       },
       "metadata": {
@@ -1218,11 +1218,11 @@
         "13276",
         "13294",
         "13297",
+        "13303",
         "13338",
         "13413",
         "13417",
         "13424",
-        "4018",
         "5892",
         "6904",
         "7002",
@@ -1250,9 +1250,9 @@
         "12504",
         "12509",
         "13294",
+        "13303",
         "13338",
         "13413",
-        "4018",
         "5892",
         "7002",
         "8210",
@@ -1283,11 +1283,11 @@
           "Omar Cooper Jr.",
           "Makai Lemon",
           "Reggie Virgil",
+          "Cade Klubnik",
           "Kevin Coleman Jr.",
           "Cyrus Allen",
           "De'Zhaun Stribling",
           "Seth McGowan",
-          "Joe Mixon",
           "David Montgomery",
           "Jalen Hurts",
           "Juwan Johnson",
@@ -1315,9 +1315,9 @@
           "Kaleb Johnson",
           "Tre' Harris",
           "Makai Lemon",
+          "Cade Klubnik",
           "Kevin Coleman Jr.",
           "Cyrus Allen",
-          "Joe Mixon",
           "David Montgomery",
           "Juwan Johnson",
           "Chig Okonkwo",
@@ -1342,7 +1342,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 80,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 2
       },
       "metadata": {
@@ -1485,7 +1485,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 32,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 8
       },
       "metadata": {
@@ -1798,7 +1798,7 @@
         "12508",
         "12527",
         "12534",
-        "13075",
+        "13289",
         "13353",
         "1479",
         "4034",
@@ -1823,7 +1823,7 @@
         "8146",
         "4217",
         "12506",
-        "1479",
+        "5872",
         "7588"
       ],
       "bench": [
@@ -1831,11 +1831,11 @@
         "12483",
         "12508",
         "12534",
-        "13075",
+        "13289",
+        "1479",
         "4137",
         "4199",
         "5045",
-        "5872",
         "6803",
         "6806",
         "8119",
@@ -1863,7 +1863,7 @@
           "Jaxson Dart",
           "Ashton Jeanty",
           "Kyle Monangai",
-          "Myles Price",
+          "Drew Allar",
           "Chris Brazzell II",
           "Keenan Allen",
           "Christian McCaffrey",
@@ -1888,7 +1888,7 @@
           "Garrett Wilson",
           "George Kittle",
           "Harold Fannin Jr.",
-          "Keenan Allen",
+          "Deebo Samuel Sr.",
           "Javonte Williams"
         ],
         "bench": [
@@ -1896,11 +1896,11 @@
           "Jack Bech",
           "Jaxson Dart",
           "Kyle Monangai",
-          "Myles Price",
+          "Drew Allar",
+          "Keenan Allen",
           "James Conner",
           "Aaron Jones Sr.",
           "Courtland Sutton",
-          "Deebo Samuel Sr.",
           "Brandon Aiyuk",
           "J.K. Dobbins",
           "Jahan Dotson",
@@ -1924,7 +1924,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 17,
-        "waiver_position": 12,
+        "waiver_position": 11,
         "wins": 9
       },
       "metadata": {
@@ -1938,6 +1938,7 @@
       "players": [
         "10222",
         "11559",
+        "11562",
         "11632",
         "11637",
         "12474",
@@ -1953,7 +1954,6 @@
         "13311",
         "13414",
         "13533",
-        "4663",
         "4892",
         "7567",
         "8167",
@@ -1963,14 +1963,14 @@
         "9488"
       ],
       "starters": [
-        "4892",
+        "11562",
         "8408",
         "12474",
-        "8167",
+        "11632",
         "9488",
         "12518",
         "13298",
-        "11632",
+        "8167",
         "12526"
       ],
       "bench": [
@@ -1985,7 +1985,7 @@
         "13311",
         "13414",
         "13533",
-        "4663",
+        "4892",
         "8205",
         "9479"
       ],
@@ -2003,6 +2003,7 @@
         "players": [
           "Jayden Reed",
           "Michael Penix Jr.",
+          "Spencer Rattler",
           "Malik Nabers",
           "Keon Coleman",
           "Woody Marks",
@@ -2018,7 +2019,6 @@
           "Chris Bell",
           "Kaelon Black",
           "Barion Brown",
-          "Austin Ekeler",
           "Baker Mayfield",
           "Kenny Gainwell",
           "Christian Watson",
@@ -2028,14 +2028,14 @@
           "Jaxon Smith-Njigba"
         ],
         "starters": [
-          "Baker Mayfield",
+          "Spencer Rattler",
           "Jordan Mason",
           "Woody Marks",
-          "Christian Watson",
+          "Malik Nabers",
           "Jaxon Smith-Njigba",
           "Tyler Warren",
           "KC Concepcion Jr.",
-          "Malik Nabers",
+          "Christian Watson",
           "Tetairoa McMillan"
         ],
         "bench": [
@@ -2050,7 +2050,7 @@
           "Chris Bell",
           "Kaelon Black",
           "Barion Brown",
-          "Austin Ekeler",
+          "Baker Mayfield",
           "Isiah Pacheco",
           "Darnell Washington"
         ],
@@ -2070,8 +2070,8 @@
         "ppts_decimal": 40,
         "ties": 1,
         "total_moves": 0,
-        "waiver_budget_used": 42,
-        "waiver_position": 5,
+        "waiver_budget_used": 100,
+        "waiver_position": 12,
         "wins": 9
       },
       "metadata": {
@@ -2219,7 +2219,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 74,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 10
       },
       "metadata": {
@@ -2364,7 +2364,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 2
       },
       "metadata": {
@@ -2658,7 +2658,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 55,
-        "waiver_position": 11,
+        "waiver_position": 10,
         "wins": 9
       },
       "metadata": {
@@ -3054,6 +3054,23 @@
         "depth_chart_position": "QB",
         "search_rank": 22
       },
+      "11562": {
+        "player_id": "11562",
+        "name": "Spencer Rattler",
+        "first_name": "Spencer",
+        "last_name": "Rattler",
+        "team": "NO",
+        "position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 2,
+        "age": 26,
+        "depth_chart_position": "QB",
+        "search_rank": 686
+      },
       "11563": {
         "player_id": "11563",
         "name": "Bo Nix",
@@ -3099,7 +3116,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "years_exp": 2,
         "age": 23,
         "depth_chart_position": "QB",
@@ -3167,7 +3184,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 24,
         "depth_chart_position": "RB",
@@ -3184,7 +3201,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 23,
         "depth_chart_position": "RB",
@@ -3643,7 +3660,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "RB",
@@ -3762,7 +3779,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 1,
         "age": 26,
         "depth_chart_position": "RB",
@@ -3949,7 +3966,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "RB",
@@ -4068,7 +4085,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RB",
@@ -4136,7 +4153,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -4358,7 +4375,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 23,
         "depth_chart_position": "RCB",
@@ -4426,7 +4443,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 1,
         "age": 24,
         "depth_chart_position": "LWR",
@@ -4459,8 +4476,8 @@
         "fantasy_positions": [
           "QB"
         ],
-        "status": "Active",
-        "injury_status": "Out",
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 1,
         "age": 27,
         "depth_chart_position": "QB",
@@ -4534,23 +4551,6 @@
         "depth_chart_position": "RB",
         "search_rank": 655
       },
-      "13075": {
-        "player_id": "13075",
-        "name": "Myles Price",
-        "first_name": "Myles",
-        "last_name": "Price",
-        "team": "MIN",
-        "position": "WR",
-        "fantasy_positions": [
-          "WR"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 1,
-        "age": 25,
-        "depth_chart_position": "SWR",
-        "search_rank": 655
-      },
       "13150": {
         "player_id": "13150",
         "name": "Darius Cooper",
@@ -4562,7 +4562,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 25,
         "depth_chart_position": "RWR",
@@ -4664,7 +4664,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 24,
         "depth_chart_position": "QB",
@@ -4732,7 +4732,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 21,
         "depth_chart_position": "RWR",
@@ -4822,6 +4822,23 @@
         "age": 22,
         "depth_chart_position": "RB",
         "search_rank": 167
+      },
+      "13289": {
+        "player_id": "13289",
+        "name": "Drew Allar",
+        "first_name": "Drew",
+        "last_name": "Allar",
+        "team": "PIT",
+        "position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 0,
+        "age": 22,
+        "depth_chart_position": "QB",
+        "search_rank": 362
       },
       "13293": {
         "player_id": "13293",
@@ -4936,11 +4953,28 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 22,
         "depth_chart_position": "RB",
         "search_rank": 412
+      },
+      "13303": {
+        "player_id": "13303",
+        "name": "Cade Klubnik",
+        "first_name": "Cade",
+        "last_name": "Klubnik",
+        "team": "NYJ",
+        "position": "QB",
+        "fantasy_positions": [
+          "QB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 0,
+        "age": 23,
+        "depth_chart_position": "QB",
+        "search_rank": 398
       },
       "13305": {
         "player_id": "13305",
@@ -4953,7 +4987,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "RB",
@@ -5089,7 +5123,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "LWR",
@@ -5310,7 +5344,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 24,
         "depth_chart_position": "LWR",
@@ -5327,7 +5361,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "SWR",
@@ -5361,7 +5395,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 13,
         "age": 36,
         "depth_chart_position": "QB",
@@ -5429,7 +5463,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 12,
         "age": 33,
         "depth_chart_position": "LWR",
@@ -5446,7 +5480,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 11,
         "age": 33,
         "depth_chart_position": "SWR",
@@ -5463,7 +5497,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 11,
         "age": 34,
         "depth_chart_position": "TE",
@@ -5605,23 +5639,6 @@
         "depth_chart_position": "SWR",
         "search_rank": 645
       },
-      "4018": {
-        "player_id": "4018",
-        "name": "Joe Mixon",
-        "first_name": "Joe",
-        "last_name": "Mixon",
-        "team": "SEA",
-        "position": "RB",
-        "fantasy_positions": [
-          "RB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 9,
-        "age": 30,
-        "depth_chart_position": null,
-        "search_rank": 164
-      },
       "4033": {
         "player_id": "4033",
         "name": "David Njoku",
@@ -5752,7 +5769,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 9,
         "age": 31,
         "depth_chart_position": "RB",
@@ -5825,23 +5842,6 @@
         "age": 31,
         "depth_chart_position": null,
         "search_rank": 673
-      },
-      "4663": {
-        "player_id": "4663",
-        "name": "Austin Ekeler",
-        "first_name": "Austin",
-        "last_name": "Ekeler",
-        "team": "WAS",
-        "position": "RB",
-        "fantasy_positions": [
-          "RB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 9,
-        "age": 31,
-        "depth_chart_position": "RB",
-        "search_rank": 632
       },
       "4866": {
         "player_id": "4866",
@@ -6146,7 +6146,7 @@
         "injury_status": null,
         "years_exp": 7,
         "age": 29,
-        "depth_chart_position": null,
+        "depth_chart_position": "QB",
         "search_rank": 132
       },
       "5872": {
@@ -6160,7 +6160,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 7,
         "age": 30,
         "depth_chart_position": "SWR",
@@ -6194,7 +6194,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 7,
         "age": 30,
         "depth_chart_position": "TE",
@@ -6398,7 +6398,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 6,
         "age": 28,
         "depth_chart_position": null,
@@ -6568,7 +6568,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 28,
         "depth_chart_position": "LWR",
@@ -6636,7 +6636,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 26,
         "depth_chart_position": "TE",
@@ -6755,7 +6755,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 28,
         "depth_chart_position": "TE",
@@ -6772,7 +6772,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 5,
         "age": 28,
         "depth_chart_position": "RB",
@@ -6857,7 +6857,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 25,
         "depth_chart_position": "LWR",
@@ -6959,7 +6959,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "TE",
@@ -7027,7 +7027,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RWR",
@@ -7129,7 +7129,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "LWR",
@@ -7299,7 +7299,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "RB",
@@ -7401,7 +7401,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RB",
@@ -7418,7 +7418,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 3,
         "age": 26,
         "depth_chart_position": "RB",
@@ -7486,7 +7486,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "QB",
@@ -7536,8 +7536,8 @@
         "fantasy_positions": [
           "TE"
         ],
-        "status": "Active",
-        "injury_status": "Out",
+        "status": "Inactive",
+        "injury_status": "IR",
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "TE",
@@ -7673,7 +7673,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 27,
         "depth_chart_position": "RWR",
@@ -7741,7 +7741,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 3,
         "age": 24,
         "depth_chart_position": "RB",
@@ -7775,7 +7775,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 3,
         "age": 25,
         "depth_chart_position": "RB",
@@ -8081,7 +8081,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 2,
         "age": 25,
         "depth_chart_position": "QB",
@@ -8200,7 +8200,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "SWR",
@@ -8285,11 +8285,28 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 1,
         "age": 22,
         "depth_chart_position": "RB",
         "search_rank": 510
+      },
+      "13075": {
+        "player_id": "13075",
+        "name": "Myles Price",
+        "first_name": "Myles",
+        "last_name": "Price",
+        "team": "MIN",
+        "position": "WR",
+        "fantasy_positions": [
+          "WR"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 1,
+        "age": 25,
+        "depth_chart_position": "SWR",
+        "search_rank": 655
       },
       "13268": {
         "player_id": "13268",
@@ -8325,23 +8342,6 @@
         "depth_chart_position": "TE",
         "search_rank": 508
       },
-      "13289": {
-        "player_id": "13289",
-        "name": "Drew Allar",
-        "first_name": "Drew",
-        "last_name": "Allar",
-        "team": "PIT",
-        "position": "QB",
-        "fantasy_positions": [
-          "QB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 0,
-        "age": 22,
-        "depth_chart_position": "QB",
-        "search_rank": 362
-      },
       "13299": {
         "player_id": "13299",
         "name": "Nate Boerkircher",
@@ -8353,28 +8353,11 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 25,
         "depth_chart_position": "TE",
         "search_rank": 674
-      },
-      "13303": {
-        "player_id": "13303",
-        "name": "Cade Klubnik",
-        "first_name": "Cade",
-        "last_name": "Klubnik",
-        "team": "NYJ",
-        "position": "QB",
-        "fantasy_positions": [
-          "QB"
-        ],
-        "status": "Active",
-        "injury_status": null,
-        "years_exp": 0,
-        "age": 23,
-        "depth_chart_position": "QB",
-        "search_rank": 398
       },
       "13322": {
         "player_id": "13322",
@@ -8387,7 +8370,7 @@
           "TE"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "TE",
@@ -8472,7 +8455,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 24,
         "depth_chart_position": "SWR",
@@ -8506,7 +8489,7 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 24,
         "depth_chart_position": "QB",
@@ -8523,7 +8506,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 24,
         "depth_chart_position": "RWR",
@@ -8540,7 +8523,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 0,
         "age": 23,
         "depth_chart_position": "RB",
@@ -8642,9 +8625,9 @@
           "QB"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": null,
         "years_exp": 10,
-        "age": 33,
+        "age": 34,
         "depth_chart_position": "QB",
         "search_rank": 633
       },
@@ -8698,6 +8681,23 @@
         "age": 31,
         "depth_chart_position": "QB",
         "search_rank": 291
+      },
+      "4018": {
+        "player_id": "4018",
+        "name": "Joe Mixon",
+        "first_name": "Joe",
+        "last_name": "Mixon",
+        "team": "SEA",
+        "position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 9,
+        "age": 30,
+        "depth_chart_position": null,
+        "search_rank": 164
       },
       "4066": {
         "player_id": "4066",
@@ -8783,6 +8783,23 @@
         "age": 35,
         "depth_chart_position": null,
         "search_rank": 321
+      },
+      "4663": {
+        "player_id": "4663",
+        "name": "Austin Ekeler",
+        "first_name": "Austin",
+        "last_name": "Ekeler",
+        "team": "WAS",
+        "position": "RB",
+        "fantasy_positions": [
+          "RB"
+        ],
+        "status": "Active",
+        "injury_status": null,
+        "years_exp": 9,
+        "age": 31,
+        "depth_chart_position": "RB",
+        "search_rank": 632
       },
       "4718": {
         "player_id": "4718",
@@ -9050,7 +9067,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 28,
         "depth_chart_position": "RB",
@@ -9084,7 +9101,7 @@
           "WR"
         ],
         "status": "Active",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "years_exp": 6,
         "age": 29,
         "depth_chart_position": "SWR",
@@ -9214,7 +9231,7 @@
         "name": "Jerome Ford",
         "first_name": "Jerome",
         "last_name": "Ford",
-        "team": "ARI",
+        "team": null,
         "position": "RB",
         "fantasy_positions": [
           "RB"
@@ -9254,7 +9271,7 @@
           "QB"
         ],
         "status": "Inactive",
-        "injury_status": "Out",
+        "injury_status": "IR",
         "years_exp": 4,
         "age": 27,
         "depth_chart_position": "QB",
@@ -9288,7 +9305,7 @@
           "RB"
         ],
         "status": "Active",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "years_exp": 4,
         "age": 26,
         "depth_chart_position": "RB",
@@ -40253,11 +40270,17 @@
         "matchups": [
           {
             "week": 17,
-            "matchup_id": null,
+            "matchup_id": "1",
             "teams": [
               {
-                "roster_id": 1,
-                "team_label": "It’s Herbie Hancock",
+                "roster_id": 6,
+                "team_label": "andrewwelle",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 7,
+                "team_label": "Commish is a bitch",
                 "points": 0.0,
                 "custom_points": null
               }
@@ -40266,11 +40289,55 @@
           },
           {
             "week": 17,
-            "matchup_id": null,
+            "matchup_id": "2",
             "teams": [
+              {
+                "roster_id": 5,
+                "team_label": "White Ice",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 8,
+                "team_label": "Shedeur? Hardly know her!",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "week": 17,
+            "matchup_id": "4",
+            "teams": [
+              {
+                "roster_id": 3,
+                "team_label": "Laporta Potty",
+                "points": 0.0,
+                "custom_points": null
+              },
               {
                 "roster_id": 10,
                 "team_label": "Goin in Ra",
+                "points": 0.0,
+                "custom_points": null
+              }
+            ],
+            "winner": null
+          },
+          {
+            "week": 17,
+            "matchup_id": "5",
+            "teams": [
+              {
+                "roster_id": 1,
+                "team_label": "It’s Herbie Hancock",
+                "points": 0.0,
+                "custom_points": null
+              },
+              {
+                "roster_id": 12,
+                "team_label": "gullickson",
                 "points": 0.0,
                 "custom_points": null
               }
@@ -40295,34 +40362,8 @@
             "matchup_id": null,
             "teams": [
               {
-                "roster_id": 12,
-                "team_label": "gullickson",
-                "points": 0.0,
-                "custom_points": null
-              }
-            ],
-            "winner": null
-          },
-          {
-            "week": 17,
-            "matchup_id": null,
-            "teams": [
-              {
                 "roster_id": 2,
                 "team_label": "Washington Monument",
-                "points": 0.0,
-                "custom_points": null
-              }
-            ],
-            "winner": null
-          },
-          {
-            "week": 17,
-            "matchup_id": null,
-            "teams": [
-              {
-                "roster_id": 3,
-                "team_label": "Laporta Potty",
                 "points": 0.0,
                 "custom_points": null
               }
@@ -40347,58 +40388,6 @@
             "matchup_id": null,
             "teams": [
               {
-                "roster_id": 5,
-                "team_label": "White Ice",
-                "points": 0.0,
-                "custom_points": null
-              }
-            ],
-            "winner": null
-          },
-          {
-            "week": 17,
-            "matchup_id": null,
-            "teams": [
-              {
-                "roster_id": 6,
-                "team_label": "andrewwelle",
-                "points": 0.0,
-                "custom_points": null
-              }
-            ],
-            "winner": null
-          },
-          {
-            "week": 17,
-            "matchup_id": null,
-            "teams": [
-              {
-                "roster_id": 7,
-                "team_label": "Commish is a bitch",
-                "points": 0.0,
-                "custom_points": null
-              }
-            ],
-            "winner": null
-          },
-          {
-            "week": 17,
-            "matchup_id": null,
-            "teams": [
-              {
-                "roster_id": 8,
-                "team_label": "Shedeur? Hardly know her!",
-                "points": 0.0,
-                "custom_points": null
-              }
-            ],
-            "winner": null
-          },
-          {
-            "week": 17,
-            "matchup_id": null,
-            "teams": [
-              {
                 "roster_id": 9,
                 "team_label": "off",
                 "points": 0.0,
@@ -40411,7 +40400,7 @@
         "roster_results": [
           {
             "week": 17,
-            "matchup_id": null,
+            "matchup_id": 5,
             "roster_id": 1,
             "team_label": "It’s Herbie Hancock",
             "points": 0.0,
@@ -40578,11 +40567,11 @@
               "13276",
               "13294",
               "13297",
+              "13303",
               "13338",
               "13413",
               "13417",
               "13424",
-              "4018",
               "5892",
               "6904",
               "7002",
@@ -40610,10 +40599,10 @@
               "12504",
               "12509",
               "13294",
+              "13303",
               "13338",
               "13413",
               "13417",
-              "4018",
               "5892",
               "6904",
               "7002",
@@ -40634,11 +40623,11 @@
               "13276": 0.0,
               "13294": 0.0,
               "13297": 0.0,
+              "13303": 0.0,
               "13338": 0.0,
               "13413": 0.0,
               "13417": 0.0,
               "13424": 0.0,
-              "4018": 0.0,
               "5892": 0.0,
               "6904": 0.0,
               "7002": 0.0,
@@ -40663,11 +40652,11 @@
                 "Omar Cooper Jr.",
                 "Makai Lemon",
                 "Reggie Virgil",
+                "Cade Klubnik",
                 "Kevin Coleman Jr.",
                 "Cyrus Allen",
                 "De'Zhaun Stribling",
                 "Seth McGowan",
-                "Joe Mixon",
                 "David Montgomery",
                 "Jalen Hurts",
                 "Juwan Johnson",
@@ -40695,10 +40684,10 @@
                 "Kaleb Johnson",
                 "Tre' Harris",
                 "Makai Lemon",
+                "Cade Klubnik",
                 "Kevin Coleman Jr.",
                 "Cyrus Allen",
                 "De'Zhaun Stribling",
-                "Joe Mixon",
                 "David Montgomery",
                 "Jalen Hurts",
                 "Juwan Johnson",
@@ -40711,7 +40700,7 @@
           },
           {
             "week": 17,
-            "matchup_id": null,
+            "matchup_id": 4,
             "roster_id": 3,
             "team_label": "Laporta Potty",
             "points": 0.0,
@@ -41006,7 +40995,7 @@
           },
           {
             "week": 17,
-            "matchup_id": null,
+            "matchup_id": 2,
             "roster_id": 5,
             "team_label": "White Ice",
             "points": 0.0,
@@ -41151,7 +41140,7 @@
           },
           {
             "week": 17,
-            "matchup_id": null,
+            "matchup_id": 1,
             "roster_id": 6,
             "team_label": "andrewwelle",
             "points": 0.0,
@@ -41166,7 +41155,7 @@
               "12508",
               "12527",
               "12534",
-              "13075",
+              "13289",
               "13353",
               "1479",
               "4034",
@@ -41191,7 +41180,7 @@
               "8146",
               "4217",
               "12506",
-              "1479",
+              "5872",
               "7588"
             ],
             "bench": [
@@ -41200,12 +41189,12 @@
               "12483",
               "12508",
               "12534",
-              "13075",
+              "13289",
               "13353",
+              "1479",
               "4137",
               "4199",
               "5045",
-              "5872",
               "6803",
               "6806",
               "8119",
@@ -41222,7 +41211,7 @@
               "12508": 0.0,
               "12527": 0.0,
               "12534": 0.0,
-              "13075": 0.0,
+              "13289": 0.0,
               "13353": 0.0,
               "1479": 0.0,
               "4034": 0.0,
@@ -41251,7 +41240,7 @@
                 "Jaxson Dart",
                 "Ashton Jeanty",
                 "Kyle Monangai",
-                "Myles Price",
+                "Drew Allar",
                 "Chris Brazzell II",
                 "Keenan Allen",
                 "Christian McCaffrey",
@@ -41276,7 +41265,7 @@
                 "Garrett Wilson",
                 "George Kittle",
                 "Harold Fannin Jr.",
-                "Keenan Allen",
+                "Deebo Samuel Sr.",
                 "Javonte Williams"
               ],
               "bench": [
@@ -41285,12 +41274,12 @@
                 "Jack Bech",
                 "Jaxson Dart",
                 "Kyle Monangai",
-                "Myles Price",
+                "Drew Allar",
                 "Chris Brazzell II",
+                "Keenan Allen",
                 "James Conner",
                 "Aaron Jones Sr.",
                 "Courtland Sutton",
-                "Deebo Samuel Sr.",
                 "Brandon Aiyuk",
                 "J.K. Dobbins",
                 "Jahan Dotson",
@@ -41301,7 +41290,7 @@
           },
           {
             "week": 17,
-            "matchup_id": null,
+            "matchup_id": 1,
             "roster_id": 7,
             "team_label": "Commish is a bitch",
             "points": 0.0,
@@ -41309,6 +41298,7 @@
             "players": [
               "10222",
               "11559",
+              "11562",
               "11632",
               "11637",
               "12474",
@@ -41324,7 +41314,6 @@
               "13311",
               "13414",
               "13533",
-              "4663",
               "4892",
               "7567",
               "8167",
@@ -41334,14 +41323,14 @@
               "9488"
             ],
             "starters": [
-              "4892",
+              "11562",
               "8408",
               "12474",
-              "8167",
+              "11632",
               "9488",
               "12518",
               "13298",
-              "11632",
+              "8167",
               "12526"
             ],
             "bench": [
@@ -41357,7 +41346,7 @@
               "13311",
               "13414",
               "13533",
-              "4663",
+              "4892",
               "7567",
               "8205",
               "9479"
@@ -41365,6 +41354,7 @@
             "players_points": {
               "10222": 0.0,
               "11559": 0.0,
+              "11562": 0.0,
               "11632": 0.0,
               "11637": 0.0,
               "12474": 0.0,
@@ -41380,7 +41370,6 @@
               "13311": 0.0,
               "13414": 0.0,
               "13533": 0.0,
-              "4663": 0.0,
               "4892": 0.0,
               "7567": 0.0,
               "8167": 0.0,
@@ -41394,6 +41383,7 @@
               "players": [
                 "Jayden Reed",
                 "Michael Penix Jr.",
+                "Spencer Rattler",
                 "Malik Nabers",
                 "Keon Coleman",
                 "Woody Marks",
@@ -41409,7 +41399,6 @@
                 "Chris Bell",
                 "Kaelon Black",
                 "Barion Brown",
-                "Austin Ekeler",
                 "Baker Mayfield",
                 "Kenny Gainwell",
                 "Christian Watson",
@@ -41419,14 +41408,14 @@
                 "Jaxon Smith-Njigba"
               ],
               "starters": [
-                "Baker Mayfield",
+                "Spencer Rattler",
                 "Jordan Mason",
                 "Woody Marks",
-                "Christian Watson",
+                "Malik Nabers",
                 "Jaxon Smith-Njigba",
                 "Tyler Warren",
                 "KC Concepcion Jr.",
-                "Malik Nabers",
+                "Christian Watson",
                 "Tetairoa McMillan"
               ],
               "bench": [
@@ -41442,7 +41431,7 @@
                 "Chris Bell",
                 "Kaelon Black",
                 "Barion Brown",
-                "Austin Ekeler",
+                "Baker Mayfield",
                 "Kenny Gainwell",
                 "Isiah Pacheco",
                 "Darnell Washington"
@@ -41451,7 +41440,7 @@
           },
           {
             "week": 17,
-            "matchup_id": null,
+            "matchup_id": 2,
             "roster_id": 8,
             "team_label": "Shedeur? Hardly know her!",
             "points": 0.0,
@@ -41746,7 +41735,7 @@
           },
           {
             "week": 17,
-            "matchup_id": null,
+            "matchup_id": 4,
             "roster_id": 10,
             "team_label": "Goin in Ra",
             "points": 0.0,
@@ -42041,7 +42030,7 @@
           },
           {
             "week": 17,
-            "matchup_id": null,
+            "matchup_id": 5,
             "roster_id": 12,
             "team_label": "gullickson",
             "points": 0.0,
@@ -42191,14 +42180,14 @@
           }
         ],
         "counts": {
-          "matchups": 12,
+          "matchups": 8,
           "roster_results": 12
         }
       }
     },
     "counts": {
       "weeks": 17,
-      "matchups": 110,
+      "matchups": 106,
       "roster_results": 204
     }
   },
@@ -52583,23 +52572,199 @@
             "waiver_budget": [],
             "settings": {},
             "metadata": {}
+          },
+          {
+            "week": 16,
+            "transaction_id": "1443722290616352768",
+            "type": "waiver",
+            "status": "complete",
+            "created": 1798572726447,
+            "created_at": "2026-12-29T19:32:06.447000Z",
+            "status_updated": 1798618572802,
+            "status_updated_at": "2026-12-30T08:16:12.802000Z",
+            "creator_user_id": "459751268567478272",
+            "roster_ids": [
+              7
+            ],
+            "team_labels": [
+              "Commish is a bitch"
+            ],
+            "consenter_ids": [
+              7
+            ],
+            "consenter_team_labels": [
+              "Commish is a bitch"
+            ],
+            "adds": [
+              {
+                "player_id": "11562",
+                "player_name": "Spencer Rattler",
+                "roster_id": 7,
+                "team_label": "Commish is a bitch"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "4663",
+                "player_name": "Austin Ekeler",
+                "roster_id": 7,
+                "team_label": "Commish is a bitch"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {
+              "seq": 0,
+              "waiver_bid": 58
+            },
+            "metadata": {
+              "notes": "Your waiver claim was processed successfully!"
+            }
+          },
+          {
+            "week": 16,
+            "transaction_id": "1443722317980008448",
+            "type": "waiver",
+            "status": "failed",
+            "created": 1798572732971,
+            "created_at": "2026-12-29T19:32:12.971000Z",
+            "status_updated": 1798618572802,
+            "status_updated_at": "2026-12-30T08:16:12.802000Z",
+            "creator_user_id": "459751268567478272",
+            "roster_ids": [
+              7
+            ],
+            "team_labels": [
+              "Commish is a bitch"
+            ],
+            "consenter_ids": [
+              7
+            ],
+            "consenter_team_labels": [
+              "Commish is a bitch"
+            ],
+            "adds": [
+              {
+                "player_id": "2306",
+                "player_name": "Jameis Winston",
+                "roster_id": 7,
+                "team_label": "Commish is a bitch"
+              }
+            ],
+            "drops": [],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {
+              "seq": 1,
+              "waiver_bid": 58
+            },
+            "metadata": {
+              "notes": "Unfortunately, your roster will have too many players after this transaction."
+            }
           }
         ],
         "counts": {
-          "transactions": 5,
+          "transactions": 7,
           "trades": 0,
-          "waivers": 0,
+          "waivers": 2,
           "free_agent_moves": 5
         }
       },
       "17": {
         "week": 17,
-        "transactions": [],
+        "transactions": [
+          {
+            "week": 17,
+            "transaction_id": "1444027537863741440",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1798645503063,
+            "created_at": "2026-12-30T15:45:03.063000Z",
+            "status_updated": 1798645503063,
+            "status_updated_at": "2026-12-30T15:45:03.063000Z",
+            "creator_user_id": "471451909446692864",
+            "roster_ids": [
+              6
+            ],
+            "team_labels": [
+              "andrewwelle"
+            ],
+            "consenter_ids": [
+              6
+            ],
+            "consenter_team_labels": [
+              "andrewwelle"
+            ],
+            "adds": [
+              {
+                "player_id": "13289",
+                "player_name": "Drew Allar",
+                "roster_id": 6,
+                "team_label": "andrewwelle"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "13075",
+                "player_name": "Myles Price",
+                "roster_id": 6,
+                "team_label": "andrewwelle"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          },
+          {
+            "week": 17,
+            "transaction_id": "1444027751370620928",
+            "type": "free_agent",
+            "status": "complete",
+            "created": 1798645553966,
+            "created_at": "2026-12-30T15:45:53.966000Z",
+            "status_updated": 1798645553966,
+            "status_updated_at": "2026-12-30T15:45:53.966000Z",
+            "creator_user_id": "471403228244733952",
+            "roster_ids": [
+              2
+            ],
+            "team_labels": [
+              "Washington Monument"
+            ],
+            "consenter_ids": [
+              2
+            ],
+            "consenter_team_labels": [
+              "Washington Monument"
+            ],
+            "adds": [
+              {
+                "player_id": "13303",
+                "player_name": "Cade Klubnik",
+                "roster_id": 2,
+                "team_label": "Washington Monument"
+              }
+            ],
+            "drops": [
+              {
+                "player_id": "4018",
+                "player_name": "Joe Mixon",
+                "roster_id": 2,
+                "team_label": "Washington Monument"
+              }
+            ],
+            "draft_picks": [],
+            "waiver_budget": [],
+            "settings": {},
+            "metadata": {}
+          }
+        ],
         "counts": {
-          "transactions": 0,
+          "transactions": 2,
           "trades": 0,
           "waivers": 0,
-          "free_agent_moves": 0
+          "free_agent_moves": 2
         }
       }
     },
@@ -62815,6 +62980,181 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 16,
+        "transaction_id": "1443722290616352768",
+        "type": "waiver",
+        "status": "complete",
+        "created": 1798572726447,
+        "created_at": "2026-12-29T19:32:06.447000Z",
+        "status_updated": 1798618572802,
+        "status_updated_at": "2026-12-30T08:16:12.802000Z",
+        "creator_user_id": "459751268567478272",
+        "roster_ids": [
+          7
+        ],
+        "team_labels": [
+          "Commish is a bitch"
+        ],
+        "consenter_ids": [
+          7
+        ],
+        "consenter_team_labels": [
+          "Commish is a bitch"
+        ],
+        "adds": [
+          {
+            "player_id": "11562",
+            "player_name": "Spencer Rattler",
+            "roster_id": 7,
+            "team_label": "Commish is a bitch"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "4663",
+            "player_name": "Austin Ekeler",
+            "roster_id": 7,
+            "team_label": "Commish is a bitch"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 0,
+          "waiver_bid": 58
+        },
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        }
+      },
+      {
+        "week": 16,
+        "transaction_id": "1443722317980008448",
+        "type": "waiver",
+        "status": "failed",
+        "created": 1798572732971,
+        "created_at": "2026-12-29T19:32:12.971000Z",
+        "status_updated": 1798618572802,
+        "status_updated_at": "2026-12-30T08:16:12.802000Z",
+        "creator_user_id": "459751268567478272",
+        "roster_ids": [
+          7
+        ],
+        "team_labels": [
+          "Commish is a bitch"
+        ],
+        "consenter_ids": [
+          7
+        ],
+        "consenter_team_labels": [
+          "Commish is a bitch"
+        ],
+        "adds": [
+          {
+            "player_id": "2306",
+            "player_name": "Jameis Winston",
+            "roster_id": 7,
+            "team_label": "Commish is a bitch"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 1,
+          "waiver_bid": 58
+        },
+        "metadata": {
+          "notes": "Unfortunately, your roster will have too many players after this transaction."
+        }
+      },
+      {
+        "week": 17,
+        "transaction_id": "1444027537863741440",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1798645503063,
+        "created_at": "2026-12-30T15:45:03.063000Z",
+        "status_updated": 1798645503063,
+        "status_updated_at": "2026-12-30T15:45:03.063000Z",
+        "creator_user_id": "471451909446692864",
+        "roster_ids": [
+          6
+        ],
+        "team_labels": [
+          "andrewwelle"
+        ],
+        "consenter_ids": [
+          6
+        ],
+        "consenter_team_labels": [
+          "andrewwelle"
+        ],
+        "adds": [
+          {
+            "player_id": "13289",
+            "player_name": "Drew Allar",
+            "roster_id": 6,
+            "team_label": "andrewwelle"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13075",
+            "player_name": "Myles Price",
+            "roster_id": 6,
+            "team_label": "andrewwelle"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 17,
+        "transaction_id": "1444027751370620928",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1798645553966,
+        "created_at": "2026-12-30T15:45:53.966000Z",
+        "status_updated": 1798645553966,
+        "status_updated_at": "2026-12-30T15:45:53.966000Z",
+        "creator_user_id": "471403228244733952",
+        "roster_ids": [
+          2
+        ],
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "consenter_ids": [
+          2
+        ],
+        "consenter_team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "13303",
+            "player_name": "Cade Klubnik",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "4018",
+            "player_name": "Joe Mixon",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "trades": [
@@ -66621,6 +66961,95 @@
         },
         "metadata": {
           "notes": "This player was claimed by another owner."
+        }
+      },
+      {
+        "week": 16,
+        "transaction_id": "1443722290616352768",
+        "type": "waiver",
+        "status": "complete",
+        "created": 1798572726447,
+        "created_at": "2026-12-29T19:32:06.447000Z",
+        "status_updated": 1798618572802,
+        "status_updated_at": "2026-12-30T08:16:12.802000Z",
+        "creator_user_id": "459751268567478272",
+        "roster_ids": [
+          7
+        ],
+        "team_labels": [
+          "Commish is a bitch"
+        ],
+        "consenter_ids": [
+          7
+        ],
+        "consenter_team_labels": [
+          "Commish is a bitch"
+        ],
+        "adds": [
+          {
+            "player_id": "11562",
+            "player_name": "Spencer Rattler",
+            "roster_id": 7,
+            "team_label": "Commish is a bitch"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "4663",
+            "player_name": "Austin Ekeler",
+            "roster_id": 7,
+            "team_label": "Commish is a bitch"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 0,
+          "waiver_bid": 58
+        },
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        }
+      },
+      {
+        "week": 16,
+        "transaction_id": "1443722317980008448",
+        "type": "waiver",
+        "status": "failed",
+        "created": 1798572732971,
+        "created_at": "2026-12-29T19:32:12.971000Z",
+        "status_updated": 1798618572802,
+        "status_updated_at": "2026-12-30T08:16:12.802000Z",
+        "creator_user_id": "459751268567478272",
+        "roster_ids": [
+          7
+        ],
+        "team_labels": [
+          "Commish is a bitch"
+        ],
+        "consenter_ids": [
+          7
+        ],
+        "consenter_team_labels": [
+          "Commish is a bitch"
+        ],
+        "adds": [
+          {
+            "player_id": "2306",
+            "player_name": "Jameis Winston",
+            "roster_id": 7,
+            "team_label": "Commish is a bitch"
+          }
+        ],
+        "drops": [],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {
+          "seq": 1,
+          "waiver_bid": 58
+        },
+        "metadata": {
+          "notes": "Unfortunately, your roster will have too many players after this transaction."
         }
       }
     ],
@@ -73001,23 +73430,109 @@
         "waiver_budget": [],
         "settings": {},
         "metadata": {}
+      },
+      {
+        "week": 17,
+        "transaction_id": "1444027537863741440",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1798645503063,
+        "created_at": "2026-12-30T15:45:03.063000Z",
+        "status_updated": 1798645503063,
+        "status_updated_at": "2026-12-30T15:45:03.063000Z",
+        "creator_user_id": "471451909446692864",
+        "roster_ids": [
+          6
+        ],
+        "team_labels": [
+          "andrewwelle"
+        ],
+        "consenter_ids": [
+          6
+        ],
+        "consenter_team_labels": [
+          "andrewwelle"
+        ],
+        "adds": [
+          {
+            "player_id": "13289",
+            "player_name": "Drew Allar",
+            "roster_id": 6,
+            "team_label": "andrewwelle"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "13075",
+            "player_name": "Myles Price",
+            "roster_id": 6,
+            "team_label": "andrewwelle"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
+      },
+      {
+        "week": 17,
+        "transaction_id": "1444027751370620928",
+        "type": "free_agent",
+        "status": "complete",
+        "created": 1798645553966,
+        "created_at": "2026-12-30T15:45:53.966000Z",
+        "status_updated": 1798645553966,
+        "status_updated_at": "2026-12-30T15:45:53.966000Z",
+        "creator_user_id": "471403228244733952",
+        "roster_ids": [
+          2
+        ],
+        "team_labels": [
+          "Washington Monument"
+        ],
+        "consenter_ids": [
+          2
+        ],
+        "consenter_team_labels": [
+          "Washington Monument"
+        ],
+        "adds": [
+          {
+            "player_id": "13303",
+            "player_name": "Cade Klubnik",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "drops": [
+          {
+            "player_id": "4018",
+            "player_name": "Joe Mixon",
+            "roster_id": 2,
+            "team_label": "Washington Monument"
+          }
+        ],
+        "draft_picks": [],
+        "waiver_budget": [],
+        "settings": {},
+        "metadata": {}
       }
     ],
     "counts": {
       "weeks": 17,
-      "transactions": 235,
+      "transactions": 239,
       "trades": 19,
-      "waivers": 54,
-      "free_agent_moves": 161,
+      "waivers": 56,
+      "free_agent_moves": 163,
       "by_type": {
         "commissioner": 1,
-        "free_agent": 161,
+        "free_agent": 163,
         "trade": 19,
-        "waiver": 54
+        "waiver": 56
       },
       "by_status": {
-        "complete": 216,
-        "failed": 19
+        "complete": 219,
+        "failed": 20
       }
     }
   },
@@ -76961,7 +77476,6 @@
       "antonio williams": "13301",
       "ashton jeanty": "12527",
       "audric estime": "11579",
-      "austin ekeler": "4663",
       "baker mayfield": "4892",
       "barion brown": "13533",
       "bhayshul tuten": "12490",
@@ -76980,6 +77494,7 @@
       "bryce young": "9228",
       "bucky irving": "11584",
       "c.j. stroud": "9758",
+      "cade klubnik": "13303",
       "cade otton": "8111",
       "caleb douglas": "13296",
       "caleb williams": "11560",
@@ -77037,6 +77552,7 @@
       "dontayvion wicks": "9486",
       "drake london": "8112",
       "drake maye": "11564",
+      "drew allar": "13289",
       "dylan sampson": "12469",
       "eli raridon": "13421",
       "eli stowers": "13349",
@@ -77096,7 +77612,6 @@
       "jeremiyah love": "13287",
       "joe burrow": "6770",
       "joe milton": "11557",
-      "joe mixon": "4018",
       "jonah coleman": "13345",
       "jonathan taylor": "6813",
       "jonathon brooks": "11583",
@@ -77159,7 +77674,6 @@
       "mike evans": "2216",
       "mike gesicki": "4993",
       "mike washington jr.": "13305",
-      "myles price": "13075",
       "nicholas singleton": "13288",
       "nico collins": "7569",
       "off defense": "off",
@@ -77199,6 +77713,7 @@
       "shedeur sanders": "12524",
       "simi fehoko": "7812",
       "sione vaki": "11729",
+      "spencer rattler": "11562",
       "stefon diggs": "2449",
       "t.j. hockenson": "5844",
       "tai felton": "12496",

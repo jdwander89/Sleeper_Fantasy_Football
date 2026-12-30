@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T18:55:21.034707Z",
+  "generated_at": "2026-12-30T23:22:35.278851Z",
   "league_id": "1312581067286282240",
   "sport": "nfl",
   "season": "2026",
@@ -14,7 +14,7 @@
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
-    "display_week": 16,
+    "display_week": 17,
     "league_create_season": "2027",
     "season_has_scores": true
   },
@@ -52,22 +52,22 @@
     {
       "path": "data/current/teams.json",
       "exists": true,
-      "size_bytes": 21807
+      "size_bytes": 21809
     },
     {
       "path": "data/current/rosters.json",
       "exists": true,
-      "size_bytes": 34057
+      "size_bytes": 34070
     },
     {
       "path": "data/current/matchups.json",
       "exists": true,
-      "size_bytes": 819219
+      "size_bytes": 818680
     },
     {
       "path": "data/current/transactions.json",
       "exists": true,
-      "size_bytes": 787764
+      "size_bytes": 801298
     },
     {
       "path": "data/current/drafts.json",
@@ -82,37 +82,37 @@
     {
       "path": "data/current/player_lookup_compact.json",
       "exists": true,
-      "size_bytes": 137761
+      "size_bytes": 138338
     },
     {
       "path": "data/current/player_id_index.json",
       "exists": true,
-      "size_bytes": 25918
+      "size_bytes": 25970
     },
     {
       "path": "data/current/chatgpt_summary.json",
       "exists": true,
-      "size_bytes": 118220
+      "size_bytes": 117610
     },
     {
       "path": "data/current/chatgpt_bundle.json",
       "exists": true,
-      "size_bytes": 2093468
+      "size_bytes": 2108125
     }
   ],
   "counts": {
     "users": 12,
     "rosters": 12,
     "included_weeks": 17,
-    "matchups": 110,
+    "matchups": 106,
     "matchup_roster_results": 204,
-    "required_player_ids": 386,
-    "compact_player_lookup": 386,
+    "required_player_ids": 387,
+    "compact_player_lookup": 387,
     "missing_player_ids": 0,
-    "transactions": 235,
+    "transactions": 239,
     "trades": 19,
-    "waivers": 54,
-    "free_agent_moves": 161,
+    "waivers": 56,
+    "free_agent_moves": 163,
     "drafts": 1,
     "draft_picks": 60,
     "draft_traded_picks": 8,
@@ -124,5 +124,5 @@
     "errors": [],
     "missing_player_ids": []
   },
-  "summary_generated_at": "2026-12-29T18:55:22.842808Z"
+  "summary_generated_at": "2026-12-30T23:22:38.965072Z"
 }
