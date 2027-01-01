@@ -152,6 +152,23 @@
     "depth_chart_position": "TE",
     "search_rank": 58
   },
+  "11199": {
+    "player_id": "11199",
+    "name": "Emari Demercado",
+    "first_name": "Emari",
+    "last_name": "Demercado",
+    "team": "HOU",
+    "position": "RB",
+    "fantasy_positions": [
+      "RB"
+    ],
+    "status": "Active",
+    "injury_status": null,
+    "years_exp": 3,
+    "age": 27,
+    "depth_chart_position": "RB",
+    "search_rank": 502
+  },
   "11237": {
     "player_id": "11237",
     "name": "Jacob Saylors",
@@ -180,7 +197,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 3,
     "age": 27,
     "depth_chart_position": "RB",
@@ -571,7 +588,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 23,
     "depth_chart_position": "RWR",
@@ -673,7 +690,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 2,
     "age": 24,
     "depth_chart_position": "LWR",
@@ -962,7 +979,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 26,
     "depth_chart_position": "RB",
@@ -1149,7 +1166,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 1,
     "age": 22,
     "depth_chart_position": "RB",
@@ -1677,7 +1694,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 1,
     "age": 24,
     "depth_chart_position": "SWR",
@@ -1915,7 +1932,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 21,
     "depth_chart_position": "RWR",
@@ -2391,7 +2408,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "SWR",
@@ -2532,23 +2549,6 @@
     "age": 24,
     "depth_chart_position": "LWR",
     "search_rank": 644
-  },
-  "13533": {
-    "player_id": "13533",
-    "name": "Barion Brown",
-    "first_name": "Barion",
-    "last_name": "Brown",
-    "team": "NO",
-    "position": "WR",
-    "fantasy_positions": [
-      "WR"
-    ],
-    "status": "Active",
-    "injury_status": "Questionable",
-    "years_exp": 0,
-    "age": 23,
-    "depth_chart_position": "SWR",
-    "search_rank": 452
   },
   "13670": {
     "player_id": "13670",
@@ -2767,7 +2767,7 @@
     "status": "Active",
     "injury_status": null,
     "years_exp": 10,
-    "age": 33,
+    "age": 34,
     "depth_chart_position": "TE",
     "search_rank": 652
   },
@@ -2850,7 +2850,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Doubtful",
     "years_exp": 9,
     "age": 30,
     "depth_chart_position": "RB",
@@ -3122,7 +3122,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 8,
     "age": 29,
     "depth_chart_position": "LWR",
@@ -3292,7 +3292,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 7,
     "age": 28,
     "depth_chart_position": "RB",
@@ -3377,7 +3377,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 7,
     "age": 30,
     "depth_chart_position": "TE",
@@ -3496,7 +3496,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Doubtful",
     "years_exp": 6,
     "age": 27,
     "depth_chart_position": "LWR",
@@ -3819,7 +3819,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 5,
     "age": 26,
     "depth_chart_position": "TE",
@@ -4040,7 +4040,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 4,
     "age": 25,
     "depth_chart_position": "LWR",
@@ -4584,7 +4584,7 @@
       "RB"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 3,
     "age": 24,
     "depth_chart_position": "RB",
@@ -5066,23 +5066,6 @@
     "depth_chart_position": "LWR",
     "search_rank": 667
   },
-  "11199": {
-    "player_id": "11199",
-    "name": "Emari Demercado",
-    "first_name": "Emari",
-    "last_name": "Demercado",
-    "team": "HOU",
-    "position": "RB",
-    "fantasy_positions": [
-      "RB"
-    ],
-    "status": "Active",
-    "injury_status": null,
-    "years_exp": 3,
-    "age": 27,
-    "depth_chart_position": "RB",
-    "search_rank": 502
-  },
   "11370": {
     "player_id": "11370",
     "name": "Chris Brooks",
@@ -5536,7 +5519,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": null,
     "years_exp": 0,
     "age": 25,
     "depth_chart_position": "TE",
@@ -5553,7 +5536,7 @@
       "TE"
     ],
     "status": "Active",
-    "injury_status": "Questionable",
+    "injury_status": "Out",
     "years_exp": 0,
     "age": 23,
     "depth_chart_position": "TE",
@@ -5729,6 +5712,23 @@
     "depth_chart_position": "QB",
     "search_rank": 647
   },
+  "13533": {
+    "player_id": "13533",
+    "name": "Barion Brown",
+    "first_name": "Barion",
+    "last_name": "Brown",
+    "team": "NO",
+    "position": "WR",
+    "fantasy_positions": [
+      "WR"
+    ],
+    "status": "Active",
+    "injury_status": "Questionable",
+    "years_exp": 0,
+    "age": 23,
+    "depth_chart_position": "SWR",
+    "search_rank": 452
+  },
   "2197": {
     "player_id": "2197",
     "name": "Brandin Cooks",
@@ -5802,7 +5802,7 @@
     "name": "Carson Wentz",
     "first_name": "Carson",
     "last_name": "Wentz",
-    "team": "MIN",
+    "team": null,
     "position": "QB",
     "fantasy_positions": [
       "QB"
@@ -5811,7 +5811,7 @@
     "injury_status": null,
     "years_exp": 10,
     "age": 34,
-    "depth_chart_position": "QB",
+    "depth_chart_position": null,
     "search_rank": 633
   },
   "3200": {
@@ -6284,7 +6284,7 @@
       "WR"
     ],
     "status": "Active",
-    "injury_status": null,
+    "injury_status": "Questionable",
     "years_exp": 6,
     "age": 29,
     "depth_chart_position": "SWR",

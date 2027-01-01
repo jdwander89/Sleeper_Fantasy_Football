@@ -10565,13 +10565,56 @@
           "waiver_budget": [],
           "settings": {},
           "metadata": {}
+        },
+        {
+          "week": 17,
+          "transaction_id": "1444776790739398656",
+          "type": "free_agent",
+          "status": "complete",
+          "created": 1798824138869,
+          "created_at": "2027-01-01T17:22:18.869000Z",
+          "status_updated": 1798824138869,
+          "status_updated_at": "2027-01-01T17:22:18.869000Z",
+          "creator_user_id": "459751268567478272",
+          "roster_ids": [
+            7
+          ],
+          "team_labels": [
+            "Commish is a bitch"
+          ],
+          "consenter_ids": [
+            7
+          ],
+          "consenter_team_labels": [
+            "Commish is a bitch"
+          ],
+          "adds": [
+            {
+              "player_id": "11199",
+              "player_name": "Emari Demercado",
+              "roster_id": 7,
+              "team_label": "Commish is a bitch"
+            }
+          ],
+          "drops": [
+            {
+              "player_id": "13533",
+              "player_name": "Barion Brown",
+              "roster_id": 7,
+              "team_label": "Commish is a bitch"
+            }
+          ],
+          "draft_picks": [],
+          "waiver_budget": [],
+          "settings": {},
+          "metadata": {}
         }
       ],
       "counts": {
-        "transactions": 2,
+        "transactions": 3,
         "trades": 0,
         "waivers": 0,
-        "free_agent_moves": 2
+        "free_agent_moves": 3
       }
     }
   },
@@ -20962,6 +21005,49 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 17,
+      "transaction_id": "1444776790739398656",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798824138869,
+      "created_at": "2027-01-01T17:22:18.869000Z",
+      "status_updated": 1798824138869,
+      "status_updated_at": "2027-01-01T17:22:18.869000Z",
+      "creator_user_id": "459751268567478272",
+      "roster_ids": [
+        7
+      ],
+      "team_labels": [
+        "Commish is a bitch"
+      ],
+      "consenter_ids": [
+        7
+      ],
+      "consenter_team_labels": [
+        "Commish is a bitch"
+      ],
+      "adds": [
+        {
+          "player_id": "11199",
+          "player_name": "Emari Demercado",
+          "roster_id": 7,
+          "team_label": "Commish is a bitch"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13533",
+          "player_name": "Barion Brown",
+          "roster_id": 7,
+          "team_label": "Commish is a bitch"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "trades": [
@@ -31323,22 +31409,65 @@
       "waiver_budget": [],
       "settings": {},
       "metadata": {}
+    },
+    {
+      "week": 17,
+      "transaction_id": "1444776790739398656",
+      "type": "free_agent",
+      "status": "complete",
+      "created": 1798824138869,
+      "created_at": "2027-01-01T17:22:18.869000Z",
+      "status_updated": 1798824138869,
+      "status_updated_at": "2027-01-01T17:22:18.869000Z",
+      "creator_user_id": "459751268567478272",
+      "roster_ids": [
+        7
+      ],
+      "team_labels": [
+        "Commish is a bitch"
+      ],
+      "consenter_ids": [
+        7
+      ],
+      "consenter_team_labels": [
+        "Commish is a bitch"
+      ],
+      "adds": [
+        {
+          "player_id": "11199",
+          "player_name": "Emari Demercado",
+          "roster_id": 7,
+          "team_label": "Commish is a bitch"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13533",
+          "player_name": "Barion Brown",
+          "roster_id": 7,
+          "team_label": "Commish is a bitch"
+        }
+      ],
+      "draft_picks": [],
+      "waiver_budget": [],
+      "settings": {},
+      "metadata": {}
     }
   ],
   "counts": {
     "weeks": 17,
-    "transactions": 239,
+    "transactions": 240,
     "trades": 19,
     "waivers": 56,
-    "free_agent_moves": 163,
+    "free_agent_moves": 164,
     "by_type": {
       "commissioner": 1,
-      "free_agent": 163,
+      "free_agent": 164,
       "trade": 19,
       "waiver": 56
     },
     "by_status": {
-      "complete": 219,
+      "complete": 220,
       "failed": 20
     }
   }
